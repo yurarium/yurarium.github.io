@@ -1,11 +1,9 @@
 {
- "generated": "2026-11-28T16:17:24+00:00",
+ "generated": "2026-11-29T08:39:12+00:00",
  "since_last": {
-  "at": "2026-11-28T15:50:07+00:00",
+  "at": "2026-11-28T16:17:24+00:00",
   "statistics": {
-   "print_works": 1,
-   "volumes": 1,
-   "chapters": 1
+   "chapters": 3
   }
  },
  "means": {
@@ -29,19 +27,19 @@
  },
  "last_run": {
   "at": "2026-11-29",
-  "releases": 1174,
+  "releases": 1180,
   "works": 2778,
   "platforms": 19,
   "series_rows": 3361,
   "assembled": 3366,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 848,
+   "discovery-candidate": 854,
    "known-work-match": 40,
    "platform-genre": 286
   },
   "collapsed": {
-   "duplicate_chapters": 290,
+   "duplicate_chapters": 291,
    "resolver": 171,
    "samples": 0,
    "thin_sitemap": 12
@@ -470,7 +468,7 @@
     "name": "author names romanised as one word",
     "means": "people whose Latin name a reader is shown closed up, because the reading behind it states no word break: 太陽まりい is filed タイヨウマリイ and reads Taiyōmarii where the person is 太陽 まりい. It falls when a source states a division and cannot fall any other way, since the only alternative is guessing where somebody's name divides. Some of the residue is names that genuinely have one element.",
     "budget": 1216,
-    "value": 1232,
+    "value": 1242,
     "measure": "arrival"
    },
    {
@@ -505,7 +503,7 @@
     "name": "kana names with no stated division",
     "means": "author names written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because the surface states no boundary and the reading is the surface. A coverage deficit and not a fault count: こかむも is printed Kokamumo by its own publisher and belongs in this number as much as Igarashiyumiko did. It falls only when a source states a division, which `a division cites its source` is what enforces, and it never reaches zero.",
     "budget": 252,
-    "value": 255,
+    "value": 265,
     "measure": "arrival"
    },
    {
@@ -596,7 +594,7 @@
     "name": "ruby asserting a reading per character",
     "means": "runs where the ruby annotates one character after another, so a compound reaches a reader as several ruby units each claiming a reading nobody stated. A rise means a producer started cutting words again, or new works whose compounds the analyser has no entry for.",
     "budget": 213,
-    "value": 215,
+    "value": 212,
     "measure": "arrival"
    },
    {
@@ -610,14 +608,14 @@
     "name": "readings an analyser no longer installed produced",
     "means": "analyser readings stamped with a version other than the one this run holds. requirements.txt pins the analyser so an upgrade is a decision rather than whatever pip resolved that morning, and this is the other half of that: the day the pin moves, every reading made under the old version still says what that analyser thought. It falls as those are re-made or overridden and it rises when the pin does, which is the only time it should. On 2026-09-24 an unpinned upgrade took 40 titles out of `ordinary` and put the mark on 36, and no measure was asking whether the analyser under the rule had changed.",
     "budget": 187,
-    "value": 183,
+    "value": 181,
     "measure": "report"
    },
    {
     "name": "titles read by a machine, unmarked",
     "means": "titles a reader is shown spelled from an analyser's reading with no mark on it. Created by the 2026-08-10 ruling that ordinary vocabulary in a title needs no mark; falls when a title gets a stated or researched reading. A rise means new works, or a widened rule letting through something the analyser was guessing at.",
     "budget": 1238,
-    "value": 1245,
+    "value": 1244,
     "measure": "arrival"
    },
    {
@@ -939,7 +937,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 96,
+    "consecutive": 97,
     "failing_since": "2026-10-16",
     "days": 44,
     "last_ok": null,
@@ -949,7 +947,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 96,
+    "consecutive": 97,
     "failing_since": "2026-10-16",
     "days": 44,
     "last_ok": null,
@@ -959,7 +957,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 96,
+    "consecutive": 97,
     "failing_since": "2026-10-16",
     "days": 44,
     "last_ok": null,
@@ -969,15 +967,25 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 44,
+    "consecutive": 45,
     "failing_since": "2026-11-09",
     "days": 20,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
+   },
+   {
+    "source": "names",
+    "stage": "checks",
+    "consecutive": 1,
+    "failing_since": "2026-11-29",
+    "days": 0,
+    "last_ok": "2026-11-29",
+    "error": "the naming passes did not complete",
+    "issue": false
    }
   ],
-  "healthy": 171,
+  "healthy": 170,
   "threshold": 3
  },
  "connectors": [
@@ -1069,13 +1077,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6366,
+   "rows": 6369,
    "retrieved": "2026-11-29",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6319,
-   "well_formed": 6319,
+   "checked_rows": 6322,
+   "well_formed": 6322,
    "malformed": 0,
    "drop": null
   },
@@ -1137,9 +1145,9 @@
   },
   {
    "source": "openbd",
-   "files": 887,
-   "works": 887,
-   "rows": 2326,
+   "files": 888,
+   "works": 888,
+   "rows": 2327,
    "retrieved": "2026-11-29",
    "age_days": 0,
    "in_scope": true,
@@ -1153,20 +1161,20 @@
    "source": "webpages",
    "files": 52,
    "works": 717,
-   "rows": 10614,
+   "rows": 10616,
    "retrieved": "2026-11-29",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10559,
-   "well_formed": 10558,
+   "checked_rows": 10561,
+   "well_formed": 10560,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-11-28T04:21:05+00:00",
+  "previous_at": "2026-11-28T16:15:28+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1296,8 +1304,8 @@
   "states": {
    "print": 1786,
    "oneshot": 528,
-   "completed": 506,
-   "active": 292,
+   "completed": 507,
+   "active": 291,
    "dormant": 148,
    "slow": 59,
    "unknown": 42
@@ -1313,7 +1321,7 @@
   "print_only": 1786,
   "volumes": 6645,
   "with_identifier": 3361,
-  "chapters": 31740,
+  "chapters": 31743,
   "delivery_dated": 1111
  }
 }
