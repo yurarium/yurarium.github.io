@@ -1,7 +1,7 @@
 {
  "generated": "2026-11-30",
  "note": "One record per credit, with the works it is named on and the role on each edge. Addresses are opaque and minted: a credit read three ways in a day would have broken a name-shaped one twice. Fetched only when a credit page is opened.",
- "count": 2483,
+ "count": 2484,
  "credits": {
   "c00001": {
    "credit": "クール教信者",
@@ -20321,6 +20321,12 @@
    "shape": "person",
    "works": [
     {
+     "id": "w00081",
+     "roles": [
+      "キャラクター原案"
+     ]
+    },
+    {
      "id": "w01324"
     },
     {
@@ -38354,6 +38360,21 @@
    ],
    "spellings": [
     "織田樹"
+   ]
+  },
+  "c02492": {
+   "credit": "伏見七尾",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w00081",
+     "roles": [
+      "原作"
+     ]
+    }
+   ],
+   "spellings": [
+    "伏見七尾"
    ]
   }
  },

@@ -673,7 +673,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -2344,7 +2350,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-30",
-   "seen": "2026-11-29",
+   "seen": "2026-11-30",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -2532,7 +2538,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -10982,6 +10994,105 @@
    }
   },
   {
+   "id": "kimicomi:https://kimicomi.com/series/0cd32d6a7efc2:OPERATION15",
+   "work": "魔王城デート大作戦!",
+   "ep": "OPERATION15",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-10-26",
+   "seen": "2026-11-30",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://kimicomi.com/series/0cd32d6a7efc2",
+   "author": "涼海来夏",
+   "plat": "kimicomi",
+   "plat_name": "キミコミ",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "purchase"
+   ],
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "work has an earlier release here",
+   "kind_inferred": true,
+   "preferred": "キミコミ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-10-26",
+   "wid": "w00009",
+   "work_en": {
+    "reading": "マオウジョウ デート ダイ サクセン !",
+    "ruby": [
+     [
+      "魔王",
+      "まおう"
+     ],
+     [
+      "城",
+      "じょう"
+     ],
+     [
+      "デート",
+      null
+     ],
+     [
+      "大",
+      "だい"
+     ],
+     [
+      "作戦",
+      "さくせん"
+     ],
+     [
+      "!",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Maōjō Dēto Dai Sakusen!",
+     "double": "Maoujou Deeto Dai Sakusen!",
+     "plain": "Maojo Deto Dai Sakusen!"
+    },
+    "en": "Operation Date at the Demon Lord's Castle!",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Operation Date at the Demon Lord's Castle!"
+    },
+    "reading_basis": "analyser",
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "スズミ ライカ",
+    "ruby": [
+     [
+      "涼海来夏",
+      "すずみらいか"
+     ]
+    ],
+    "romaji": {
+     "macron": "Suzumi Raika",
+     "double": "Suzumi Raika",
+     "plain": "Suzumi Raika"
+    },
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "national-library",
+     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031650150",
+     "kind": "national-library",
+     "reviewed": "2026-08-04"
+    },
+    "id": "c00058"
+   }
+  },
+  {
    "id": "comicdays:episode:12207421984415835014",
    "work": "シャドウ・アサシンズ・ワールド ～影は薄いけど、最強忍者やってます～",
    "ep": "第２６話　特別なイベント",
@@ -11261,10 +11372,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-11-30",
-   "ahead_next_ep": "５巻 第５４話「青空リフトオフ」",
+   "ahead_next_free": "2026-12-07",
+   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 49",
    "kind_inferred": true,
@@ -11462,11 +11573,11 @@
    "feed_date": "2026-10-26",
    "wid": "w00084",
    "work_en": {
-    "reading": "キョウハナニシヨウ？",
+    "reading": "キョウ ワ ナニ シヨウ？",
     "romaji": {
-     "macron": "Kyōhananishiyō?",
-     "double": "Kyouhananishiyou?",
-     "plain": "Kyohananishiyo?"
+     "macron": "Kyō wa Nani Shiyō?",
+     "double": "Kyou wa Nani Shiyou?",
+     "plain": "Kyo wa Nani Shiyo?"
     },
     "en": "What Should We Do Today?",
     "basis": "official-jp",
@@ -11474,7 +11585,7 @@
      "official-jp": "What Should We Do Today?",
      "translated": "What Shall We Do Today?"
     },
-    "reading_basis": "surface",
+    "reading_basis": "researched",
     "en_cite": {
      "source": "series-art",
      "url": "https://cdn.comic-walker.com/integration/cdpf/resources/008653/df499056-25b8-486f-a91e-09a05f45d88b.jpg",
@@ -11922,9 +12033,7 @@
    "kind_basis": "episode numbered 10",
    "kind_inferred": true,
    "preferred": "カドコミ",
-   "also_on": [
-    "ニコニコ漫画"
-   ],
+   "also_on": [],
    "is_preferred": true,
    "feed_date": "2026-10-26",
    "wid": "w02008",
@@ -12200,105 +12309,6 @@
      "reviewed": "2026-08-04"
     },
     "id": "c00054"
-   }
-  },
-  {
-   "id": "kimicomi:https://kimicomi.com/series/0cd32d6a7efc2:OPERATION15",
-   "work": "魔王城デート大作戦!",
-   "ep": "OPERATION15",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-10-26",
-   "seen": "2026-11-09",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://kimicomi.com/series/0cd32d6a7efc2",
-   "author": "涼海来夏",
-   "plat": "kimicomi",
-   "plat_name": "キミコミ",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "work has an earlier release here",
-   "kind_inferred": true,
-   "preferred": "キミコミ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-10-26",
-   "wid": "w00009",
-   "work_en": {
-    "reading": "マオウジョウ デート ダイ サクセン !",
-    "ruby": [
-     [
-      "魔王",
-      "まおう"
-     ],
-     [
-      "城",
-      "じょう"
-     ],
-     [
-      "デート",
-      null
-     ],
-     [
-      "大",
-      "だい"
-     ],
-     [
-      "作戦",
-      "さくせん"
-     ],
-     [
-      "!",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Maōjō Dēto Dai Sakusen !",
-     "double": "Maoujou Deeto Dai Sakusen !",
-     "plain": "Maojo Deto Dai Sakusen !"
-    },
-    "en": "Operation Date at the Demon Lord's Castle!",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Operation Date at the Demon Lord's Castle!"
-    },
-    "reading_basis": "analyser",
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "スズミ ライカ",
-    "ruby": [
-     [
-      "涼海来夏",
-      "すずみらいか"
-     ]
-    ],
-    "romaji": {
-     "macron": "Suzumi Raika",
-     "double": "Suzumi Raika",
-     "plain": "Suzumi Raika"
-    },
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "national-library",
-     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I031650150",
-     "kind": "national-library",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00058"
    }
   },
   {
@@ -17077,7 +17087,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-23",
-   "seen": "2026-11-29",
+   "seen": "2026-11-30",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -17683,7 +17693,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -17771,7 +17787,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -23646,13 +23668,13 @@
    "plat": "comic-days",
    "plat_name": "コミックDAYS",
    "ident": "discovery-candidate",
-   "free_from": "2026-11-02",
+   "free_from": null,
    "access_modes": [
-    "free"
+    "purchase"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": true,
+   "free": false,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 16",
    "kind_inferred": true,
@@ -23761,10 +23783,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-11-30",
-   "ahead_next_ep": "５巻 第５４話「青空リフトオフ」",
+   "ahead_next_free": "2026-12-07",
+   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 48",
    "kind_inferred": true,
@@ -31189,7 +31211,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -31277,7 +31305,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -56182,10 +56216,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-11-30",
-   "ahead_next_ep": "５巻 第５４話「青空リフトオフ」",
+   "ahead_next_free": "2026-12-07",
+   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 47",
    "kind_inferred": true,
@@ -56863,10 +56897,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "free-timed"
+    "purchase"
    ],
    "provenance": "attested",
-   "free": true,
+   "free": false,
    "kind": "new-chapter",
    "kind_basis": "work has an earlier release here",
    "kind_inferred": true,
@@ -58140,18 +58174,18 @@
    "feed_date": "2026-10-11",
    "wid": "w00105",
    "work_en": {
-    "reading": "オカワリイタダケタダロウカ?",
+    "reading": "オカワリ イタダケタ ダロウカ？",
     "romaji": {
-     "macron": "Okawariitadaketadarōka?",
-     "double": "Okawariitadaketadarouka?",
-     "plain": "Okawariitadaketadaroka?"
+     "macron": "Okawari Itadaketa Darōka?",
+     "double": "Okawari Itadaketa Darouka?",
+     "plain": "Okawari Itadaketa Daroka?"
     },
     "en": "Would You Like Seconds?",
     "basis": "translated",
     "en_forms": {
      "translated": "Would You Like Seconds?"
     },
-    "reading_basis": "surface"
+    "reading_basis": "researched"
    },
    "author_en": {
     "reading": "ユウテモ",
@@ -62965,7 +62999,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
@@ -71586,10 +71626,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-11-30",
-   "ahead_next_ep": "５巻 第５４話「青空リフトオフ」",
+   "ahead_next_free": "2026-12-07",
+   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 46",
    "kind_inferred": true,
@@ -72177,10 +72217,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "free-timed"
+    "purchase"
    ],
    "provenance": "attested",
-   "free": true,
+   "free": false,
    "kind": "new-chapter",
    "kind_basis": "work is attested elsewhere in this database",
    "kind_inferred": true,
@@ -77682,7 +77722,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-02",
-   "seen": "2026-11-29",
+   "seen": "2026-11-30",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -78259,7 +78299,13 @@
     "undivided": true,
     "en": "Tamifull",
     "basis": "romaji",
-    "reading_basis": "surface",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784091287557"
+    },
     "id": "c00639"
    }
   },
