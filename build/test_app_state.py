@@ -62,6 +62,19 @@ def main(s):
     badge(s, app)
     works_fetch(s, app)
     work_page(s)
+    tab_bar(s, app)
+
+
+def tab_bar(s, app):
+    """The tab bar is shown and hidden from one place, which copes with a page that has none."""
+    code = "\n".join(l for l in app.splitlines() if not l.lstrip().startswith(("//", "*", "/*")))
+    s.eq(code.count("querySelector('nav')"), 1,
+         "one place asks for the tab bar, where there were six and five did not check it exists")
+    try:
+        values([("setNavHidden", True)])
+        s.check(True, "and hiding it on a page with no tab bar does not throw")
+    except Exception as e:                                              # noqa: BLE001
+        s.check(False, f"and hiding it on a page with no tab bar does not throw: {e}")
 
 
 def today(s):

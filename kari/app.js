@@ -2954,6 +2954,15 @@ function openWorkPage(id, push = true) {
   navSync(push);
 }
 
+/* THE TAB BAR, SHOWN OR HIDDEN FROM ONE PLACE. A work, credit or publisher page hides it and leaving
+   one shows it again, which was written out six times, each looking the bar up for itself.
+   One of the six checked that the bar exists and five did not, so a page without one would have
+   thrown part-way through drawing a credit page. */
+function setNavHidden(hidden) {
+  const nav = document.querySelector('nav');
+  if (nav) nav.hidden = hidden;
+}
+
 function closeWorkPage(push) {
   PAGE_WORK = null;
   PAGE_TITLE = null;
@@ -2961,7 +2970,7 @@ function closeWorkPage(push) {
   // Back to whichever tab is selected, which is not always the works tab: a release row links to a
   // work page, and closing it used to drop the reader onto a list they had not been looking at.
   showSelectedTab();
-  document.querySelector('nav').hidden = false;
+  setNavHidden(false);
   navSync(push);
 }
 
@@ -3096,8 +3105,7 @@ function renderWorkPage() {
   if (!box) return;
   PAGE_TITLE = r ? lang => inLang(lang, () => workLabel(r)) : null;
   syncTitle();
-  const nav = document.querySelector('nav');
-  if (nav) nav.hidden = true;
+  setNavHidden(true);
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
   box.hidden = false;
   // AN ADDRESS NO WORK ANSWERS TO SAYS SO. It returned early and left the lists on screen under an
@@ -3746,7 +3754,7 @@ function renderCreditPage(doc) {
   if (!box) return;
   PAGE_TITLE = fact ? lang => inLang(lang, () => authorLabel({ author: fact.credit })) : null;
   syncTitle();
-  document.querySelector('nav').hidden = true;
+  setNavHidden(true);
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
   box.hidden = false;
   if (!fact) {
@@ -3890,7 +3898,7 @@ function renderPublisherPage(doc) {
   if (!box) return;
   PAGE_TITLE = fact ? lang => inLang(lang, () => esc(pubBoth(fact.name))) : null;
   syncTitle();
-  document.querySelector('nav').hidden = true;
+  setNavHidden(true);
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
   box.hidden = false;
   if (!fact) {
@@ -3977,7 +3985,7 @@ function closeRecordPage(push) {
   PAGE_REC = null;
   el('workpage').hidden = true;
   showSelectedTab();
-  document.querySelector('nav').hidden = false;
+  setNavHidden(false);
   navSync(push);
 }
 
@@ -4323,7 +4331,7 @@ document.querySelectorAll('nav button').forEach(b => b.addEventListener('click',
   PAGE_WORK = null;
   PAGE_REC = null;
   showSelectedTab();
-  document.querySelector('nav').hidden = false;
+  setNavHidden(false);
   if (b.dataset.tab === 'rel') renderReleases();
   saveView();
   navSync(true);
