@@ -145,5 +145,5 @@ jobs:
           # yesterday's date. `build/from_store.py` reports what the store says it was compiled on.
           STAMP="${{ steps.build.outputs.generated }}"
           git commit -m "Site data from the store ${STAMP:-of unstated date}" \
-                     -m "Co-Authored-By: Claude Opus 5 <noreply@anthropic.com>"
+                     -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
           git push
