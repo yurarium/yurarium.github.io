@@ -57,15 +57,6 @@ jobs:
     steps:
       - uses: actions/checkout@v5
 
-      # THE RULES THE CORPUS OWNS, at the commit that made the store. How a name folds and what a
-      # citation may show a reader are facts about the corpus with one home, and this reads them
-      # rather than keeping a second copy that would drift.
-      - name: The pipeline's adapters
-        run: |
-          git clone --depth 1 https://github.com/yurarium/yurison.git \
-            "$GITHUB_WORKSPACE/../yurison"
-          ls "$YURARIUM_ADAPTERS/relational/emit.py"
-
       - name: The published store
         run: |
           TAG='${{ inputs.release }}'
@@ -76,6 +67,27 @@ jobs:
           ls -la "$RUNNER_TEMP/corpus.sqlite"
         env:
           GH_TOKEN: ${{ github.token }}
+
+      # THE RULES THE CORPUS OWNS, AT THE COMMIT THAT MADE THE STORE. How a name folds and what a
+      # citation may show a reader are facts about the corpus with one home, and this reads them
+      # rather than keeping a second copy that would drift. It cloned the default branch as it
+      # stood when this ran, so a pipeline push that changed an emitter reshaped a store that code
+      # never produced. The store states its commit; a store from before that falls back to the
+      # branch and says so.
+      - name: The pipeline's adapters
+        run: |
+          SHA=$(python3 -c "import sqlite3,sys; d=dict(sqlite3.connect(sys.argv[1]).execute('SELECT key, value FROM store_stamp')); print(d.get('commit') or '')" "$RUNNER_TEMP/corpus.sqlite")
+          DEST="$GITHUB_WORKSPACE/../yurison"
+          if [ -n "$SHA" ]; then
+            git init -q "$DEST"
+            git -C "$DEST" fetch -q --depth 1 https://github.com/yurarium/yurison.git "$SHA"
+            git -C "$DEST" checkout -q FETCH_HEAD
+            echo "adapters at $SHA, the commit that compiled the store"
+          else
+            echo "::warning title=store states no commit::reading it with the pipeline's default branch"
+            git clone --depth 1 https://github.com/yurarium/yurison.git "$DEST"
+          fi
+          ls "$YURARIUM_ADAPTERS/relational/emit.py"
 
       - uses: actions/setup-python@v5
         with:
