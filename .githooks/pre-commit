@@ -10,3 +10,8 @@ DIR="$(git rev-parse --show-toplevel)/.githooks"
 # AND NOTHING COMPILED. .gitignore says nothing about a file git already tracks, so the rule is
 # asked of the index rather than assumed. See no-caches.sh.
 "$DIR/no-caches.sh"                  || exit $?
+# AND A CODE CHANGE HAS A RECORDED REVIEW OF THIS EXACT TREE, STANDING-INSTRUCTIONS §8a in the
+# pipeline repository, whose review.py and rubric this site's changes are reviewed with.
+REVIEW="$(git rev-parse --show-toplevel)/../yurison/review.py"
+[ -f "$REVIEW" ] || { echo "pre-commit: $REVIEW is needed for the review check (§8a)" >&2; exit 1; }
+python3 "$REVIEW" precommit || exit $?
