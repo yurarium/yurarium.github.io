@@ -147,25 +147,32 @@ def files(db, generated):
     return out
 
 
+#: Each page that loads a script, and the assets it loads. The status page was left out, so a
+#: returning reader could run a cached `app-status.js` against a freshly built `status.json`.
+PAGE_ASSETS = {"index.html": ("app.js", "app.css"), "status.html": ("app-status.js", "app.css")}
+
+
 def cache_bust():
-    """The script and the stylesheet, versioned from their own content.
+    """The scripts and the stylesheet, versioned from their own content, on every page.
 
     `index.html` ASKED FOR A NUMBER NOBODY COMPUTED. It was written by hand and last moved on
     2026-08-07 while `app.js` changed a dozen times the same day, so every returning reader kept
     running the script they first loaded. A whole day of interface fixes reached nobody.
     """
-    index = KARI / "index.html"
-    if not index.exists():
-        return []
-    html, done = index.read_text(encoding="utf-8"), []
-    for asset in ("app.js", "app.css"):
-        f = KARI / asset
-        if not f.exists():
+    done = []
+    for page, assets in PAGE_ASSETS.items():
+        path = KARI / page
+        if not path.exists():
             continue
-        v = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
-        html = re.sub(rf'(?<=["\'/]){re.escape(asset)}(\?v=[0-9a-f]+)?', f"{asset}?v={v}", html)
-        done.append(f"{asset}?v={v}")
-    index.write_text(html, encoding="utf-8")
+        html = path.read_text(encoding="utf-8")
+        for asset in assets:
+            f = KARI / asset
+            if not f.exists():
+                continue
+            v = hashlib.sha256(f.read_bytes()).hexdigest()[:8]
+            html = re.sub(rf'(?<=["\'/]){re.escape(asset)}(\?v=[0-9a-f]+)?', f"{asset}?v={v}", html)
+            done.append(f"{page}: {asset}?v={v}")
+        path.write_text(html, encoding="utf-8")
     return done
 
 

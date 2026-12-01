@@ -1,0 +1,167 @@
+#!/usr/bin/env python3
+"""One producer per fact in the interface: today, the stored preferences, the Works badge.
+
+COVERS = ['kari/src/00-head.js', 'kari/src/20-app.js']
+
+THE FAULTS THIS IS FOR. Each was a fact the interface derived twice, with the copies disagreeing.
+
+`predictedRows` kept its own today from `toISOString()`, which is UTC, while the work page used the
+reader's local date. Between midnight and 09:00 in Japan an announced chapter date was past on the
+work page and not yet overdue on the coming-soon tab.
+
+'Clear preferences' removed a hand-typed list of keys that left out the name order and the date
+format, and the '…' button lit from a second hand-typed list with the same gap.
+
+The Works badge was written once at boot from every row, while the visibility-aware count went to a
+hidden span, so the badge counted works the list holds out and never moved.
+
+The releases window opened on a full date and compared it against volumes dated to the month, so a
+volume dated '2025-12' fell outside a window opening on '2025-12-01'.
+
+A work deep link with series.json unavailable threw inside the boot, and an unknown work id left
+the lists on screen under the work's address with nothing said.
+
+OFFLINE. node is handed the shipped `kari/app.js` and a request on stdin. Where node is not
+installed nothing here asserts, and the runner reports that as vacuous rather than as a pass.
+"""
+import os
+import pathlib
+import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import rules                                                    # noqa: E402
+rules.on_path()                    # the pipeline's harness, and this repository as the site
+import interface                                                        # noqa: E402
+import testkit                                                          # noqa: E402
+
+COVERS = ["kari/src/00-head.js", "kari/src/20-app.js"]
+
+# 02:30 on 2 December in Japan, which is still 1 December in UTC.
+JST_EARLY = "2026-12-01T17:30:00Z"
+
+
+def values(calls, **prefs):
+    """What each call returned. A scalar comes back as the string the harness made of it, so a
+    boolean is `'true'` and a count is `'2'`; a structure comes back as itself."""
+    return [r.get("value", r["html"]) for r in interface.render(calls, prefs=prefs)]
+
+
+def main(s):
+    # node inherits this, and Date in the vm reads it. Asia/Tokyo is the reader the fault was about.
+    os.environ["TZ"] = "Asia/Tokyo"
+    try:
+        values([("todayISO", None)])
+    except interface.Unavailable as e:
+        s.check(None, f"node is needed to run the shipped interface and is not available: {e}")
+        return
+    app = pathlib.Path(interface.APP_JS).read_text(encoding="utf-8")
+    today(s)
+    releases_window(s)
+    preferences(s, app)
+    badge(s, app)
+    works_fetch(s, app)
+    work_page(s)
+
+
+def today(s):
+    """The reader's today, from one producer, on the work page and on the coming-soon tab."""
+    s.eq(values([("todayISO", JST_EARLY)])[0], "2026-12-02",
+         "today is the reader's local date, not the UTC one")
+    s.eq(values([("daysAheadISO", 31, JST_EARLY)])[0], "2027-01-02",
+         "and the coming-soon horizon is counted from it")
+
+    series = {"series": [
+        {"id": "w1", "work": "昨日", "state": "ongoing",
+         "sources": [{"platform": "P"}], "stated_next": {"next_update": "2026-12-01"}},
+        {"id": "w2", "work": "今日", "state": "ongoing",
+         "sources": [{"platform": "P"}], "stated_next": {"next_update": "2026-12-02"}},
+    ]}
+    rows = values([("predictedRows", JST_EARLY)], SERIES=series)[0]
+    by = {r["wid"]: r for r in rows}
+    s.eq(by.get("w1", {}).get("overdue"), True,
+         "an announced date before the reader's today is overdue on the coming-soon tab")
+    s.eq(by.get("w2", {}).get("overdue"), False,
+         "and the reader's own today is still announced, not overdue")
+    # NO SECOND PRODUCER. Any `toISOString()` deciding what today is would be the fault again.
+    body = re.search(r"^function predictedRows\(.*?^}", pathlib.Path(interface.APP_JS)
+                     .read_text(encoding="utf-8"), re.S | re.M).group(0)
+    s.check("todayISO(" in body and "new Date()" not in body,
+            "predictedRows asks todayISO for today rather than reading the clock itself")
+
+
+def releases_window(s):
+    """The default twelve months open on a month, and a month-dated volume in it is kept."""
+    s.eq(values([("relWindow", "2026-12-01T03:00:00Z")])[0], "2025-12",
+         "the window opens on a month, on the reader's clock")
+    got = values([("inRelWindow", "2025-12", "2025-12"), ("inRelWindow", "2025-12-01", "2025-12"),
+                  ("inRelWindow", "2025-11", "2025-12"), ("inRelWindow", "2025-11-30", "2025-12")])
+    s.eq(got[0], "true", "a volume dated to the window's first month is inside it")
+    s.eq(got[1], "true", "and so is one dated to a day of that month")
+    s.eq(got[2:], ["false", "false"], "while the month before stays out, at either precision")
+
+
+def preferences(s, app):
+    """Every stored key is cleared, and the '…' button lights for everything behind it."""
+    stored = set(re.findall(r"'(yurarium\.pref\.[a-z]+)'", app))
+    cleared = set(values([("clearablePrefs", None)])[0])
+    s.check(stored, "the interface stores preferences under prefixed keys at all")
+    s.eq(sorted(stored - cleared), [], "every key the interface stores is one 'clear' removes")
+    s.check("lang" in cleared, "and the language, stored unprefixed, is among them")
+    s.eq(len(re.findall(r"localStorage\.removeItem\(", app)), 1,
+         "and there is one place that removes them")
+    s.eq(len(re.findall(r"prefSet\('", app)), 0,
+         "no preference is written under a key typed at the call, outside the registry")
+
+    s.eq(values([("morePrefsSet", None)])[0], "false", "the '…' button is dark at the defaults")
+    for name, value in (("NAME_ORDER", "given"), ("DATEFMT", "local"), ("ROMAJI_STYLE", "plain"),
+                        ("FURIGANA", True), ("DIALECT", "us"),
+                        ("EN_ORDER", ["romaji", "licensed", "official-jp", "translated"])):
+        s.eq(values([("morePrefsSet", None)], **{name: value})[0], "true",
+             f"and lights when {name} is moved off its default")
+
+
+def badge(s, app):
+    """The Works badge counts what the tab lists, with the visibility setting as it stands."""
+    series = {"series": [
+        {"id": "a", "work": "A", "chapters": 3},
+        {"id": "b", "work": "B", "print": [{"madb": "x"}]},
+        {"id": "c", "work": "C", "chapters": 1, "visibility": "rebutted"},
+        {"id": "d", "work": "D"},
+    ]}
+    s.eq(values([("serBadgeCount", None)], SERIES=series)[0], "2",
+         "a held-out work is not in the badge by default, and a row the tab never lists is not")
+    s.eq(values([("serBadgeCount", None)], SERIES=series, VIS_SHOW=True)[0], "3",
+         "and it is counted once the reader opts the held-out works in")
+    s.eq(len(re.findall(r"el\('n-ser'\)\.textContent\s*=", app)), 1,
+         "the badge has one producer")
+
+
+def works_fetch(s, app):
+    """works.json is fetched in one place, against the app's directory, and a failure is not kept."""
+    fetches = re.findall(r"fetch\(([^,]*works\.json[^,]*),", app)
+    s.eq(fetches, ["BASE + 'data/works.json'"],
+         "works.json is fetched once in the source, against BASE rather than the address bar")
+    body = re.search(r"^function worksData\(.*?^}", app, re.S | re.M)
+    s.check(body and "DETAIL = null" in body.group(0),
+            "and a failed fetch clears the cached promise so the next caller tries again")
+
+
+def work_page(s):
+    """A work address with no series.json, or naming no work, says so instead of throwing."""
+    def page(**prefs):
+        try:
+            got = values([("renderWorkPage", None), ("el", "workpage")], LANG="en", **prefs)
+        except interface.Unavailable as e:
+            return f"THREW: {e}"
+        return (got[1] or {}).get("innerHTML", "")
+
+    s.check("could not be loaded" in page(PAGE_WORK="w00001"),
+            "with series.json unavailable a work page says the list could not be loaded")
+    s.check("No work answers" in page(PAGE_WORK="w00009",
+                                      SERIES={"series": [{"id": "w00001", "work": "A"}]}),
+            "and an id no work answers to says so")
+
+
+if __name__ == "__main__":
+    sys.exit(testkit.run(main, __file__))

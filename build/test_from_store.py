@@ -285,6 +285,19 @@ def main(s):
     s.check((site / "index.html").read_text(encoding="utf-8") != first,
             "and an edited script gets a new version, which is the whole point")
 
+    # THE STATUS PAGE LOADS A SCRIPT TOO, and it was left out, so a returning reader could run a
+    # cached `app-status.js` against a freshly built `status.json`.
+    (site / "app-status.js").write_text("console.log(3)\n", encoding="utf-8")
+    (site / "status.html").write_text(
+        '<link rel="stylesheet" href="app.css"><script src="app-status.js"></script>',
+        encoding="utf-8")
+    from_store.cache_bust()
+    status = (site / "status.html").read_text(encoding="utf-8")
+    s.check(all(f"{a}?v=" in status for a in ("app-status.js", "app.css")),
+            "the status page's script and stylesheet are versioned as well")
+    s.check("app.js" not in status.replace("app-status.js", ""),
+            "and it is not handed the other page's script")
+
 
 if __name__ == "__main__":
     sys.exit(testkit.run(main, __file__))

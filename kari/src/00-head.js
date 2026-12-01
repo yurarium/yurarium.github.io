@@ -2,8 +2,26 @@
    Cookies are sent to the server on every request; localStorage never leaves the browser, so
    nothing about the reader reaches GitHub or anyone else. Values are written only in response to
    an explicit choice, and hold no identifier: see the note in the footer. */
-const PREF_THEME = 'yurarium.pref.theme';
-const PREF_VIEW  = 'yurarium.pref.view';
+/* EVERY KEY THIS SITE STORES, REGISTERED WHERE IT IS DECLARED. 'Clear preferences' removed a
+   hand-typed list of six, and the name order and the date format were added later without joining
+   it, so a reader who cleared their preferences kept both. The '…' button had a second hand-typed
+   list and the same gap. A key declared through `prefKey` is on this list by construction, and
+   nothing else may write to storage.
+
+   `offDefault`, where given, says whether the reader has moved that setting off its default. It
+   is given for the settings behind the '…' button and for nothing else, so the button lights for
+   exactly what it holds. */
+const PREF_KEYS = [];
+const MORE_PREFS = [];
+function prefKey(key, offDefault) {
+  PREF_KEYS.push(key);
+  if (offDefault) MORE_PREFS.push(offDefault);
+  return key;
+}
+const PREF_THEME = prefKey('yurarium.pref.theme');
+const PREF_VIEW  = prefKey('yurarium.pref.view');
+// Stored unprefixed, as it always has been. The status page reads it under this name too.
+const PREF_LANG  = prefKey('lang');
 
 function prefGet(key, fallback) {
   try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); }
@@ -114,7 +132,7 @@ let REL_ROWS = [];
 let META = null;
 const ARCHIVE = new Map();      // "YYYY-MM" -> the parsed month file
 const ARCH_PENDING = new Set(); // months being fetched, so a re-render does not fetch twice
-let LANG = prefGet('lang', 'both');
+let LANG = prefGet(PREF_LANG, 'both');
 
 /* Split the "日本語 / english" strings the interface is already written in. Captured once into a
    data attribute, so switching back and forth is lossless: re-splitting an already-split string

@@ -176,7 +176,7 @@ function outstanding(d) {
     `${manual.length} categories of work that are not automated.`));
   const detail = manual.map(x => `
     <div class="st-sec" style="margin:.7rem 0">
-      <span class="st-kind">${esc(splitLang(KIND[x.kind][0] + ' / ' + KIND[x.kind][1], LANG))}</span>
+      <span class="st-kind">${esc(splitLang((KIND[x.kind] || [x.kind, x.kind]).join(' / '), LANG))}</span>
       <strong>${esc(x.count)}</strong> ${esc(x.what)}
       ${x.rows ? `<div class="st-rows">${Array.isArray(x.rows)
         ? x.rows.map(esc).join(SEP())
@@ -223,10 +223,21 @@ function render(d) {
 
 applyTheme(get(PREF.theme, 'auto'));
 applyLang(LANG);
+/* LOADING AND DRAWING FAIL FOR DIFFERENT REASONS, AND THE PAGE SAYS WHICH. One catch covered both,
+   so a renderer meeting a shape it did not know (a new kind of outstanding queue, read by a copy
+   of this script the browser had cached) reported that status.json could not be loaded, when the
+   file had loaded and the script was the stale part. */
 fetch('data/status.json', { cache: 'no-cache' })
-  .then(r => r.json())
-  .then(d => { window.STATUS = d; render(d); })
-  .catch(() => {
+  .then(r => { if (!r.ok) throw new Error('status.json: ' + r.status); return r.json(); })
+  .then(d => {
+    window.STATUS = d;
+    try { render(d); } catch (e) {
+      console.error(e);
+      document.getElementById('st').textContent =
+        T('status.json は読み込めたが、このページで表示できない。再読み込みしてください。',
+          'status.json loaded, but this page could not display it. Reloading may fetch a newer page.');
+    }
+  }, () => {
     document.getElementById('st').textContent =
       T('status.json を読み込めない。', 'status.json could not be loaded.');
   });

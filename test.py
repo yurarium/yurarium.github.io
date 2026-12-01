@@ -76,8 +76,28 @@ def has_code(p):
                for n in tree.body)
 
 
+#: THE INTERFACE IS CODE TOO. The walk below is of `*.py` and skips `kari`, so the JavaScript a
+#: reader runs was never in the untested count: a new file in `kari/src` could land with no suite
+#: naming it and the last line of a run still said `0 module(s) untested`. These are counted, and
+#: a suite claims one by naming it in `COVERS`. `kari/app.js` is not among them, being the
+#: concatenation of `kari/src`, which `build/test_build_app.py` holds to that.
+JS_MODULES = ("kari/src/*.js", "kari/app-status.js")
+
+
+def js_modules():
+    """The interface's own source files."""
+    for pattern in JS_MODULES:
+        yield from sorted(ROOT.glob(pattern))
+
+
 def modules():
-    """Every module in the repository, this one included.
+    """Every module in the repository, this one and the interface's JavaScript included."""
+    yield from py_modules()
+    yield from js_modules()
+
+
+def py_modules():
+    """Every Python module in the repository, this one included.
 
     THE RUNNER COUNTED EVERY MODULE BUT ITSELF, which is the exemption a harness should be last to
     take: `test.py` decides what a green tree means, and it could have had no test at all without
@@ -122,7 +142,7 @@ def subjects(p):
 def collect():
     """`(runnables, covered)`, where a runnable is `(label, argv)`."""
     runnables, covered = [], set()
-    for p in modules():
+    for p in py_modules():
         rel = str(p.relative_to(ROOT))
         # THE DETECTOR MATCHES ITS OWN DEFINITION, which is how this file collected ITSELF as a
         # self-testing module the moment it stopped being excluded from the walk: the line below

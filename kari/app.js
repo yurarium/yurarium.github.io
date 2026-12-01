@@ -2,8 +2,26 @@
    Cookies are sent to the server on every request; localStorage never leaves the browser, so
    nothing about the reader reaches GitHub or anyone else. Values are written only in response to
    an explicit choice, and hold no identifier: see the note in the footer. */
-const PREF_THEME = 'yurarium.pref.theme';
-const PREF_VIEW  = 'yurarium.pref.view';
+/* EVERY KEY THIS SITE STORES, REGISTERED WHERE IT IS DECLARED. 'Clear preferences' removed a
+   hand-typed list of six, and the name order and the date format were added later without joining
+   it, so a reader who cleared their preferences kept both. The '…' button had a second hand-typed
+   list and the same gap. A key declared through `prefKey` is on this list by construction, and
+   nothing else may write to storage.
+
+   `offDefault`, where given, says whether the reader has moved that setting off its default. It
+   is given for the settings behind the '…' button and for nothing else, so the button lights for
+   exactly what it holds. */
+const PREF_KEYS = [];
+const MORE_PREFS = [];
+function prefKey(key, offDefault) {
+  PREF_KEYS.push(key);
+  if (offDefault) MORE_PREFS.push(offDefault);
+  return key;
+}
+const PREF_THEME = prefKey('yurarium.pref.theme');
+const PREF_VIEW  = prefKey('yurarium.pref.view');
+// Stored unprefixed, as it always has been. The status page reads it under this name too.
+const PREF_LANG  = prefKey('lang');
 
 function prefGet(key, fallback) {
   try { const v = localStorage.getItem(key); return v === null ? fallback : JSON.parse(v); }
@@ -114,7 +132,7 @@ let REL_ROWS = [];
 let META = null;
 const ARCHIVE = new Map();      // "YYYY-MM" -> the parsed month file
 const ARCH_PENDING = new Set(); // months being fetched, so a re-render does not fetch twice
-let LANG = prefGet('lang', 'both');
+let LANG = prefGet(PREF_LANG, 'both');
 
 /* Split the "日本語 / english" strings the interface is already written in. Captured once into a
    data attribute, so switching back and forth is lossless: re-splitting an already-split string
@@ -195,12 +213,12 @@ function bilingual(render, cls) {
 
    A record is absent for most works, and that is a finished state, not a gap: §6 says show the
    Japanese. So every function here returns null rather than a placeholder when it has nothing. */
-const PREF_ROMAJI = 'yurarium.pref.romaji';
-const PREF_FURI   = 'yurarium.pref.furigana';
-const PREF_ENORDER = 'yurarium.pref.enorder';
-const PREF_DIALECT = 'yurarium.pref.dialect';
+const PREF_ROMAJI  = prefKey('yurarium.pref.romaji', () => ROMAJI_STYLE !== 'macron');
+const PREF_FURI    = prefKey('yurarium.pref.furigana', () => !!FURIGANA);
+const PREF_ENORDER = prefKey('yurarium.pref.enorder', () => EN_ORDER.join() !== EN_DEFAULT.join());
+const PREF_DIALECT = prefKey('yurarium.pref.dialect', () => DIALECT !== 'gb');
 let ROMAJI_STYLE = prefGet(PREF_ROMAJI, 'macron');
-const PREF_NORDER = 'yurarium.pref.nameorder';
+const PREF_NORDER = prefKey('yurarium.pref.nameorder', () => NAME_ORDER !== 'family');
 /* Family first by default: it is how the name is written, and this is a Japanese database. */
 let NAME_ORDER = prefGet(PREF_NORDER, 'family');
 let FURIGANA     = prefGet(PREF_FURI, false);
@@ -265,7 +283,7 @@ const SPELL_US = {
   plough:'plow', pyjamas:'pajamas', storey:'story', storeys:'stories',
 };
 let DIALECT = prefGet(PREF_DIALECT, 'gb');
-const PREF_DATEFMT = 'yurarium.pref.datefmt';
+const PREF_DATEFMT = prefKey('yurarium.pref.datefmt', () => DATEFMT !== 'iso');
 let DATEFMT = prefGet(PREF_DATEFMT, 'iso');
 
 /* Every preference that changes what a render produces. Anything cached on a render must key on
@@ -1967,9 +1985,13 @@ function applyRomajiVisibility() {
 function markMoreActive() {
   const b = el('morebtn');
   if (!b) return;
-  const changed = ROMAJI_STYLE !== 'macron' || FURIGANA || DIALECT !== 'gb'
-    || EN_ORDER.join() !== EN_DEFAULT.join();
-  if (changed) b.setAttribute('data-active', '1'); else b.removeAttribute('data-active');
+  if (morePrefsSet()) b.setAttribute('data-active', '1'); else b.removeAttribute('data-active');
+}
+
+/* Read off the registry in 00-head.js rather than listed here. A hand-typed list left out the name
+   order and the date format, both of which sit inside the popup. */
+function morePrefsSet() {
+  return MORE_PREFS.some(off => off());
 }
 
 /* HOW MANY WORKS EACH LEVEL WOULD ACTUALLY BE USED FOR, in the order currently set. Not how many
@@ -2167,7 +2189,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
 function applyLang(lang) {
   LANG = lang;
-  prefSet('lang', lang);
+  prefSet(PREF_LANG, lang);
   document.documentElement.lang = lang === 'en' ? 'en' : 'ja';
   document.querySelectorAll('[data-lang-set]').forEach(b =>
     b.setAttribute('aria-pressed', String(b.dataset.langSet === lang)));
@@ -2746,14 +2768,31 @@ let PAGE_WORK = null;
    A VOLUME NOBODY NUMBERED SAYS NOTHING. 982 of 1,311 carry a number in the record; the rest are
    left blank rather than numbered by their position in a sorted list, which would be the interface
    inventing a fact about the edition. Same rule the releases tab follows. */
+/* THE VOLUME RECORDS, FETCHED ONCE AND SHARED, from one place. There were three copies of this
+   fetch. One resolved against BASE and two against the address bar, which is `/kari/work/<id>/`
+   once a work page has been opened (see `recData`), and none of them caught: one failed response
+   left a rejected promise cached for the rest of the visit, so the releases tab and every work
+   page's volume list stayed empty with nothing said. A failure now clears the cache, so the next
+   caller tries again, and each caller says the file could not be loaded. */
+function worksData() {
+  if (!DETAIL) {
+    DETAIL = fetch(BASE + 'data/works.json', { cache: 'no-cache' })
+      .then(x => { if (!x.ok) throw new Error('works.json: ' + x.status); return x.json(); })
+      .catch(e => { DETAIL = null; throw e; });
+  }
+  return DETAIL;
+}
+const WORKS_FAILED = () => T('巻の記録を読み込めません', 'could not load the volume records');
+
 async function paintVolumes(r) {
   const ids = (r.print || []).flatMap(printIds);
   const box = el('wp-vols');
   if (!box || !ids.length) return;
-  // Against BASE, for the reason `recData` gives: the address is rewritten to the work's own path
-  // while the app stays loaded, and this fetch is the one other thing that happens after that.
-  if (!DETAIL) DETAIL = fetch(BASE + 'data/works.json', { cache: 'no-cache' }).then(x => x.json());
-  const WORKS = await DETAIL;
+  let WORKS;
+  try { WORKS = await worksData(); } catch (e) {
+    if (PAGE_WORK === r.id && el('wp-vols')) el('wp-vols').innerHTML = `<p class="vnone">${esc(WORKS_FAILED())}</p>`;
+    return;
+  }
   // The reader may have left, or opened another work, while the file was in flight.
   if (PAGE_WORK !== r.id || !el('wp-vols')) return;
   let rows = [];
@@ -2964,9 +3003,19 @@ const ABOUT_US = /in what we hold|we hold|nothing here says|this capture|we coul
 const SAYS_NOTHING = /for 0 days/i;
 
 // Local, not UTC: a reader in Japan asking whether a chapter is still to come means their today.
-function todayISO() {
-  const d = new Date();
+// THE ONE PRODUCER OF TODAY. `predictedRows` kept its own, from `toISOString()`, which is UTC, so
+// between midnight and 09:00 in Japan an announced date was past on the work page and still to come
+// on the coming-soon tab. `now` is for the tests; the page always passes nothing.
+function localDayISO(d) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
+}
+function todayISO(now) {
+  return localDayISO(now == null ? new Date() : new Date(now));
+}
+// The reader's date `n` days from today, counted in calendar days on their own clock.
+function daysAheadISO(n, now) {
+  const d = now == null ? new Date() : new Date(now);
+  return localDayISO(new Date(d.getFullYear(), d.getMonth(), d.getDate() + n));
 }
 
 /* THE READER'S LANGUAGE, where the build wrote one. Every one of these sentences was English, so
@@ -3039,14 +3088,28 @@ function accessLine(r) {
 }
 
 function renderWorkPage() {
-  const r = (SERIES.series || []).find(x => x.id === PAGE_WORK);
+  // SERIES MAY BE ABSENT. series.json is fetched with a catch so the rest of the site works without
+  // it, and a work deep link is applied before the feed is drawn, so reading `SERIES.series` here
+  // threw inside the boot and the reader saw 'could not load data' over a feed that had loaded.
+  const r = ((SERIES && SERIES.series) || []).find(x => x.id === PAGE_WORK);
   const box = el('workpage');
-  if (!r || !box) return;
-  PAGE_TITLE = lang => inLang(lang, () => workLabel(r));
+  if (!box) return;
+  PAGE_TITLE = r ? lang => inLang(lang, () => workLabel(r)) : null;
   syncTitle();
-  document.querySelector('nav').hidden = true;
+  const nav = document.querySelector('nav');
+  if (nav) nav.hidden = true;
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
   box.hidden = false;
+  // AN ADDRESS NO WORK ANSWERS TO SAYS SO. It returned early and left the lists on screen under an
+  // address that already read /work/<id>/, which the credit and publisher pages never did.
+  if (!r) {
+    box.innerHTML = `<p class="wp-back"><a href="${BASE}?tab=ser" id="wp-back">${
+      esc(T('← 作品一覧', '← All works'))}</a></p><p>${esc(SERIES
+        ? T('この作品は見つからない。', 'No work answers to this address.')
+        : T('作品の一覧を読み込めません。', 'The list of works could not be loaded.'))}</p>`;
+    el('wp-back').addEventListener('click', ev => { ev.preventDefault(); closeWorkPage(true); });
+    return;
+  }
 
   // ── who and what, and whether it is still going ──────────────────────────────────────────────
   const why = readerBasis(r);
@@ -3949,9 +4012,13 @@ function stateLabel(r) {
    two weeks AFTER a release by its own definition, and the future dates on it are free-trial
    expiries. Announcing those as release dates would be a confident wrong answer. */
 async function renderReleases() {
-  // works.json is the same file the volumes tab opens a record from, fetched once and shared.
-  if (!DETAIL) DETAIL = fetch('data/works.json', { cache: 'no-cache' }).then(r => r.json());
-  const WORKS = await DETAIL;
+  // works.json is the same file a work page lists its volumes from, fetched once and shared.
+  // A failure leaves the tab undrawn, so the next visit to it tries again.
+  let WORKS;
+  try { WORKS = await worksData(); } catch (e) {
+    el('rcount').textContent = WORKS_FAILED();
+    return;
+  }
   // Drawn once per SETTING. The guard exists so a tab click does not rebuild 640 rows, and it has
   // to name EVERY preference the render reads. Naming a subset is how this goes wrong twice: first
   // it named nothing and kept the language it was born in, then it named four of the six and a
@@ -4093,10 +4160,16 @@ function setRelOptions() {
 /* WHAT THE DEFAULT PERIOD IS FOR. This tab answers "what has just come out and what is coming",
    so it opens on the last twelve months. The full 640 volumes are one menu entry away, and the
    count line says which of the two is on screen. */
-function relWindow() {
-  const now = new Date();
-  const from = new Date(Date.UTC(now.getUTCFullYear() - 1, now.getUTCMonth(), 1));
-  return from.toISOString().slice(0, 10);
+// A MONTH, 'YYYY-MM', on the reader's clock. It was a full date, '2025-12-01', compared against
+// volumes dated to the month alone, and '2025-12' sorts before '2025-12-01', so every volume
+// catalogued only to the window's first month fell out of it while its day-dated neighbours stayed.
+function relWindow(now) {
+  const d = now == null ? new Date() : new Date(now);
+  return `${d.getFullYear() - 1}-${String(d.getMonth() + 1).padStart(2, '0')}`;
+}
+// Whether a volume dated `d` (a day or a month) falls inside a window opening on month `from`.
+function inRelWindow(d, from) {
+  return String(d).slice(0, 7) >= from;
 }
 
 function paintReleases() {
@@ -4107,7 +4180,7 @@ function paintReleases() {
     if (!visShown(r)) return false;
     if (q && !hits(r.key, q)) return false;
     if (pub && r.pub !== pub) return false;
-    if (from && r.d < from) return false;
+    if (from && !inRelWindow(r.d, from)) return false;
     if (per && per !== 'all' && r.d.slice(0, 4) !== per) return false;
     return true;
   });
@@ -4292,15 +4365,18 @@ function monthLabel(m, lang) {
 const SOON_HORIZON_DAYS = 31;
 const SOON_MIN_CHAPTERS = 3;
 
-function predictedRows() {
+function predictedRows(now) {
   if (!SERIES) return [];
   // Compared as DATE STRINGS. Rounding a millisecond difference into whole days let a prediction
   // for late yesterday round to zero and appear under tomorrow's heading, and `new Date('2026-01-01')`
   // is UTC midnight while setHours(0,0,0,0) is local, so the two were being mixed. Strings have
   // neither problem and are what the rows are keyed by anyway.
+  // TODAY AND THE HORIZON ARE THE READER'S, from the producer the work page uses. Only the
+  // averaged date below is UTC arithmetic, because it is worked out from two date-only strings,
+  // which `new Date` reads as UTC midnight.
   const iso = d => d.toISOString().slice(0, 10);
-  const todayISO = iso(new Date());
-  const horizonISO = iso(new Date(Date.now() + SOON_HORIZON_DAYS * 86400000));
+  const today = todayISO(now);
+  const horizonISO = daysAheadISO(SOON_HORIZON_DAYS, now);
   const out = [];
   for (const r of SERIES.series) {
     // Dormant joins them. Its interval keeps predicting a chapter that is not coming, which is
@@ -4351,7 +4427,7 @@ function predictedRows() {
       // A DATE THE PLATFORM NAMED THAT HAS PASSED. It is the strongest thing we can hold short of
       // a chapter, so a missed one belongs in front of the reader rather than dropped for being
       // in the past: the platform said a day, the day went by, and nothing arrived.
-      const late = stated < todayISO;
+      const late = stated < today;
       out.push(Object.assign({}, rowFor(sn.platform, src.platform), {
         plat: sn.platform || src.platform, plat_name: sn.platform || src.platform,
         pub: stated, announced: true, overdue: late, cadence: sn.cadence,
@@ -4374,7 +4450,7 @@ function predictedRows() {
     // because it is the weakest thing on the tab and there are a hundred of them: a platform
     // serving a rolling window of free chapters yields a short apparent interval and a truncated
     // latest at once, and both errors push a work into this list.
-    const late = pub < todayISO;
+    const late = pub < today;
     out.push(Object.assign({}, base, {
       plat: src.platform, plat_name: src.platform,
       pub, every: Math.round(every), overdue: late, inferredOverdue: late,
@@ -5032,6 +5108,12 @@ function paintSerMore(shown, total) {
                     `show ${next} more (${left} not drawn)`);
 }
 
+/* How many works the Works tab lists with the visibility setting as it stands. */
+function serBadgeCount() {
+  return ((SERIES && SERIES.series) || []).filter(
+    r => (r.chapters || (r.print || []).length) && visShown(r)).length;
+}
+
 function renderSeries() {
   if (!SERIES) return;
   const q = norm(el('sq').value.trim());
@@ -5090,8 +5172,10 @@ function renderSeries() {
   // number right up until some rows stopped being listed by default; then the tab said 3076 and
   // the line under it said 3072. A count that disagrees with the list beside it is the failure the
   // chapter count already taught this interface once.
-  el('n-cat').textContent = SERIES.series.filter(
-    r => (r.chapters || (r.print || []).length) && visShown(r)).length;
+  // AND IT IS WRITTEN HERE ALONE. This line wrote to `n-cat`, a span hidden since the volumes tab
+  // went, while the boot wrote the Works badge once from every row; so the badge ignored what the
+  // list holds out and never moved when a reader opted the held-out works in.
+  el('n-ser').textContent = serBadgeCount();
   el('sempty').hidden = rows.length > 0;
   el('serlist').innerHTML = drawn.map(r => {
     const [lbl, cls, why] = SSTATE[r.state] || SSTATE.unknown;
@@ -5266,8 +5350,9 @@ function renderCat() {
 }
 
 async function detail(id, li) {
-  if (!DETAIL) DETAIL = fetch('data/works.json', { cache: 'no-cache' }).then(r => r.json());
-  const w = ((await DETAIL).works || []).find(x => x.work_id === id);
+  let WORKS;
+  try { WORKS = await worksData(); } catch (e) { return; }
+  const w = (WORKS.works || []).find(x => x.work_id === id);
   if (!w) return;
   const b = w.marketing_label_basis || {}, fp = w.first_publication || {};
   const vols = (w.volumes || []).map(v => `<tr><td>${esc(v.number ?? '—')}</td>
@@ -5669,6 +5754,8 @@ Object.values(RESETS).flat().forEach(id => {
   if (e) ['input', 'change'].forEach(ev => e.addEventListener(ev, markActive));
 });
 
+function clearablePrefs() { return PREF_KEYS.slice(); }
+
 /* Re-bound whenever the footer is rendered, because the button is created there now and a
    listener attached at load time would have nothing to attach to. */
 function wireClearPrefs() {
@@ -5679,12 +5766,10 @@ function wireClearPrefs() {
     // language, the romanisation style and the furigana setting behind has not cleared anything a
     // reader would notice, and the ones it did remove were the ones they were least likely to mean.
     try {
-      // 'lang' is stored unprefixed, unlike the four PREF_ keys. Checked against the browser
-      // rather than assumed: a guessed key removes nothing and fails silently.
-      // Enumerated, but checked against the constants rather than typed out again: every
-      // PREF_ key this file defines, plus the one stored unprefixed.
-      [PREF_THEME, PREF_VIEW, PREF_ROMAJI, PREF_FURI, PREF_ENORDER, PREF_DIALECT, 'lang']
-        .forEach(k => localStorage.removeItem(k));
+      // THE REGISTRY, NOT A LIST. This was typed out by hand and the name order and the date
+      // format were added after it, so a reader who cleared kept both. `prefKey` in 00-head.js
+      // registers every key as it is declared.
+      clearablePrefs().forEach(k => localStorage.removeItem(k));
     } catch (e) { /* private mode; nothing was stored to remove */ }
     applyTheme('auto');
     location.reload();
@@ -5764,10 +5849,8 @@ Promise.all([
 
 
   if (SERIES) {
-    // Count what the tab actually lists. Rows with no chapters are filtered out of the view, so
-    // counting the raw array promised 45 works that are not there when you open it.
-    el('n-ser').textContent =
-      SERIES.series.filter(r => r.chapters || (r.print || []).length).length;
+    // The Works badge is not set here: `renderSeries` writes it, below, from the rows the tab
+    // actually lists, so it has one producer and follows the visibility setting.
     // Releases reads works.json, which is fetched lazily so the first screen is not waiting on it.
     // Kicking it off here rather than on the first click means the count is simply there, like the
     // others. A number that appears only because somebody clicked is a number they cannot trust.

@@ -40,12 +40,12 @@ function bilingual(render, cls) {
 
    A record is absent for most works, and that is a finished state, not a gap: §6 says show the
    Japanese. So every function here returns null rather than a placeholder when it has nothing. */
-const PREF_ROMAJI = 'yurarium.pref.romaji';
-const PREF_FURI   = 'yurarium.pref.furigana';
-const PREF_ENORDER = 'yurarium.pref.enorder';
-const PREF_DIALECT = 'yurarium.pref.dialect';
+const PREF_ROMAJI  = prefKey('yurarium.pref.romaji', () => ROMAJI_STYLE !== 'macron');
+const PREF_FURI    = prefKey('yurarium.pref.furigana', () => !!FURIGANA);
+const PREF_ENORDER = prefKey('yurarium.pref.enorder', () => EN_ORDER.join() !== EN_DEFAULT.join());
+const PREF_DIALECT = prefKey('yurarium.pref.dialect', () => DIALECT !== 'gb');
 let ROMAJI_STYLE = prefGet(PREF_ROMAJI, 'macron');
-const PREF_NORDER = 'yurarium.pref.nameorder';
+const PREF_NORDER = prefKey('yurarium.pref.nameorder', () => NAME_ORDER !== 'family');
 /* Family first by default: it is how the name is written, and this is a Japanese database. */
 let NAME_ORDER = prefGet(PREF_NORDER, 'family');
 let FURIGANA     = prefGet(PREF_FURI, false);
@@ -110,7 +110,7 @@ const SPELL_US = {
   plough:'plow', pyjamas:'pajamas', storey:'story', storeys:'stories',
 };
 let DIALECT = prefGet(PREF_DIALECT, 'gb');
-const PREF_DATEFMT = 'yurarium.pref.datefmt';
+const PREF_DATEFMT = prefKey('yurarium.pref.datefmt', () => DATEFMT !== 'iso');
 let DATEFMT = prefGet(PREF_DATEFMT, 'iso');
 
 /* Every preference that changes what a render produces. Anything cached on a render must key on
