@@ -44,6 +44,10 @@ def main(s):
     s.eq(rows[2]["work_en"], {"en": "Another"}, "and so does one names.json has no entry for")
     s.eq([namejoin.rejoin(r, names) for r in rows], doc["series"],
          "and every row read back is the row the build began with")
+    s.eq([namejoin.repeated(r, names) for r in doc["series"]], [["work_en", "author_en"], [], []],
+         "what a shipped file should no longer hold is named field by field")
+    s.eq([namejoin.repeated(r, names) for r in rows], [[], [], []],
+         "and a file the build wrote holds none of it")
 
     # THE INTERFACE FINDS WHAT WAS DROPPED. Asked through the shipped app.js, as a reader's page
     # asks, with the row carrying no record of its own.

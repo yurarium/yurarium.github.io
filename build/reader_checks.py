@@ -1140,7 +1140,24 @@ def inv_the_feed_is_newest_first(ctx):
     return out
 
 
+def inv_a_series_row_repeats_no_name_record(ctx):
+    """No row of the shipped series.json carries a name record feed/names.json already holds.
+
+    LOAD-PLAN STEP 6, HELD. 6,174 rows carried their own copy of the work's and the author's
+    record, 2.7 MB of a file every first screen waited on, and the interface found the same record
+    in names.json whenever a row had none. `namejoin.drop` takes them out in the build; this says
+    so of what shipped, so a second writer of series.json, or a change to the emitter, that brings
+    them back is caught rather than paid for by every reader. A finding names the row and field.
+    """
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    import namejoin
+    names = ctx.get("names_shipped") or {}
+    return [f"{row.get('id')}: {field}" for row in ctx.get("series") or []
+            for field in namejoin.repeated(row, names)]
+
+
 INVARIANTS = [
+    ("a series row repeats no name record", inv_a_series_row_repeats_no_name_record),
     ("names reach a page only through their renderer", inv_names_reach_a_page_only_through_their_renderer),
     ("the feed is newest first", inv_the_feed_is_newest_first),
     ("no stock phrasing in public text", inv_no_stock_phrasing_in_public_text),

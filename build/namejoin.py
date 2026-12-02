@@ -47,6 +47,12 @@ def _shared(row, names, fold):
     return out
 
 
+def repeated(row, names):
+    """The name fields of `row` that repeat the record `names` keeps under the row's own spelling:
+    what `drop` removes, and what a shipped file should no longer hold."""
+    return _shared(row, names, _fold())
+
+
 def drop(series, names):
     """Remove from every row of `series` the name records `names` already carries. In place;
     returns how many were removed."""

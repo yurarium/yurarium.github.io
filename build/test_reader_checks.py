@@ -148,6 +148,20 @@ def main(s):
     s.eq(len(got), 1, "one row out of place is one finding")
     s.check(got and "lifted" in got[0], "and it names the row that moved, not its neighbour")
 
+    # ── A SERIES ROW REPEATS NO NAME RECORD (LOAD-PLAN step 6) ───────────────────────────────
+    sys.path.insert(0, str(pathlib.Path(rc.__file__).resolve().parent))
+    import namejoin
+    fold = namejoin._fold()
+    names = {"titles": {fold("やがて君になる"): {"en": "Bloom Into You"}}, "authors": {}}
+    clean = [{"id": "w1", "work": "やがて君になる"},
+             {"id": "w2", "work": "やがて君になる", "work_en": {"en": "A Composed Rendering"}}]
+    s.eq(rc.inv_a_series_row_repeats_no_name_record({"series": clean, "names_shipped": names}), [],
+         "rows resting on names.json, or carrying a record of their own, pass")
+    got = rc.inv_a_series_row_repeats_no_name_record(
+        {"series": clean + [{"id": "w3", "work": "やがて君になる", "work_en": {"en": "Bloom Into You"}}],
+         "names_shipped": names})
+    s.eq(got, ["w3: work_en"], "a row carrying the record names.json holds is named, with its field")
+
     # ── A BUDGET THAT REPORTS AND DOES NOT GATE ───────────────────────────────────────────────
     #
     # `REPORTED` exists because one budget's population is a rolling window under a floor, so it

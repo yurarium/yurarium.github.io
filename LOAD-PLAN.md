@@ -58,8 +58,11 @@ bases) that only a work page shows, and could move to a file fetched with the wo
 pipeline's interface check names `series.json`'s fields, so that part is a change to both
 repositories.
 
-**7. Hold the gain.** A reader check fails when the files the first screen waits on grow past a
-recorded size, banked and loosened the way the pipeline's budgets are, with a reason.
+**7. Hold the gain.** Planned as a byte budget on the files the first screen waits on. Those files
+grow with the corpus every night, so a size ratchet would either stop the nightly build or be
+loosened daily, which is what the reader checks' romanisation budget already shows. What is held
+instead is the structure: a reader check fails if a `series.json` row carries a name record
+`names.json` holds, and the app's own tests fail if startup draws a list that is not on screen.
 
 ## Not doing
 
