@@ -83,6 +83,11 @@ def lazy_lists(s, app):
     s.eq(str(got[4]["textContent"]), "1", "and so does the badge of the list on screen")
     body = re.search(r"^function showSelectedTab\(.*?^}", app, re.S | re.M).group(0)
     s.check("paintShownList()" in body, "and showing a tab draws it if it is stale")
+    s.eq(len(re.findall(r"(?<!function )\brenderFeed\(\)", app)), 1,
+         "and the Updates list is drawn only through LIST_TABS, so no control draws it while hidden")
+    badge = re.search(r"^function feedBadgeCount\(.*?^}", app, re.S | re.M).group(0)
+    s.check("activeRows(false)" in badge,
+            "the Updates badge asks for the period's rows without starting a load")
     boot = app[app.index("Promise.all(["):]
     s.check(not re.search(r"\brender(Feed|Cat|Series)\(\)", boot),
             "the boot draws no list itself; applyLang's repaint draws the one on screen")

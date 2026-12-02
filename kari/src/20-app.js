@@ -680,7 +680,7 @@ function markJapanOnly(hosts) {
 let NAV_APPLYING = false;      // true while popstate is being applied, so we do not push a reply
 
 function navState() {
-  const tab = document.querySelector('nav button[aria-selected=true]')?.dataset.tab || 'feed';
+  const tab = shownTab();
   // PAGE_WORK IS WHICH WORK IS OPEN. This read `.rel.here`, a class the list stopped carrying when
   // the work page replaced the in-list panel, so any control calling navSync while a work was open
   // computed "no work" and rewrote the address back to the bare list.
@@ -752,7 +752,7 @@ function syncTitle() {
     name = LANG === 'ja' ? ja : LANG === 'en' ? (en || ja)
          : (!en || en === ja ? ja : `${ja} / ${en}`);
   } else {
-    const tab = document.querySelector('nav button[aria-selected=true]')?.dataset.tab || 'feed';
+    const tab = shownTab();
     if (TAB_NAME[tab]) name = T(...TAB_NAME[tab]);
   }
   document.title = name ? `${name} — ${SITE_NAME}` : SITE_NAME;
@@ -2913,13 +2913,15 @@ function predictedRows(now) {
                             || String(a.work).localeCompare(b.work));
 }
 
-function activeRows() {
+/* `load` false asks without fetching: the badge is written from every tab, and a month that failed
+   to load was fetched again on each keystroke in another tab's search box. */
+function activeRows(load = true) {
   const m = el('fmonth').value;
   if (m === SOON) return predictedRows();
   if (!m) return FEED ? FEED.releases : [];
   const a = ARCHIVE.get(m);
   if (a) return a.releases || [];
-  loadMonth(m);
+  if (load) loadMonth(m);
   return null;                 // still loading; renderFeed says so rather than showing "no matches"
 }
 
@@ -2933,7 +2935,9 @@ function loadMonth(m) {
     // rebuilt against whatever is on screen. A dropdown offering platforms with nothing behind
     // them is a filter that does nothing, which is worse than a short list.
     setPlatOptions();
-    renderFeed();
+    // THROUGH THE STALE MARK: the month may arrive after the reader has moved to another tab, and a
+    // list drawn while hidden measures its wrapped rows at zero height in the compact view.
+    staleLists('feed');
   }).catch(() => {
     ARCH_PENDING.delete(m);
     el('fcount').textContent = T('この月の更新を読み込めませんでした',
@@ -3557,7 +3561,7 @@ function paintSerMore(shown, total) {
 /* How many rows the Updates tab lists from the period showing, held-out works and samples aside.
    Empty while an archived month is still loading. */
 function feedBadgeCount() {
-  const src = activeRows();
+  const src = activeRows(false);
   return src === null ? '' : src.filter(r => visShown(r) && r.web !== 'promotional-sample-only').length;
 }
 
@@ -3864,7 +3868,8 @@ el('list').addEventListener('click', e => {
   navSync(true);
 });
 
-['fq','ftype','fplat','fmodel','fview'].forEach(i => el(i).addEventListener('input', renderFeed));
+// `fview` is also set from the density buttons on the other tabs, so this marks rather than draws.
+['fq','ftype','fplat','fmodel','fview'].forEach(i => el(i).addEventListener('input', () => staleLists('feed')));
 ['rq','rpub','rperiod'].forEach(i => el(i).addEventListener('input', paintReleases));
 // The selector sits at the BOTTOM of the tab and the list it changes is above it, so a reader who
 // picks a month would otherwise be left looking at the control they just used with no sign anything
@@ -3966,7 +3971,8 @@ el('fmonth').addEventListener('change', () => {
   paintMonthPicker();
   markActive();
   setPlatOptions();
-  renderFeed();
+  // navApply sets the month on the way to another tab as well, so this marks rather than draws.
+  staleLists('feed');
   navSync(true);
   // NO SCROLL. It was deliberate once: the period selector lived at the FOOT of the tab, below the
   // list it governs, so choosing a month left a reader looking at the bottom of a list that had
@@ -4060,7 +4066,7 @@ function syncVis(from) {
 function repaintLists() {
   staleLists('feed', 'ser');
   paintReleases();
-  renderChips(document.querySelector('nav button[aria-selected=true]')?.dataset.tab);
+  renderChips(shownTab());
 }
 
 // One listener for all three, because they hold one value. `change` is what persists (saveView is
@@ -4205,7 +4211,7 @@ function resetFilters(ids, render) {
 // slate means the whole tab, not the filters within one month. Clearing it returns to the recent
 // window, and the platform options are rebuilt for it before anything is drawn.
 el('freset').addEventListener('click', () =>
-  resetFilters(RESETS.feed, () => { setPlatOptions(); renderFeed(); }));
+  resetFilters(RESETS.feed, () => { setPlatOptions(); staleLists('feed'); }));
 el('creset').addEventListener('click', () => resetFilters(RESETS.cat, renderCat));
 // Every control that can move off its default keeps the marking current.
 Object.values(RESETS).flat().forEach(id => {
