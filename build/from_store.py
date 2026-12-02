@@ -80,7 +80,11 @@ def corrections(path=None):
 #: `514800d93712ae3f` adds `source_health` and `check_result.measure`, and stays listed so a store
 #: published before the change is still readable.
 #: `488027d7634c5c45` came out with this change, being two schemas old.
-KNOWN_SCHEMAS = ("5eaea5c57b33455d", "0bf35cb71a9c480c", "e695e91aab5e9372", "d38fd8cce4898a71")
+#: `2c8a7964d8528cb5` adds `work_carried`: a work no source answers for any more, kept as the last
+#: published store held it (the pipeline's PERSISTENCE-PLAN step 6). Nothing here reads it yet; a
+#: store carrying it is otherwise the same shape.
+KNOWN_SCHEMAS = ("5eaea5c57b33455d", "0bf35cb71a9c480c", "e695e91aab5e9372", "d38fd8cce4898a71",
+                 "2c8a7964d8528cb5")
 
 
 def open_store(path):
