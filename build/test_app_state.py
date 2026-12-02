@@ -83,8 +83,19 @@ def lazy_lists(s, app):
     s.eq(str(got[4]["textContent"]), "1", "and so does the badge of the list on screen")
     body = re.search(r"^function showSelectedTab\(.*?^}", app, re.S | re.M).group(0)
     s.check("paintShownList()" in body, "and showing a tab draws it if it is stale")
-    s.eq(len(re.findall(r"(?<!function )\brenderFeed\(\)", app)), 1,
+    # EVERY REFERENCE, NOT EVERY CALL. `addEventListener('input', renderFeed)` draws it too, and a
+    # count of calls alone passed with that listener put back.
+    code = re.sub(r"(?<!:)//.*", "", app)                    # a comment naming it is not a call
+    s.eq(len(re.findall(r"(?<!function )\brenderFeed\b", code)), 1,
          "and the Updates list is drawn only through LIST_TABS, so no control draws it while hidden")
+    rows = [{"d": "2026-11-01", "m": "2026-11", "key": "", "pub": "", "html": "<div>巻</div>"},
+            {"d": "2026-11-02", "m": "2026-11", "key": "", "pub": "", "html": "<div>巻</div>",
+             "visibility": "rebutted"}]
+    got = values([("paintReleases", None), ("el", "rel-list"), ("el", "n-rel")], REL_ROWS=rows)
+    s.eq(got[1]["innerHTML"], "", "Releases, hidden, is not drawn")
+    s.eq(str(got[2]["textContent"]), "1", "but its badge counts the volumes it would list")
+    body = re.search(r"^function paintReleases\(.*?^}", app, re.S | re.M).group(0)
+    s.check("r.make()" in body, "and a row's markup is built when it is first drawn")
     badge = re.search(r"^function feedBadgeCount\(.*?^}", app, re.S | re.M).group(0)
     s.check("activeRows(false)" in badge,
             "the Updates badge asks for the period's rows without starting a load")

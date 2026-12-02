@@ -39,8 +39,10 @@ the function that selects those rows, run without building any elements.
 the app already treats it as optional. It is fetched after the first paint, and what needs it is
 filled in when it arrives.
 
-**4. Count the releases in the build.** The Releases badge comes from a count the build writes, and
-`works.json` is fetched when the Releases tab or a work page needs it.
+**4. Build Releases' markup when it is opened.** Planned as a count written by the build, which
+would have been a second producer of the rule for which volumes the tab lists (rubric R6). The app
+keeps building the rows, which the badge counts, and leaves each row's markup until the tab is
+opened. `works.json` is still fetched after the first paint, off the path the first screen waits on.
 
 **5. Ship the names the first screen needs.** `feed/names.json` is read on every surface in English
 and in the default bilingual view, so it cannot simply wait. The step finds what the first screen
@@ -77,3 +79,7 @@ lists. Startup drew seven lists (three, then all four again for the language) an
 on screen and starts Releases. The page builds 11,278 elements at startup instead of 35,297. The
 tab badges read the same counts as before: 278 updates, 3,358 works and 6,615 volumes at the
 default visibility.
+
+**Step 4.** Releases had drawn all 6,639 volume rows into a hidden tab at startup. It now builds
+their markup when opened, and then only for the rows on screen: 980 for the default twelve months.
+The page builds 9,416 elements at startup, down from 11,278, with the badges unchanged.

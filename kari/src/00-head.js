@@ -125,6 +125,8 @@ const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;
 let INDEX = [], FEED = null, SERIES = null, DETAIL = null, open = null;
 // The releases tab's rows, rendered once and then only filtered. See renderReleases.
 let REL_ROWS = [];
+/* The display preferences REL_ROWS was built under, so a change of one rebuilds them. */
+let REL_KEY = null;
 /* The updates tab is a 14-day window. Earlier months are separate files, fetched only when a reader
    asks for one, and kept once fetched: going back and forth between two months should not re-cost
    the download. META is feed/meta.json: everything in the old feed.json that was not a release row,

@@ -779,8 +779,10 @@ function navSync(push) {
    language, so a reader waited on the Works tab (about 2,300 elements) and the catalogue (about
    21,000, behind no button at all) twice before the first paint, to look at the updates. A change
    of preference or visibility now marks each list stale and draws only the one on screen; another
-   is drawn when its tab is opened. Releases keeps its own guard, `drawnKey`, and is not in here. */
-const LIST_TABS = { feed: () => renderFeed(), ser: () => renderSeries(), cat: () => renderCat() };
+   is drawn when its tab is opened. Releases also builds its rows while hidden, because its badge
+   counts them, and leaves their markup until it is opened. */
+const LIST_TABS = { feed: () => renderFeed(), ser: () => renderSeries(), cat: () => renderCat(),
+                    rel: () => renderReleases() };
 const STALE_TABS = new Set();
 
 function shownTab() {
@@ -810,7 +812,8 @@ function staleLists(...tabs) {
 function repaintAll() {
   if (!FEED) return;
   staleLists();
-  renderReleases();
+  // Releases hidden still needs its rows for the badge; on screen, staleLists has drawn it.
+  if (STALE_TABS.has('rel')) renderReleases();
   if (PAGE_WORK) renderWorkPage();
   // A RECORD PAGE IS A VIEW LIKE THE OTHERS. Language, romanisation style, name order and furigana
   // are preferences, so changing one repaints what is on screen; a credit page left alone would
@@ -2471,8 +2474,8 @@ async function renderReleases() {
   // date-format or spelling change left the tab stale. The list is built from the same place the
   // preferences live so a new one cannot be forgotten here without being forgotten there too.
   const drawnKey = RENDER_PREFS().join('|');
-  if (el('rel-list').dataset.drawn === drawnKey) return;
-  el('rel-list').dataset.drawn = drawnKey;
+  if (REL_KEY === drawnKey) { paintReleases(); return; }
+  REL_KEY = drawnKey;
   // works.json knows a work by its MADB id; the minted identifier that addresses a work page is
   // on the series row that joined them. Without this map a release links nowhere.
   const byMadb = new Map();
@@ -2577,7 +2580,9 @@ async function renderReleases() {
       // A PLACEHOLDER, because the row's html is built once per display preference and the
       // held-out control is a filter rather than a preference: flipping it must not rebuild 3,191
       // rows, and the mark it adds has to appear without one.
-      html: `<div class="relv">${bilingual(row)}</div>`,
+      // BUILT WHEN FIRST DRAWN. The badge needs the rows and not their markup, and building the
+      // markup of 6,600 volumes for a tab nobody had opened was most of what this function cost.
+      html: null, make: () => `<div class="relv">${bilingual(row)}</div>`,
     };
   });
   setRelOptions();
@@ -2620,6 +2625,14 @@ function inRelWindow(d, from) {
 
 function paintReleases() {
   if (!REL_ROWS.length) return;
+  // The unit is 巻, because what is listed is volumes and several of them may belong to one work.
+  // THE DENOMINATOR IS THE BODY, not everything ever built. A volume held out of the default
+  // listing is not part of "3191 volumes" while it is held out, and counting it there would put a
+  // number on screen that no setting of the controls can reach.
+  const body = REL_ROWS.filter(visShown);
+  el('n-rel').textContent = body.length;
+  // The badge above is for every tab; the list below only for this one, drawn when it is opened.
+  if (shownTab() !== 'rel' || PAGE_WORK || PAGE_REC) { STALE_TABS.add('rel'); return; }
   const q = norm(el('rq').value.trim()), pub = el('rpub').value, per = el('rperiod').value;
   const from = per === '' ? relWindow() : '';
   const rows = REL_ROWS.filter(r => {
@@ -2635,12 +2648,6 @@ function paintReleases() {
     if (!byMonth.has(r.m)) byMonth.set(r.m, []);
     byMonth.get(r.m).push(r);
   });
-  // The unit is 巻, because what is listed is volumes and several of them may belong to one work.
-  // THE DENOMINATOR IS THE BODY, not everything ever built. A volume held out of the default
-  // listing is not part of "3191 volumes" while it is held out, and counting it there would put a
-  // number on screen that no setting of the controls can reach.
-  const body = REL_ROWS.filter(visShown);
-  el('n-rel').textContent = body.length;
   el('rcount').textContent = rows.length === body.length
     ? `${rows.length} ${T('巻', 'volumes')}`
     : `${rows.length} ${T('巻表示', 'shown')}　·　${body.length} ${T('巻', 'volumes')}`;
@@ -2648,7 +2655,7 @@ function paintReleases() {
   el('rel-list').innerHTML = [...byMonth.entries()].map(([m, list]) =>
     `<div class="relmonth"><h3><time datetime="${esc(m)}">${
       esc(fmtDate(m))}</time></h3>${
-      list.map(r => r.html.replace('<!--vis-->', visTag(r))).join('')}</div>`).join('');
+      list.map(r => (r.html ??= r.make()).replace('<!--vis-->', visTag(r))).join('')}</div>`).join('');
 }
 
 function navApply(st) {
@@ -2770,7 +2777,6 @@ document.querySelectorAll('nav button').forEach(b => b.addEventListener('click',
   PAGE_REC = null;
   showSelectedTab();
   setNavHidden(false);
-  if (b.dataset.tab === 'rel') renderReleases();
   saveView();
   navSync(true);
 }));
@@ -4064,8 +4070,9 @@ function syncVis(from) {
 }
 
 function repaintLists() {
-  staleLists('feed', 'ser');
-  paintReleases();
+  staleLists('feed', 'ser', 'rel');
+  // Hidden, Releases repaints only its badge; on screen, staleLists has drawn it.
+  if (STALE_TABS.has('rel')) paintReleases();
   renderChips(shownTab());
 }
 
