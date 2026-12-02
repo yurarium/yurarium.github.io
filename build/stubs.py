@@ -27,6 +27,10 @@ generator must get right.
 import html
 import pathlib
 import re
+import sys
+
+sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+import namejoin                                                         # noqa: E402
 
 #: The site's name in a page title, as the app's own tab title spells it (`SITE_NAME` in
 #: kari/src/20-app.js). 仮 stays while the site is provisional.
@@ -83,6 +87,8 @@ def _english_for(work, names):
 def render(work, depth=2, names=None):
     """The stub for one work. `depth` is how far the file sits below the app's own directory."""
     up = "../" * depth
+    # THE ROW AS THE INTERFACE READS IT: a name record names.json already carries is not on the row.
+    work = namejoin.rejoin(work, names)
     title = work.get("work") or ""
     en = (work.get("work_en") or {}).get("en") or ""
     heading = both(title, en)

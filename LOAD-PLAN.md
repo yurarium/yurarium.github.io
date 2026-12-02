@@ -50,10 +50,12 @@ reads from it and ships that first, with the rest fetched after the first paint.
 screen draws must never fall back for want of a name that was on its way; the reader checks prove
 that the first part covers it.
 
-**6. Split `series.json`.** The Works list needs one line per work, and much of each row is evidence
-and provenance (`sourced_from`, `evidence`, `admitted_by`, the state bases) that only a work page
-shows. The list keeps what it draws, and the rest moves to a file fetched with the work page. The
-pipeline's interface check names `series.json`'s fields, so this step is a change to both
+**6. Shrink `series.json`.** Done first: each row carried its own copy of the work's and the
+author's name records, and 6,174 of them were the record `names.json` already keeps under that
+name, which the interface finds anyway when a row has none (`build/namejoin.py`). Considered next:
+much of each row is evidence and provenance (`sourced_from`, `evidence`, `admitted_by`, the state
+bases) that only a work page shows, and could move to a file fetched with the work page. The
+pipeline's interface check names `series.json`'s fields, so that part is a change to both
 repositories.
 
 **7. Hold the gain.** A reader check fails when the files the first screen waits on grow past a
@@ -74,12 +76,17 @@ Measured in a local copy of the site. The browser pane used for this was hidden,
 paint timings and its function timings varied by a factor of three between runs; the results are
 counted rather than timed where that is the honest measure.
 
-**Steps 1 and 2** landed together, because both are the same change to how a repaint reaches the
+Steps 1 and 2 landed together, because both are the same change to how a repaint reaches the
 lists. Startup drew seven lists (three, then all four again for the language) and now draws the one
 on screen and starts Releases. The page builds 11,278 elements at startup instead of 35,297. The
 tab badges read the same counts as before: 278 updates, 3,358 works and 6,615 volumes at the
 default visibility.
 
-**Step 4.** Releases had drawn all 6,639 volume rows into a hidden tab at startup. It now builds
+In step 4, Releases had drawn all 6,639 volume rows into a hidden tab at startup. It now builds
 their markup when opened, and then only for the rows on screen: 980 for the default twelve months.
 The page builds 9,416 elements at startup, down from 11,278, with the badges unchanged.
+
+Step 6's first part, the name records: `series.json` is 6.87 MB instead of 10.1 MB, and 0.61 MB on the wire
+instead of 1.25 MB. The English Works list renders identically from the old file and the new one
+(all 3,358 works, compared as text), every pre-rendered work page is byte-for-byte the same, and the
+reader checks report what they reported before.

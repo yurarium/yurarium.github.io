@@ -35,6 +35,7 @@ KARI = ROOT / "kari"
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
 import rules                                                            # noqa: E402
 import titlecase                                                        # noqa: E402
+import namejoin                                                         # noqa: E402
 
 #: CORRECTIONS TO PUBLISHED ROWS THE STORE NO LONGER BUILDS, one row at a time with the reason
 #: written down. The carry below keeps every such row as it was published, because an update that
@@ -120,7 +121,11 @@ def files(db, generated):
     for rec in (names.get("titles") or {}).values():
         titlecase.present(rec)
     out["feed/names.json"] = emit.as_text(names)
-    out["series.json"] = emit.as_text(titlecase.present_rows(emit.series(db, generated)))
+    # A ROW'S NAME RECORD SHIPS ONLY WHERE IT DIFFERS from the names entry the interface would find
+    # anyway: 2.7 MB of this file repeated names.json, which the first screen already loads.
+    series = titlecase.present_rows(emit.series(db, generated))
+    namejoin.drop(series, names)
+    out["series.json"] = emit.as_text(series)
     for name, text in emit.feed_files(db).items():
         out[name] = (emit.as_text(titlecase.present_rows(json.loads(text)))
                      if name.endswith(".json") else text)
