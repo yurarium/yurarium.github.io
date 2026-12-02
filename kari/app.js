@@ -3147,15 +3147,23 @@ function withdrawnLabel(s) {
     : T(`${ja}での掲載は終了`, `No longer on ${en}`);
 }
 
-/* WHETHER NO PLATFORM HAS SHOWN US THIS WORK FOR LONGER THAN THE BUILD HOLDS A WORK AT ITS LAST
-   LOOK (the pipeline's PERSISTENCE-PLAN §5b). Its state no longer ages, so a chapter predicted for
-   it would be reported overdue on days nobody looked. The number is the build's, from series.json. */
-function outOfSight(r, today) {
-  const days = SERIES && SERIES.stale_look_days;
-  const look = (r.sources || []).map(s => String(s.retrieved || '').slice(0, 10))
-    .filter(d => /^\d{4}-\d\d-\d\d$/.test(d)).sort().pop();
-  if (!days || !look) return false;
-  return (Date.parse(today) - Date.parse(look)) / 86400000 > days;
+/* WHETHER THE BUILD HOLDS THIS WORK AT ITS LAST LOOK (the pipeline's PERSISTENCE-PLAN §5b): no
+   platform has shown it to us for two weeks, so its state no longer ages. The build decides it, on
+   its own day and only for a state that ages, and publishes the day as `held_since`; this only
+   reads it, so the two cannot disagree. A chapter predicted for such a work would be reported
+   overdue on days nobody looked. */
+function outOfSight(r) {
+  return !!r.held_since;
+}
+
+/* WHAT A STATE BADGE SAYS IT MEANS. A held work's state is the state as of the day it is held at,
+   so its badge says so rather than claiming a chapter in the last 45 days of a year nobody looked
+   at. Each language is written whole. */
+function stateWhy(r) {
+  const why = (SSTATE[r.state] || SSTATE.unknown)[2];
+  if (!r.held_since) return why;
+  const day = fmtDate(r.held_since, { year: true });
+  return T(`${day}時点の状態。以降は未確認`, `${why}, as of ${day}; not checked since`);
 }
 
 /* Whether `platform` is one of the work's sources and the platform withdrew the work. */
@@ -3200,7 +3208,8 @@ function renderWorkPage() {
   // THE BADGE IS THE LABEL; THE SENTENCE IS THE TOOLTIP. stateLabel joins the two for a value in a
   // list of values, and used as a badge it put "published in volumes; no web serialisation we
   // track" where 単行本 belongs, which is an explanation of our own wearing the place of a name.
-  const [slbl, scls, sdesc] = SSTATE[r.state] || SSTATE.unknown;
+  const [slbl, scls] = SSTATE[r.state] || SSTATE.unknown;
+  const sdesc = stateWhy(r);
   // THE PAGE ALWAYS SAYS SO, whether or not the reader has opted the listing back in. A citation
   // resolves here directly, and arriving at a work with no idea why it is not in the list is worse
   // than being told. `visTag` is silent unless the reader opted in, so the mark is built here.
@@ -4484,7 +4493,7 @@ function predictedRows(now) {
     // Dormant joins them. Its interval keeps predicting a chapter that is not coming, which is
     // most of what an overdue list fills up with if nothing stops it.
     if (r.state === 'completed' || r.state === 'oneshot' || r.state === 'dormant') continue;
-    if (outOfSight(r, today)) continue;
+    if (outOfSight(r)) continue;
     /* A PLATFORM THAT WITHDREW THE WORK PUBLISHES NO NEXT CHAPTER OF IT, so a predicted row never
        speaks for one, links to it or names it under `also on`. A work every one of whose sources
        is withdrawn has no platform to predict on. */
@@ -5314,7 +5323,8 @@ function renderSeries() {
   paintBadges();
   el('sempty').hidden = rows.length > 0;
   el('serlist').innerHTML = drawn.map(r => {
-    const [lbl, cls, why] = SSTATE[r.state] || SSTATE.unknown;
+    const [lbl, cls] = SSTATE[r.state] || SSTATE.unknown;
+    const why = stateWhy(r);
     // Free count is the reader's actual question: not "is it free" but "how much of it is".
     // "全話無料" of a single chapter is a category error. There is no proportion to state, only
     // whether the thing is free. A two-part 読切 is different: those genuinely differ in access

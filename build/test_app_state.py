@@ -201,18 +201,31 @@ def withdrawn_sources(s, app):
          "address chosen before the withdrawn source was set aside")
     s.eq(by.get("w3b", {}).get("also_on"), [], "and the withdrawn platform is not named as also on")
     s.check("w4" not in by, "a work every platform withdrew has no predicted chapter")
-    held = {"stale_look_days": 14, "series": [
+    held = {"series": [
         {"id": "h1", "work": "見えない", "state": "slow", "first": "2026-01-01",
-         "latest": "2026-06-01", "chapters": 12,
+         "latest": "2026-06-01", "chapters": 12, "held_since": "2026-08-02",
          "sources": [{"platform": "P", "url": "https://p.example/h1", "retrieved": "2026-08-02"}]},
         {"id": "h2", "work": "見える", "state": "slow", "first": "2026-01-01",
          "latest": "2026-06-01", "chapters": 12,
          "sources": [{"platform": "P", "url": "https://p.example/h2", "retrieved": "2026-08-02"},
-                     {"platform": "Q", "url": "https://q.example/h2", "retrieved": "2026-12-01"}]}]}
+                     {"platform": "Q", "url": "https://q.example/h2", "retrieved": "2026-12-01"}]},
+        {"id": "h3", "work": "終わった", "state": "completed", "latest": "2026-06-01",
+         "sources": [{"platform": "P", "url": "https://p.example/h3", "retrieved": "2026-08-02"}]}]}
     got = {r["wid"] for r in values([("predictedRows", JST_EARLY)], SERIES=held)[0]}
     s.check("h1" not in got and "h2" in got,
-            "a work no platform has shown us for longer than the build's hold has no predicted "
-            "chapter, while one a platform answered yesterday keeps its prediction")
+            "a work the build holds has no predicted chapter, while one it does not keeps its "
+            "prediction")
+    whys = values([("stateWhy", w) for w in held["series"]], SERIES=held, LANG="en")
+    s.check("as of 2026-08-02; not checked since" in whys[0]
+            and not any("not checked" in w for w in whys[1:]),
+            "a held work's badge says its state is as of the held day; one in sight, and an ending, "
+            "which the build never holds, do not")
+    ja = values([("stateWhy", held["series"][0])], SERIES=held, LANG="ja")[0]
+    s.check("未確認" in ja and not any(c.isascii() and c.isalpha() for c in ja),
+            "and in Japanese it is Japanese throughout")
+    for fn in ("renderSeries", "renderWorkPage"):
+        body = re.search(rf"^function {fn}\(.*?^}}", app, re.S | re.M).group(0)
+        s.check("stateWhy(r)" in body, f"{fn} titles its state badge through stateWhy")
     s.eq(by.get("w5", {}).get("url"), "https://r.example/w5",
          "a refusal is a fact about us, so the work is predicted on that platform as before")
     chip = values([("goneChip", {"platform": "P", "standing": "withdrawn", "chapters": 7,
