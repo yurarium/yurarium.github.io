@@ -4054,10 +4054,12 @@ function stateLabel(r) {
    expiries. Announcing those as release dates would be a confident wrong answer. */
 async function renderReleases() {
   // works.json is the same file a work page lists its volumes from, fetched once and shared.
-  // A failure leaves the tab undrawn, so the next visit to it tries again.
+  // A failure leaves the tab undrawn AND MARKED, so the next visit to it tries again: showing the
+  // tab cleared the mark before this load, and a failed load left nothing to retry it.
   let WORKS;
   try { WORKS = await worksData(); } catch (e) {
     el('rcount').textContent = WORKS_FAILED();
+    STALE_TABS.add('rel');
     return;
   }
   // Drawn once per SETTING. The guard exists so a tab click does not rebuild 640 rows, and it has
