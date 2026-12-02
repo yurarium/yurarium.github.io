@@ -1407,11 +1407,16 @@ function platBoth(n) {
   return LANG === 'en' ? en : LANG === 'ja' ? n : `${n} / ${en}`;
 }
 
+/* A platform's English name, or the name itself where none is shipped. Absent from the map means
+   already Latin, or no rendering worth asserting. */
+function platEn(n) {
+  const shipped = (typeof NAMES !== 'undefined' && NAMES && NAMES.platforms) || PLAT_EN;
+  return shipped[n] || n || '';
+}
+
 function platName(n) {
   // A name, not a phrase: shown as one or the other, never "ガンガンONLINE / GANGAN ONLINE".
-  // That doubles the width of a meta line for no gain. Absent from the map means already Latin,
-  // or no rendering worth asserting.
-  const shipped = (typeof NAMES !== 'undefined' && NAMES && NAMES.platforms) || PLAT_EN;
-  return (LANG === 'en' && shipped[n]) || n || '';
+  // That doubles the width of a meta line for no gain.
+  return LANG === 'en' ? platEn(n) : (n || '');
 }
 

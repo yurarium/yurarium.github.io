@@ -86,5 +86,28 @@ def main(s):
     s.check("brand-new-kind" in html, "a queue of a kind this script does not know is still listed")
 
 
+    # WHO IS REFUSING US is listed by platform, and a document without the section draws none.
+    doc = {"generated": "2026-12-02", "standing": {
+        "refused": [{"platform": "コミックX", "works": 3, "since": "2026-10-22",
+                     "last_confirmed": "2026-10-21"}], "withdrawn": 4}}
+    html = page("ok", doc)["html"]
+    s.check("コミックX" in html and "2026-10-22" in html and "refusing" in html.lower(),
+            "a platform refusing us is listed with the day it began")
+    s.check("One platform is refusing us. Its 3 works keep what was last read from it." in html,
+            "and the English says one platform and its works in the singular and plural each needs")
+    doc2 = {"generated": "2026-12-02", "standing": {"refused": [
+        {"platform": "A", "works": 1, "since": "2026-10-22"},
+        {"platform": "B", "works": 2, "since": "2026-10-23"}], "withdrawn": 1}}
+    html2 = page("ok", doc2)["html"]
+    s.check("2 platforms are refusing us. Their 3 works keep what was last read from them." in html2
+            and "One source was withdrawn" in html2,
+            "two platforms read in the plural, and one withdrawal in the singular")
+    s.check("4 sources were withdrawn" in html or "4 件の掲載" in html,
+            "and the withdrawals are counted, each shown on its work's page")
+    html = page("ok", {"generated": "2026-12-02"})["html"]
+    s.check("refusing us" not in html and "取得を拒否" not in html,
+            "a document written before sources carried a standing has no such section")
+
+
 if __name__ == "__main__":
     sys.exit(testkit.run(main, __file__))

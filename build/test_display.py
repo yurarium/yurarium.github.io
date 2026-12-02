@@ -51,6 +51,18 @@ def attributes_of(html):
     return re.findall(r'(\w[\w-]*)="([^"]*)"', html)
 
 
+def withdrawn(s):
+    """A source the platform withdrew reads in the owner's words, with the day it was last seen."""
+    src = {"platform": "裏サンデー", "standing": "withdrawn", "standing_since": "2026-12-02",
+           "retrieved": "2026-11-30"}
+    names = {"titles": {}, "platforms": {"裏サンデー": "Ura Sunday"}}
+    got = [interface.render([("withdrawnLabel", src)], names=names, prefs={"LANG": lang})[0]["text"]
+           for lang in ("en", "ja")]
+    s.check(got[0].startswith("No longer on Ura Sunday") and "last seen 2026-11-30" in got[0],
+            f"English says no longer on the platform and when it was last seen: {got[0]!r}")
+    s.check("掲載は終了" in got[1] and "2026-11-30" in got[1], f"and the Japanese says it too: {got[1]!r}")
+
+
 def main(s):
     try:
         interface.render([("publisherPartsHtml", WITH_DISTRIBUTOR)], names=NAMES,
@@ -58,6 +70,7 @@ def main(s):
     except interface.Unavailable as e:
         s.check(None, f"node is needed to run the shipped interface and is not available: {e}")
         return
+    withdrawn(s)
 
     def parts(lang):
         got = interface.render([("publisherPartsHtml", WITH_DISTRIBUTOR)], names=NAMES,

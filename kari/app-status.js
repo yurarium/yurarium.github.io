@@ -137,6 +137,34 @@ function connectors(d) {
              cell: x => x.checked_rows ? `<span class="${x.malformed ? 'st-old' : ''}">${esc(x.malformed)}</span>` : '—' }], c));
 }
 
+/* WHO IS REFUSING US. A platform that will not show us a page is a fact about this project, not
+   about the manga, so it is said here and nowhere on a work (the pipeline's PERSISTENCE-PLAN §4).
+   Each work keeps what was last read from that platform, and its status counts silence only up to
+   the day it was last confirmed. */
+function standing(d) {
+  const sd = d.standing;
+  // A DOCUMENT WRITTEN BEFORE SOURCES CARRIED A STANDING has no section.
+  if (!sd) return '';
+  const r = sd.refused || [];
+  const works = r.reduce((n, x) => n + (x.works || 0), 0);
+  const lede = esc(r.length
+    ? T(`${r.length} 件のプラットフォームが取得を拒否している。該当する ${works} 件の作品は最後に確認した内容のまま。`,
+        // THE PLATFORM COUNT CHOOSES THE PRONOUN, the work count the verb: one platform refusing
+        // three works is "its 3 works ... from it".
+        `${r.length === 1 ? 'One platform is' : `${r.length} platforms are`} refusing us. ${
+          r.length === 1 ? 'Its' : 'Their'} ${works === 1 ? 'one work keeps' : `${works} works keep`
+          } what was last read from ${r.length === 1 ? 'it' : 'them'}.`)
+    : T('取得を拒否しているプラットフォームはない。', 'No platform is refusing us.'))
+    + (sd.withdrawn ? ' ' + esc(T(`${sd.withdrawn} 件の掲載がプラットフォーム側で終了し、作品ページに表示している。`,
+        sd.withdrawn === 1 ? 'One source was withdrawn by its platform, and the work\'s page says so.'
+          : `${sd.withdrawn} sources were withdrawn by their platform, and each work's page says so.`)) : '');
+  return section(T('取得の拒否', 'Platforms refusing us'), lede, T('拒否中のプラットフォーム', 'Refusing platforms'),
+    r.length ? table([{ h: T('プラットフォーム', 'platform'), cell: x => esc(x.platform) },
+           { h: T('拒否開始', 'refusing since'), cell: x => esc(x.since || '—') },
+           { h: T('最終確認', 'last confirmed'), cell: x => esc(x.last_confirmed || '—') },
+           { h: T('作品', 'works'), num: true, cell: x => esc(x.works) }], r) : '');
+}
+
 function sourceHealth(d) {
   const h = d.source_health;
   // A DOCUMENT WRITTEN BEFORE THE STORE CARRIED THE LEDGER has no section, and the page shows none
@@ -217,7 +245,7 @@ function gate(d) {
 
 function render(d) {
   document.getElementById('st').innerHTML =
-    lastRun(d) + sourceHealth(d) + connectors(d) + outstanding(d) + stats(d) + gate(d) +
+    lastRun(d) + sourceHealth(d) + standing(d) + connectors(d) + outstanding(d) + stats(d) + gate(d) +
     `<p class="dim" style="font-size:.85em">${esc(T('生成: ', 'generated '))}${esc(d.generated)}</p>`;
 }
 

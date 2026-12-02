@@ -470,6 +470,8 @@
   .src{font-size:.75rem;color:var(--dim);background:var(--line);border-radius:3px;
     padding:.05rem .4rem;white-space:nowrap;text-decoration:none}
   a.src:hover{background:var(--accent-bg);color:var(--accent)}
+  .src.src-gone{background:none;border:1px dashed var(--line);white-space:normal;max-width:100%}
+  .wp-gone{color:var(--dim)}
   .src .srcn{color:var(--faint);margin-left:.3rem;font-variant-numeric:tabular-nums}
   .src .fmt{color:var(--accent);font-weight:600}
   .rel .plat::before{content:"· ";color:var(--faint)}

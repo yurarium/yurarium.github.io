@@ -1582,12 +1582,17 @@ function platBoth(n) {
   return LANG === 'en' ? en : LANG === 'ja' ? n : `${n} / ${en}`;
 }
 
+/* A platform's English name, or the name itself where none is shipped. Absent from the map means
+   already Latin, or no rendering worth asserting. */
+function platEn(n) {
+  const shipped = (typeof NAMES !== 'undefined' && NAMES && NAMES.platforms) || PLAT_EN;
+  return shipped[n] || n || '';
+}
+
 function platName(n) {
   // A name, not a phrase: shown as one or the other, never "ガンガンONLINE / GANGAN ONLINE".
-  // That doubles the width of a meta line for no gain. Absent from the map means already Latin,
-  // or no rendering worth asserting.
-  const shipped = (typeof NAMES !== 'undefined' && NAMES && NAMES.platforms) || PLAT_EN;
-  return (LANG === 'en' && shipped[n]) || n || '';
+  // That doubles the width of a meta line for no gain.
+  return LANG === 'en' ? platEn(n) : (n || '');
 }
 
 /* ── WORKS HELD OUT OF THE DEFAULT LISTING ────────────────────────────────────────────────────
@@ -3129,6 +3134,33 @@ function accessLine(r) {
   return LANG === 'ja' ? say(true) : LANG === 'en' ? say(false) : `${say(true)} / ${say(false)}`;
 }
 
+/* "No longer on <platform> (last seen <date>)", the owner's wording for a source the platform
+   withdrew. "Last seen" is the day the platform last confirmed the work. */
+function withdrawnLabel(s) {
+  const seen = s.retrieved || s.standing_since;
+  // EACH HALF NAMES THE PLATFORM IN ITS OWN LANGUAGE, the English half by `platEn`, which is what
+  // `platName` shows in English mode.
+  const ja = s.platform || '', en = platEn(ja);
+  return seen
+    ? T(`${ja}での掲載は終了（最終確認 ${fmtDate(seen, { year: true })}）`,
+        `No longer on ${en} (last seen ${fmtDate(seen, { year: true })})`)
+    : T(`${ja}での掲載は終了`, `No longer on ${en}`);
+}
+
+/* Whether `platform` is one of the work's sources and the platform withdrew the work. */
+function withdrawnFrom(r, platform) {
+  return !!platform && (r.sources || []).some(s => s.platform === platform
+                                                   && s.standing === 'withdrawn');
+}
+
+/* A withdrawn source as a chip, on the work page and in the catalogue alike: named in the owner's
+   words and not a link, since the address leads nowhere, with no tooltip claiming chapters can be
+   read there. */
+function goneChip(s) {
+  return `<span class="src src-gone">${esc(withdrawnLabel(s))}<span class="srcn">${
+    esc(s.chapters)}${s.partial ? '+' : ''}</span></span>`;
+}
+
 function renderWorkPage() {
   // SERIES MAY BE ABSENT. series.json is fetched with a catch so the rest of the site works without
   // it, and a work deep link is applied before the feed is drawn, so reading `SERIES.series` here
@@ -3175,6 +3207,12 @@ function renderWorkPage() {
     const n = `<span class="srcn">${esc(s.chapters)}${s.partial ? '+' : ''}</span>`;
     const tip = T(`${s.chapters}話をここで確認${f ? `、うち${f}話が無料` : ''}`,
                   `${s.chapters} chapters here${f ? `, ${f} of them free` : ''}`);
+    /* A SOURCE THE PLATFORM WITHDREW IS A FACT ABOUT WHERE THE WORK CAN BE READ, so the page says
+       it in the owner's words (the pipeline's PERSISTENCE-PLAN §4): the platform said for seven
+       nights that the work is not there, or the platform closed. The address leads nowhere, so it
+       is not a link. "Last seen" is the day the platform last confirmed the work. A refusal is a
+       fact about us and is on the status page instead. */
+    if (s.standing === 'withdrawn') return goneChip(s);
     const body = `${esc(platBoth(s.platform))}${n}`;
     return s.url
       ? `<a class="src" href="${esc(s.url)}" target="_blank" rel="noopener noreferrer nofollow"
@@ -3281,7 +3319,10 @@ function renderWorkPage() {
      the work runs on several and answers nothing when it runs on one: 裏世界ピクニック printed
      `Next chapter: 2026-08-16` and then `GANGAN ONLINE` directly under the single row that had just
      named GANGAN ONLINE. */
-  const nx = (r.stated_next || {}).next_update || '';
+  // NOT FROM A PLATFORM THAT WITHDREW THE WORK, whose last stated date was carried from its last
+  // capture and announces a chapter it will not publish.
+  const nx = withdrawnFrom(r, (r.stated_next || {}).platform) ? ''
+    : (r.stated_next || {}).next_update || '';
   // ASKED OF THE SAME RECORD `nx` CAME FROM. The line above tolerates a work that states no next
   // update, `(r.stated_next || {})`, and this one read `r.stated_next.platform` behind a test of
   // how many sources the work has, which is a different question. So every work with more than one
@@ -3358,7 +3399,11 @@ function renderWorkPage() {
                    s.priced ? T(`${s.priced}話有料`, `${s.priced} to buy`) : '',
                    unsaid ? T(`${unsaid}話は不明`, `${unsaid} not recorded`) : '']
       .filter(Boolean).join(SEP);
-    const nm = s.url
+    /* A SOURCE THE PLATFORM WITHDREW is named in the owner's words and is not a link: the address
+       leads nowhere. Its chapters stay in the row, because they were published there. */
+    const nm = s.standing === 'withdrawn'
+      ? `<span class="wp-gone">${esc(withdrawnLabel(s))}</span>`
+      : s.url
       ? `<a href="${esc(s.url)}" target="_blank" rel="noopener noreferrer nofollow">${
            esc(platBoth(s.platform))}</a>`
       : esc(platBoth(s.platform));
@@ -4428,7 +4473,12 @@ function predictedRows(now) {
     // Dormant joins them. Its interval keeps predicting a chapter that is not coming, which is
     // most of what an overdue list fills up with if nothing stops it.
     if (r.state === 'completed' || r.state === 'oneshot' || r.state === 'dormant') continue;
-    const src = (r.sources || [])[0] || {};
+    /* A PLATFORM THAT WITHDREW THE WORK PUBLISHES NO NEXT CHAPTER OF IT, so a predicted row never
+       speaks for one, links to it or names it under `also on`. A work every one of whose sources
+       is withdrawn has no platform to predict on. */
+    const live = (r.sources || []).filter(s => s.standing !== 'withdrawn');
+    if ((r.sources || []).length && !live.length) continue;
+    const src = live[0] || {};
     // ANNOUNCED BEATS AVERAGED, and says so. A platform printing 次回無料更新は8/21 has stated a
     // date; an interval worked out from past chapters is our arithmetic about its habits. Both
     // belong on this tab and they are not the same kind of claim, so the row carries which it is
@@ -4451,22 +4501,26 @@ function predictedRows(now) {
     // comic-walker URL beside the Niconico one; nothing had to be captured, the row simply took
     // its name from one field and its address from another. `showing` is the platform this row
     // speaks for and everything below is derived from it.
-    const forPlat = name => (r.sources || []).find(s => s.platform === name) || null;
+    const forPlat = name => live.find(s => s.platform === name) || null;
     const rowFor = (showing, fallback) => {
       const on = showing || fallback || src.platform;
       const own = forPlat(on);
       return { work: r.work, work_en: r.work_en, author: r.author, author_en: r.author_en,
                wid: r.id,
-               also_on: (r.sources || []).map(s => s.platform)
-                          .filter(p => p && p !== on),
-               url: (own && own.url) || r.url || src.url,
+               also_on: live.map(s => s.platform).filter(p => p && p !== on),
+               // THE HEADLINE ADDRESS ONLY WHERE NO SOURCE WAS WITHDRAWN: it is the chosen offer's,
+               // chosen before anything here filtered, so it can be the withdrawn one.
+               url: (own && own.url) || src.url
+                    || (live.length === (r.sources || []).length ? r.url : null),
                predicted: true, type: 'chapter', access_modes: [] };
     };
     const base = rowFor(null, src.platform);
     // A date the platform named, or the next one its stated rhythm falls on. The second is
     // computed at build time, because turning 毎月第3金曜 into a date is logic that already exists
     // and is tested, and a second copy of it here would be a second thing to keep right.
-    const sn = r.stated_next || {};
+    // AN ANNOUNCEMENT BY A PLATFORM THAT WITHDREW THE WORK announces nothing: the date was carried
+    // from its last capture, and the row would name and link the platform that no longer has it.
+    const sn = withdrawnFrom(r, (r.stated_next || {}).platform) ? {} : (r.stated_next || {});
     const stated = sn.next_update || sn.next_from_cadence;
     if (stated) {
       if (stated > horizonISO) continue;
@@ -5330,6 +5384,7 @@ function renderSeries() {
           // And each is a LINK to that platform. A chip naming a place you can read something, that
           // you cannot click, is a worse version of the row's single link. The whole reason to
           // list sources is so a reader can choose one.
+          if (s.standing === 'withdrawn') return goneChip(s);
           const f = s.free + s.free_timed;
           const tip = `${s.chapters}${s.partial ? '+' : ''} chapters held here${
               f ? `, ${f} free` : ''}${s.priced ? `, ${s.priced} paid` : ''}`;

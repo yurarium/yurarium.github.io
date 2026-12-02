@@ -57,6 +57,7 @@ def main(s):
         return
     app = pathlib.Path(interface.APP_JS).read_text(encoding="utf-8")
     today(s)
+    withdrawn_sources(s, app)
     releases_window(s)
     preferences(s, app)
     badge(s, app)
@@ -162,6 +163,59 @@ def today(s):
                      .read_text(encoding="utf-8"), re.S | re.M).group(0)
     s.check("todayISO(" in body and "new Date()" not in body,
             "predictedRows asks todayISO for today rather than reading the clock itself")
+
+
+def withdrawn_sources(s, app):
+    """A source the platform withdrew is never offered as a place to read the work."""
+    series = {"series": [
+        {"id": "w3", "work": "移った", "state": "ongoing",
+         "sources": [{"platform": "P", "url": "https://p.example/w3", "standing": "withdrawn",
+                      "retrieved": "2026-11-30"},
+                     {"platform": "Q", "url": "https://q.example/w3"}],
+         "stated_next": {"next_update": "2026-12-09", "platform": "P"}},
+        {"id": "w3b", "work": "移った後", "state": "ongoing", "url": "https://p.example/w3b",
+         "first": "2026-09-01", "latest": "2026-11-25", "chapters": 13,
+         "sources": [{"platform": "P", "url": "https://p.example/w3b", "standing": "withdrawn"},
+                     {"platform": "Q", "url": "https://q.example/w3b"}],
+         "stated_next": {"next_update": "2026-12-09", "platform": "P"}},
+        {"id": "w3c", "work": "住所のない", "state": "ongoing", "url": "https://p.example/w3c",
+         "first": "2026-09-01", "latest": "2026-11-25", "chapters": 13,
+         "sources": [{"platform": "P", "url": "https://p.example/w3c", "standing": "withdrawn"},
+                     {"platform": "Q"}]},
+        {"id": "w4", "work": "消えた", "state": "ongoing",
+         "sources": [{"platform": "P", "url": "https://p.example/w4", "standing": "withdrawn"}],
+         "stated_next": {"next_update": "2026-12-09"}},
+        {"id": "w5", "work": "断られた", "state": "ongoing",
+         "sources": [{"platform": "R", "url": "https://r.example/w5", "standing": "refused"}],
+         "stated_next": {"next_update": "2026-12-09"}},
+    ]}
+    by = {r["wid"]: r for r in values([("predictedRows", JST_EARLY)], SERIES=series)[0]}
+    s.check("w3" not in by,
+            "a date only the platform that withdrew the work announced is not announced, and with "
+            "no rhythm of its own to predict from the work has no row")
+    s.eq((by.get("w3b", {}).get("plat"), by.get("w3b", {}).get("url")),
+         ("Q", "https://q.example/w3b"),
+         "the work is predicted on the platform still carrying it, at that platform's address")
+    s.eq((by.get("w3c", {}).get("plat"), by.get("w3c", {}).get("url")), ("Q", None),
+         "and where that platform gives no address the row links nothing, never the headline "
+         "address chosen before the withdrawn source was set aside")
+    s.eq(by.get("w3b", {}).get("also_on"), [], "and the withdrawn platform is not named as also on")
+    s.check("w4" not in by, "a work every platform withdrew has no predicted chapter")
+    s.eq(by.get("w5", {}).get("url"), "https://r.example/w5",
+         "a refusal is a fact about us, so the work is predicted on that platform as before")
+    chip = values([("goneChip", {"platform": "P", "standing": "withdrawn", "chapters": 7,
+                                 "retrieved": "2026-11-30"})], LANG="en")[0]
+    s.check("No longer on P" in chip and "<a " not in chip and "title=" not in chip,
+            "a withdrawn chip names the platform in the owner's words, links nowhere and claims "
+            "nothing in a tooltip")
+    # EVERY PLACE A SOURCE IS DRAWN ASKS. The catalogue row, the work page's chip and its platform
+    # table each draw sources on their own, and one of them forgetting is the fault.
+    for fn, mark in (("renderSeries", "goneChip(s)"), ("renderWorkPage", "goneChip(s)"),
+                     ("renderWorkPage", "withdrawnLabel(s)"),
+                     ("renderWorkPage", "withdrawnFrom(r, (r.stated_next || {}).platform)"),
+                     ("predictedRows", "withdrawnFrom(r, (r.stated_next || {}).platform)")):
+        body = re.search(rf"^function {fn}\(.*?^}}", app, re.S | re.M).group(0)
+        s.check(mark in body, f"{fn} draws a withdrawn source through {mark}")
 
 
 def releases_window(s):

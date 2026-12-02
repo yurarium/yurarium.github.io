@@ -83,8 +83,11 @@ def corrections(path=None):
 #: `2c8a7964d8528cb5` adds `work_carried`: a work no source answers for any more, kept as the last
 #: published store held it (the pipeline's PERSISTENCE-PLAN step 6). Nothing here reads it yet; a
 #: store carrying it is otherwise the same shape.
+#: `db7a3abe349a0f24` adds `offer.standing` and `offer.standing_since` (PERSISTENCE-PLAN steps 4
+#: and 5): a source the platform withdrew is drawn on the work page as "No longer on …", and the
+#: platforms refusing us are listed on the status page. A store without them draws neither.
 KNOWN_SCHEMAS = ("5eaea5c57b33455d", "0bf35cb71a9c480c", "e695e91aab5e9372", "d38fd8cce4898a71",
-                 "2c8a7964d8528cb5")
+                 "2c8a7964d8528cb5", "db7a3abe349a0f24")
 
 
 def open_store(path):
