@@ -201,6 +201,18 @@ def withdrawn_sources(s, app):
          "address chosen before the withdrawn source was set aside")
     s.eq(by.get("w3b", {}).get("also_on"), [], "and the withdrawn platform is not named as also on")
     s.check("w4" not in by, "a work every platform withdrew has no predicted chapter")
+    held = {"stale_look_days": 14, "series": [
+        {"id": "h1", "work": "見えない", "state": "slow", "first": "2026-01-01",
+         "latest": "2026-06-01", "chapters": 12,
+         "sources": [{"platform": "P", "url": "https://p.example/h1", "retrieved": "2026-08-02"}]},
+        {"id": "h2", "work": "見える", "state": "slow", "first": "2026-01-01",
+         "latest": "2026-06-01", "chapters": 12,
+         "sources": [{"platform": "P", "url": "https://p.example/h2", "retrieved": "2026-08-02"},
+                     {"platform": "Q", "url": "https://q.example/h2", "retrieved": "2026-12-01"}]}]}
+    got = {r["wid"] for r in values([("predictedRows", JST_EARLY)], SERIES=held)[0]}
+    s.check("h1" not in got and "h2" in got,
+            "a work no platform has shown us for longer than the build's hold has no predicted "
+            "chapter, while one a platform answered yesterday keeps its prediction")
     s.eq(by.get("w5", {}).get("url"), "https://r.example/w5",
          "a refusal is a fact about us, so the work is predicted on that platform as before")
     chip = values([("goneChip", {"platform": "P", "standing": "withdrawn", "chapters": 7,

@@ -3147,6 +3147,17 @@ function withdrawnLabel(s) {
     : T(`${ja}での掲載は終了`, `No longer on ${en}`);
 }
 
+/* WHETHER NO PLATFORM HAS SHOWN US THIS WORK FOR LONGER THAN THE BUILD HOLDS A WORK AT ITS LAST
+   LOOK (the pipeline's PERSISTENCE-PLAN §5b). Its state no longer ages, so a chapter predicted for
+   it would be reported overdue on days nobody looked. The number is the build's, from series.json. */
+function outOfSight(r, today) {
+  const days = SERIES && SERIES.stale_look_days;
+  const look = (r.sources || []).map(s => String(s.retrieved || '').slice(0, 10))
+    .filter(d => /^\d{4}-\d\d-\d\d$/.test(d)).sort().pop();
+  if (!days || !look) return false;
+  return (Date.parse(today) - Date.parse(look)) / 86400000 > days;
+}
+
 /* Whether `platform` is one of the work's sources and the platform withdrew the work. */
 function withdrawnFrom(r, platform) {
   return !!platform && (r.sources || []).some(s => s.platform === platform
@@ -4473,6 +4484,7 @@ function predictedRows(now) {
     // Dormant joins them. Its interval keeps predicting a chapter that is not coming, which is
     // most of what an overdue list fills up with if nothing stops it.
     if (r.state === 'completed' || r.state === 'oneshot' || r.state === 'dormant') continue;
+    if (outOfSight(r, today)) continue;
     /* A PLATFORM THAT WITHDREW THE WORK PUBLISHES NO NEXT CHAPTER OF IT, so a predicted row never
        speaks for one, links to it or names it under `also on`. A work every one of whose sources
        is withdrawn has no platform to predict on. */
