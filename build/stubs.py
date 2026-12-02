@@ -229,7 +229,11 @@ def main(argv=None):
     works = doc["series"]
     site = pathlib.Path(a.site)
     names_at = pathlib.Path(a.names)
-    names = json.loads(names_at.read_text()) if names_at.exists() else {}
+    # REQUIRED. A series row no longer carries a name record names.json repeats, so a run without
+    # the file wrote a Japanese-only heading on nearly every stub and said nothing.
+    if not names_at.exists():
+        raise SystemExit(f"stubs: {names_at} is needed for the English on every page and is absent")
+    names = json.loads(names_at.read_text())
     files = written(a.root, works, doc.get("merged") or {}, names)
     for rel, body in files.items():
         p = site / rel

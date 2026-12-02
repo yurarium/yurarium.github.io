@@ -106,5 +106,20 @@ def main(s):
             "the canonical link included, which is the one a search engine reads")
 
 
+    # WITHOUT THE NAMES FILE THERE IS NOTHING TO WRITE. A series row no longer carries a name record
+    # names.json repeats, so a run without it wrote a Japanese-only heading on nearly every stub.
+    import json
+    import tempfile
+    with tempfile.TemporaryDirectory() as d:
+        series = pathlib.Path(d) / "series.json"
+        series.write_text(json.dumps({"series": [WORK]}), encoding="utf-8")
+        try:
+            stubs.main(["--series", str(series), "--site", d, "--names", str(pathlib.Path(d) / "none")])
+            s.check(False, "a run with no names file is refused")
+        except SystemExit as e:
+            s.check("needed" in str(e), "a run with no names file is refused, and says what is missing")
+        s.check(not (pathlib.Path(d) / "work").exists(), "and writes no page")
+
+
 if __name__ == "__main__":
     raise SystemExit(testkit.run(main, pathlib.Path(__file__).name))

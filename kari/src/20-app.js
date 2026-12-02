@@ -4262,6 +4262,9 @@ function wireClearPrefs() {
 // build: 運命は役に立たない sat at a stale 6/10 through a hard reload while the file on disk said
 // 13. A bibliographic feed that silently serves yesterday is worse than one that loads slowly.
 const DATA = f => fetch('data/' + f, { cache: 'no-cache' }).then(r => r.json());
+/* A FILE THE PAGE IS NOT DRAWN WITHOUT, asked for a second time a second later. A failure the second
+   time fails the boot, and the reader is told the data could not be loaded. */
+const REQUIRED = f => DATA(f).catch(() => new Promise(ok => setTimeout(ok, 1000)).then(() => DATA(f)));
 Promise.all([
   DATA('index.json'),
   // Not feed.json. That file was 1.3 MB and every visitor downloaded all of it to render the first
@@ -4273,9 +4276,13 @@ Promise.all([
   // Names, keyed by folded title/author, joined onto rows at render time: see nameFor(). Shipped
   // apart from the rows so an archived month, which is never rewritten, still gets current ones.
   // PUBLISHERS RIDE IN THE SAME FILE. They were a second fetch of a second file written by a
-  // second script, and a company name is a name like the other two. Absent means every publisher
-  // renders as Japanese, which is the fallback the whole naming design already takes.
-  DATA('feed/names.json').catch(() => null),
+  // second script, and a company name is a name like the other two.
+  // REQUIRED. Every title, byline and episode drawn in English, in both languages or with furigana
+  // comes from this file, and so do the search keys, the imprint spellings and the credit
+  // divisions in every language; a series row no longer repeats the names it holds. Without it
+  // each name was drawn as a mechanical romanisation marked as unattested: a failed load shown to
+  // a reader as a statement about the name. Asked for twice, then the page says it could not load.
+  REQUIRED('feed/names.json'),
   // SPELLING TO CREDIT IDENTIFIER, so a search reaches a person by any spelling the registry
   // unifies. 45 KB, against credits.json's 457: the works hang off `ci` on the index rows already
   // loaded, so a query about a person never fetches the credit records. Absent means the search
@@ -4283,8 +4290,9 @@ Promise.all([
   DATA('feed/credit-keys.json').catch(() => null),
 ]).then(([idx, feed, series, meta, names, creditKeys]) => {
   CREDIT_KEYS = creditKeys || null;
-  NAMES = names && names.titles ? names : null;
-  PUBS = (names && names.publishers) || null;
+  if (!names || !names.titles) throw new Error('feed/names.json carries no titles');
+  NAMES = names;
+  PUBS = names.publishers || null;
   INDEX = idx; FEED = feed; SERIES = series; META = meta;
   markJapanOnly(meta && meta.japan_only);
   // The header used to restate the totals: "1350 更新 · 302 作品 · 646 巻" and a release/platform

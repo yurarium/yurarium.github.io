@@ -63,12 +63,20 @@ recorded size, banked and loosened the way the pipeline's budgets are, with a re
 
 ## Not doing
 
-**Compact JSON.** Dropping the indentation would cut `series.json` from 10.1 MB to 7.5 MB
-decompressed, but the wire size barely moves because whitespace compresses well, and every data
-commit to this repository would become a one-line diff.
+**Steps 3 and 5, as planned.** Both would let part of the data arrive after the first paint:
+`series.json` in step 3, and in step 5 all of `names.json` but the entries the first screen reads
+(about 52 KB of its 1.13 MB on the wire, found by recording the renderer's own lookups). Every view
+that reads the late file then has to wait for it, say so, and retry, and two rounds of review on
+exactly that gating for `names.json` found fifteen faults: a credit page left blank, a deep link
+dropped, a badge never written, a fetch on every preference click. The gain is real, about 1.7 MB
+off a first visit, and it is left for a decision about whether it is worth that shape of code.
+`names.json` is instead required at startup, asked for twice, and the page says it could not load
+rather than drawing a name it does not have.
 
-**Caching headers.** GitHub Pages fixes `max-age=600`, and revalidation already turns a return visit
-into conditional requests.
+**Compact JSON, and caching.** Dropping the indentation would cut `series.json` by about a quarter
+decompressed, but the wire size barely moves because whitespace compresses well, and every data
+commit to this repository would become a one-line diff. GitHub Pages fixes `max-age=600`, and
+revalidation already turns a return visit into conditional requests.
 
 ## Results
 

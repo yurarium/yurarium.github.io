@@ -102,9 +102,19 @@ def lazy_lists(s, app):
     failed = rel[rel.index("catch (e)"):rel.index("return;")]
     s.check("STALE_TABS.add('rel')" in failed,
             "a failed works.json leaves Releases marked, so reopening it tries again")
+    # THE NAMES ARE REQUIRED AT BOOT. Fetched with a catch, a failure left NAMES null and every
+    # view drew its names as marked romanisations; a series row no longer carries its own.
+    boot = app[app.index("Promise.all(["):]
+    s.check("REQUIRED('feed/names.json')" in boot and "DATA('feed/names.json').catch" not in app,
+            "the boot does not go on without feed/names.json")
+    s.check(re.search(r"if \(!names \|\| !names\.titles\) throw", boot),
+            "nor with a names file that carries no titles")
     month = re.search(r"^function loadMonth\(.*?^}", app, re.S | re.M).group(0)
-    s.check("STALE_TABS.add('feed')" in month[month.index(".catch("):],
+    failed = month[month.index(".catch("):]
+    s.check("STALE_TABS.add('feed')" in failed,
             "and so does an archived month that fails, for the Updates tab")
+    s.check(re.search(r"if \(el\('fmonth'\)\.value === m\)\s*el\('fcount'\)", failed),
+            "whose failure is written only while it is the month on screen")
     repaint = re.search(r"^function repaintAll\(.*?^}", app, re.S | re.M).group(0)
     s.check(re.search(r"if \(STALE_TABS\.has\('rel'\)\) renderReleases\(\)", repaint),
             "and a preference change rebuilds the rows of a hidden Releases, for its badge")
