@@ -63,6 +63,29 @@ def main(s):
     works_fetch(s, app)
     work_page(s)
     tab_bar(s, app)
+    lazy_lists(s, app)
+
+
+def lazy_lists(s, app):
+    """A repaint draws the list on screen and the badges of the rest, not every list.
+
+    Startup drew all three lists and then repainted them for the language, which cost the first
+    paint about 700 ms on a desktop for tabs nobody had opened."""
+    series = {"series": [{"id": "a", "work": "A", "chapters": 3, "sources": [{"platform": "P"}]},
+                         {"id": "b", "work": "B", "chapters": 1, "visibility": "rebutted"}]}
+    feed = {"releases": [{"work": "A", "ep": "第1話", "date": "2026-12-01", "plat": "P",
+                          "type": "chapter"}], "window_days": 14}
+    got = values([("repaintAll", None), ("el", "feed"), ("el", "serlist"), ("el", "n-ser"),
+                  ("el", "n-feed")], SERIES=series, FEED=feed, INDEX=[])
+    s.check("A" in got[1]["innerHTML"], "the list on screen is drawn")
+    s.eq(got[2]["innerHTML"], "", "while the Works list, on a tab not shown, is not")
+    s.eq(str(got[3]["textContent"]), "1", "yet its badge counts what it would list")
+    s.eq(str(got[4]["textContent"]), "1", "and so does the badge of the list on screen")
+    body = re.search(r"^function showSelectedTab\(.*?^}", app, re.S | re.M).group(0)
+    s.check("paintShownList()" in body, "and showing a tab draws it if it is stale")
+    boot = app[app.index("Promise.all(["):]
+    s.check(not re.search(r"\brender(Feed|Cat|Series)\(\)", boot),
+            "the boot draws no list itself; applyLang's repaint draws the one on screen")
 
 
 def tab_bar(s, app):
@@ -148,6 +171,8 @@ def badge(s, app):
          "and it is counted once the reader opts the held-out works in")
     s.eq(len(re.findall(r"el\('n-ser'\)\.textContent\s*=", app)), 1,
          "the badge has one producer")
+    s.eq(len(re.findall(r"el\('n-feed'\)\.textContent\s*=", app)), 1,
+         "and so does the Updates badge")
 
 
 def works_fetch(s, app):

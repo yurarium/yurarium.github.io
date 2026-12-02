@@ -2365,6 +2365,32 @@ function navSync(push) {
 // its state. INTERFACE-PLAN §4. Evidence is not uncertainty: "four volumes from 幻冬舎コミックス,
 // and the shop marks the series finished" is a statement about the world and belongs here. What we
 // are unsure of belongs on status.html and is not rendered.
+/* A LIST IS DRAWN WHEN IT IS SHOWN. Startup drew every list and then repainted all of them for the
+   language, so a reader waited on the Works tab (about 2,300 elements) and the catalogue (about
+   21,000, behind no button at all) twice before the first paint, to look at the updates. A change
+   of preference or visibility now marks each list stale and draws only the one on screen; another
+   is drawn when its tab is opened. Releases keeps its own guard, `drawnKey`, and is not in here. */
+const LIST_TABS = { feed: () => renderFeed(), ser: () => renderSeries(), cat: () => renderCat() };
+const STALE_TABS = new Set();
+
+function shownTab() {
+  return document.querySelector('nav button[aria-selected=true]')?.dataset.tab || 'feed';
+}
+
+function paintShownList() {
+  if (!FEED || PAGE_WORK || PAGE_REC) return;
+  const t = shownTab();
+  if (STALE_TABS.delete(t) && LIST_TABS[t]) LIST_TABS[t]();
+}
+
+/* Mark lists stale (every one, with no argument) and draw the one on screen. The badges are
+   written here as well as by the lists, because a badge sits on a tab nobody has opened yet. */
+function staleLists(...tabs) {
+  (tabs.length ? tabs : Object.keys(LIST_TABS)).forEach(t => STALE_TABS.add(t));
+  paintShownList();
+  paintBadges();
+}
+
 /* EVERY VIEW A PREFERENCE TOUCHES, in one place.
 
    This line existed seven times, once beside each control that changes how something reads, and
@@ -2373,7 +2399,8 @@ function navSync(push) {
    copies of a list is seven chances to forget the eighth view, which is what happened. */
 function repaintAll() {
   if (!FEED) return;
-  renderFeed(); renderCat(); renderSeries(); renderReleases();
+  staleLists();
+  renderReleases();
   if (PAGE_WORK) renderWorkPage();
   // A RECORD PAGE IS A VIEW LIKE THE OTHERS. Language, romanisation style, name order and furigana
   // are preferences, so changing one repaints what is on screen; a credit page left alone would
@@ -2980,9 +3007,10 @@ function closeWorkPage(push) {
    open left the page stacked over the list it had just drawn. Every caller now goes through here
    and cannot forget the fifth section. */
 function showSelectedTab() {
-  const tab = document.querySelector('nav button[aria-selected=true]')?.dataset.tab || 'feed';
+  const tab = shownTab();
   ['feed', 'ser', 'cat', 'rel'].forEach(t => { const s = el('tab-' + t); if (s) s.hidden = t !== tab; });
   if (!PAGE_WORK && !PAGE_REC) el('workpage').hidden = true;
+  paintShownList();
 }
 
 /* A WORK'S PAGE, ARRANGED BY WHAT A READER ASKS.
@@ -4589,7 +4617,7 @@ function renderFeed() {
   // the tab and the count was the only thing near the list naming it.
   el('fcount').textContent = count;
   // The tab badge counts what the tab lists, which is now whichever set is showing.
-  el('n-feed').textContent = body.filter(r => r.web !== 'promotional-sample-only').length;
+  paintBadges();
   el('fempty').hidden = rows.length > 0;
   // THE WEAKEST ROWS, FOLDED AWAY. A date we averaged and then watched go by is worth keeping and
   // is not worth a hundred lines at the top of the tab: it is our arithmetic about a series'
@@ -5116,6 +5144,23 @@ function paintSerMore(shown, total) {
                     `show ${next} more (${left} not drawn)`);
 }
 
+/* How many rows the Updates tab lists from the period showing, held-out works and samples aside.
+   Empty while an archived month is still loading. */
+function feedBadgeCount() {
+  const src = activeRows();
+  return src === null ? '' : src.filter(r => visShown(r) && r.web !== 'promotional-sample-only').length;
+}
+
+/* THE TAB BADGES, written in one place. They were written by the lists they count, which held while
+   every list was drawn at startup; a list drawn only when opened would have left its badge empty. */
+function paintBadges() {
+  el('n-feed').textContent = feedBadgeCount();
+  // AND IT IS WRITTEN HERE ALONE. This line wrote to `n-cat`, a span hidden since the volumes tab
+  // went, while the boot wrote the Works badge once from every row; so the badge ignored what the
+  // list holds out and never moved when a reader opted the held-out works in.
+  el('n-ser').textContent = SERIES ? serBadgeCount() : '';
+}
+
 /* How many works the Works tab lists with the visibility setting as it stands. */
 function serBadgeCount() {
   return ((SERIES && SERIES.series) || []).filter(
@@ -5180,10 +5225,7 @@ function renderSeries() {
   // number right up until some rows stopped being listed by default; then the tab said 3076 and
   // the line under it said 3072. A count that disagrees with the list beside it is the failure the
   // chapter count already taught this interface once.
-  // AND IT IS WRITTEN HERE ALONE. This line wrote to `n-cat`, a span hidden since the volumes tab
-  // went, while the boot wrote the Works badge once from every row; so the badge ignored what the
-  // list holds out and never moved when a reader opted the held-out works in.
-  el('n-ser').textContent = serBadgeCount();
+  paintBadges();
   el('sempty').hidden = rows.length > 0;
   el('serlist').innerHTML = drawn.map(r => {
     const [lbl, cls, why] = SSTATE[r.state] || SSTATE.unknown;
@@ -5606,8 +5648,7 @@ function syncVis(from) {
 }
 
 function repaintLists() {
-  renderFeed();
-  renderSeries();
+  staleLists('feed', 'ser');
   paintReleases();
   renderChips(document.querySelector('nav button[aria-selected=true]')?.dataset.tab);
 }
@@ -5857,12 +5898,8 @@ Promise.all([
 
 
   if (SERIES) {
-    // The Works badge is not set here: `renderSeries` writes it, below, from the rows the tab
+    // The Works badge is not set here: `paintBadges` writes it, below, from the rows the tab
     // actually lists, so it has one producer and follows the visibility setting.
-    // Releases reads works.json, which is fetched lazily so the first screen is not waiting on it.
-    // Kicking it off here rather than on the first click means the count is simply there, like the
-    // others. A number that appears only because somebody clicked is a number they cannot trust.
-    renderReleases();
     // From sources[], not a top-level r.platform. There is no such field. The series index became
     // one row per WORK carrying a sources[] list when works on several platforms were collapsed
     // into one row; this line was not updated, so every value was undefined, filter(Boolean) threw
@@ -5888,7 +5925,8 @@ Promise.all([
   NAV_APPLYING = true;
   try { restoreView(); } finally { NAV_APPLYING = false; }
   if (hasUrlState) navApply(fromUrl);
-  renderFeed(); renderCat(); renderSeries();
+  // ONE DRAW. applyLang ends in repaintAll, which draws the list on screen and starts Releases, so
+  // drawing the lists here first drew each of them twice before the first paint.
   applyLang(LANG);
   // A work record is opened by clicking a row that only exists after the lists are rendered, so
   // the deep link to one is applied here rather than above.
