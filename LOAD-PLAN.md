@@ -98,6 +98,7 @@ their markup when opened, and then only for the rows on screen: 980 for the defa
 The page builds 9,416 elements at startup, down from 11,278, with the badges unchanged.
 
 Step 6's first part, the name records: `series.json` is 6.87 MB instead of 10.1 MB, and 0.61 MB on the wire
-instead of 1.25 MB. The English Works list renders identically from the old file and the new one
+instead of 1.25 MB, both measured as `gzip -6` of the file. (The 1.33 MB above is what the
+browser reported transferring, headers and the server's own compression included.) The English Works list renders identically from the old file and the new one
 (all 3,358 works, compared as text), every pre-rendered work page is byte-for-byte the same, and the
 reader checks report what they reported before.

@@ -1143,13 +1143,14 @@ def inv_the_feed_is_newest_first(ctx):
 def inv_a_series_row_repeats_no_name_record(ctx):
     """No row of the shipped series.json carries a name record feed/names.json already holds.
 
-    LOAD-PLAN STEP 6, HELD. 6,174 rows carried their own copy of the work's and the author's
-    record, 2.7 MB of a file every first screen waited on, and the interface found the same record
+    LOAD-PLAN STEP 6, HELD. 3,363 rows carried 6,174 copies of the work's and the author's record,
+    3.2 MB of a 10.1 MB file every first screen waited on, and the interface found the same record
     in names.json whenever a row had none. `namejoin.drop` takes them out in the build; this says
     so of what shipped, so a second writer of series.json, or a change to the emitter, that brings
-    them back is caught rather than paid for by every reader. A finding names the row and field.
+    them back is caught rather than paid for by every reader. A finding is one record, named by its
+    row and field, so the count is of records and not of rows.
     """
-    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
+    sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))   # ahead of the adapters
     import namejoin
     names = ctx.get("names_shipped") or {}
     return [f"{row.get('id')}: {field}" for row in ctx.get("series") or []

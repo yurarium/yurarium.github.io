@@ -122,7 +122,7 @@ def files(db, generated):
         titlecase.present(rec)
     out["feed/names.json"] = emit.as_text(names)
     # A ROW'S NAME RECORD SHIPS ONLY WHERE IT DIFFERS from the names entry the interface would find
-    # anyway: 2.7 MB of this file repeated names.json, which the first screen already loads.
+    # anyway: 3.2 MB of this file repeated names.json, which the first screen already loads.
     series = titlecase.present_rows(emit.series(db, generated))
     namejoin.drop(series, names)
     out["series.json"] = emit.as_text(series)

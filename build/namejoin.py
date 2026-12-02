@@ -5,7 +5,7 @@
 THE ROW'S RECORD IS CHOSEN, NOT LOOKED UP. `names/attach` weighs two candidates for a title and
 composes a byline naming several people, so a row's `work_en` or `author_en` can differ from the
 entry `names.json` keeps under the same name. Where it does, it stays on the row. Where it is the
-same record, it was 2.7 MB of `series.json` repeating what the first screen had already loaded.
+same record, it was 3.2 MB of `series.json` repeating what the first screen had already loaded.
 
 THE INTERFACE ALREADY FALLS BACK. `nameFor(kind, raw, existing)` returns the row's record when
 there is one and `NAMES[kind][foldKey(raw)]` when there is not, so a dropped record is found
