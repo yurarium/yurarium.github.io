@@ -2948,6 +2948,9 @@ function loadMonth(m) {
     staleLists('feed');
   }).catch(() => {
     ARCH_PENDING.delete(m);
+    // MARKED AGAIN, so leaving the tab and coming back tries the month again: showing the tab
+    // cleared the mark before this load started (rubric R32).
+    STALE_TABS.add('feed');
     el('fcount').textContent = T('この月の更新を読み込めませんでした',
                                  'could not load this month');
   });

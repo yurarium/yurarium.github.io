@@ -102,6 +102,9 @@ def lazy_lists(s, app):
     failed = rel[rel.index("catch (e)"):rel.index("return;")]
     s.check("STALE_TABS.add('rel')" in failed,
             "a failed works.json leaves Releases marked, so reopening it tries again")
+    month = re.search(r"^function loadMonth\(.*?^}", app, re.S | re.M).group(0)
+    s.check("STALE_TABS.add('feed')" in month[month.index(".catch("):],
+            "and so does an archived month that fails, for the Updates tab")
     repaint = re.search(r"^function repaintAll\(.*?^}", app, re.S | re.M).group(0)
     s.check(re.search(r"if \(STALE_TABS\.has\('rel'\)\) renderReleases\(\)", repaint),
             "and a preference change rebuilds the rows of a hidden Releases, for its badge")
