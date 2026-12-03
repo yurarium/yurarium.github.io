@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-01",
+ "generated": "2026-12-03",
  "note": "One record per credit, with the works it is named on and the role on each edge. Addresses are opaque and minted: a credit read three ways in a day would have broken a name-shaped one twice. Fetched only when a credit page is opened.",
- "count": 2485,
+ "count": 2492,
  "credits": {
   "c00001": {
    "credit": "クール教信者",
@@ -23,7 +23,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00014"
+     "id": "w00014",
+     "roles": [
+      "著者"
+     ]
     },
     {
      "id": "w01207"
@@ -677,6 +680,9 @@
     },
     {
      "id": "w03474"
+    },
+    {
+     "id": "w03572"
     }
    ],
    "spellings": [
@@ -1537,7 +1543,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00042"
+     "id": "w00042",
+     "roles": [
+      "著者"
+     ]
     }
    ],
    "spellings": [
@@ -14253,6 +14262,9 @@
      "roles": [
       "原案"
      ]
+    },
+    {
+     "id": "w03574"
     }
    ],
    "spellings": [
@@ -20450,6 +20462,9 @@
      "roles": [
       "原案"
      ]
+    },
+    {
+     "id": "w03574"
     }
    ],
    "spellings": [
@@ -24691,7 +24706,7 @@
      ]
     },
     {
-     "id": "w03529"
+     "id": "w03443"
     }
    ],
    "spellings": [
@@ -36472,6 +36487,9 @@
    "works": [
     {
      "id": "w03306"
+    },
+    {
+     "id": "w03578"
     }
    ],
    "spellings": [
@@ -38387,6 +38405,90 @@
    ],
    "spellings": [
     "せうゆプリン"
+   ]
+  },
+  "c02494": {
+   "credit": "矢村いち",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03573"
+    }
+   ],
+   "spellings": [
+    "矢村いち"
+   ]
+  },
+  "c02495": {
+   "credit": "吉緒もこもこ丸まさお",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03574"
+    }
+   ],
+   "spellings": [
+    "吉緒もこもこ丸まさお"
+   ]
+  },
+  "c02496": {
+   "credit": "EXVS.企画",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03574"
+    }
+   ],
+   "spellings": [
+    "EXVS.企画"
+   ]
+  },
+  "c02497": {
+   "credit": "運営チーム",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03574"
+    }
+   ],
+   "spellings": [
+    "運営チーム"
+   ]
+  },
+  "c02498": {
+   "credit": "若葉アオ",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03575"
+    }
+   ],
+   "spellings": [
+    "若葉アオ"
+   ]
+  },
+  "c02499": {
+   "credit": "錆々",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03576"
+    }
+   ],
+   "spellings": [
+    "錆々"
+   ]
+  },
+  "c02500": {
+   "credit": "matoba",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03577"
+    }
+   ],
+   "spellings": [
+    "matoba"
    ]
   }
  },
