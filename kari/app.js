@@ -4743,13 +4743,45 @@ function stackWrappedRows() {
   // reports a single box however many lines it occupies: measuring its rects said "never wrapped"
   // for rows that plainly had. Whether the title or the source name caused the wrap does not
   // matter; the row costs two lines either way, so the source may as well own the second.
-  const wrapped = rows.filter(r => {
+  // Measured unstacked, so calling this again on a list it has already stacked gives the same answer.
+  for (const r of rows) r.classList.remove('stacked');
+  const measured = rows.map(r => {
     const c = r.querySelector('.ccell');
-    if (!c) return false;
+    if (!c) return null;
     const lh = parseFloat(getComputedStyle(c).lineHeight) || 20;
-    return c.offsetHeight > lh * 1.4;
-  });
-  for (const r of wrapped) r.classList.add('stacked');
+    return { r, c, lh, h: c.offsetHeight, wrapped: c.offsetHeight > lh * 1.4, titleWrapped: textWraps(r.querySelector('.cmain')) };
+  }).filter(m => m && m.wrapped);
+  for (const m of measured) m.r.classList.add('stacked');
+  // STACKING MUST NOT COST A LINE THE TITLE DID NOT. A title that exactly fills its line pushes the
+  // 国内のみ tag after it onto the second line by itself, and the source then trails the tag, which
+  // nobody reads as title text. Stacking that row moved the source to a third line under a second
+  // line holding only the tag. Where the title's own text sits on one line, the row is stacked
+  // only if that leaves it no taller. Taller by a LINE: the stacked source carries a small top
+  // margin, so a pixel comparison found every stacked row taller and unstacked them all.
+  const undo = measured.filter(m => !m.titleWrapped && m.c.offsetHeight - m.h > m.lh / 2);
+  for (const m of undo) m.r.classList.remove('stacked');
+}
+
+// Whether the TEXT of an element runs over more than one line. A Range over its text alone, so a
+// tag drawn after the title by ::after, which can wrap on its own, does not count as the title
+// wrapping. Left out with it: blank text between the markup, which can fall on the tag's line; the
+// badges that share the cell (日付不明, 既出), which wrap like the tag; and furigana, which sits
+// above its line rather than on one of its own. Bottoms closer than three quarters of the type size
+// are the same line: mixed fonts shift a fragment by a few pixels.
+function textWraps(node) {
+  if (!node) return false;
+  const walk = document.createTreeWalker(node, NodeFilter.SHOW_TEXT,
+    { acceptNode: t => !/\S/.test(t.data) || t.parentElement.closest('rt, .k')
+        ? NodeFilter.FILTER_REJECT : NodeFilter.FILTER_ACCEPT });
+  const bottoms = [];
+  const range = document.createRange();
+  for (let t = walk.nextNode(); t; t = walk.nextNode()) {
+    range.selectNodeContents(t);
+    for (const q of range.getClientRects()) if (q.width > 0) bottoms.push(q.bottom);
+  }
+  if (!bottoms.length) return false;
+  const fs = parseFloat(getComputedStyle(node).fontSize) || 14;
+  return Math.max(...bottoms) - Math.min(...bottoms) > fs * 0.75;
 }
 
 /* ── interface language ───────────────────────────────────
