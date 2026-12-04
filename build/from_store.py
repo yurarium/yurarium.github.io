@@ -44,9 +44,72 @@ import namejoin                                                         # noqa: 
 #: happened and was called the wrong thing, and states what it was. `--regenerate` would do either
 #: only by dropping every legitimate carried row of the month.
 CORRECTIONS = pathlib.Path(__file__).resolve().parent / "archive-corrections.yaml"
+#: THE PUBLISHED ROWS MERGED INTO ANOTHER, kept by this site because the store does not remember
+#: them. Relative to `kari/data`; written by `main` and read back on the next build. See
+#: `superseded`.
+MERGED = "feed/merged.json"
 #: What a reclassification may set. A row's dates and address are what it is a record of, and are
 #: not corrected here.
 RECLASSIFIABLE = ("kind", "kind_basis", "type")
+
+
+def superseded(gone, rows):
+    """`(kept, merged)`: the published rows still to carry, and `(row, the row it merged into)`.
+
+    A CHAPTER THE STORE STILL LISTS IS NOT GONE. The pipeline shows one copy of a chapter carried
+    on several platforms, and which copy can change after a month is published: 今日はカノジョが
+    いないから's 第41話 was published in November from コミックDAYS, in two parts, and from
+    3 December the store lists it from 一迅プラス. Carrying the two published rows beside the new
+    one showed one chapter three times on 18 November. Ruled by the project owner on 2026-12-04: a
+    published row merges into the row that now lists its chapter, so the update stays in the
+    archive once.
+
+    THE DROPPED PLATFORM STAYS NAMED, ON EVERY BUILD. The store's `also_on` is recomputed each
+    build from the platforms it still holds, so it is no record. `main` keeps the merged rows in
+    `MERGED`, considers them again on every build, puts each one's platform back under the
+    receiving row's `also_on`, and carries a row again where the store no longer lists its chapter.
+    This function only decides the pairs.
+
+    ONLY THE SAME EPISODE, OR THE WHOLE CHAPTER. The folded episode is the same, or the store's row
+    is the chapter number alone (第41話) and the published row is that chapter or a part of it, by
+    `crossplatform.episode_key`. One part never merges into another, however the part is spelled,
+    because neither of them is the whole chapter.
+
+    WITHIN ONE MONTH, from another capture route, within the merge's window of days
+    (`crossplatform.merge_releases`). A route is `plat`, so a chapter read through two routes on one
+    platform merges too: サンデーうぇぶり's chapters were published once by each, a day apart.
+    A row with no episode, which is a work-level row, is never merged: its folded episode is empty,
+    which no listed row's is, and it is no chapter's number.
+    """
+    import unicodedata
+    import crossplatform as _cp
+
+    def whole(ep):
+        return bool(_cp._NUMBERED.fullmatch(unicodedata.normalize("NFKC", ep or "").strip()))
+
+    def same(r, n):
+        """Whether store row `n` is `r`'s chapter: the same episode, or the whole chapter."""
+        if _cp.norm(n.get("ep")) == _cp.norm(r.get("ep")):
+            return True
+        return whole(n.get("ep")) and (_cp.episode_key(r.get("ep")) + "p").startswith(
+            _cp.episode_key(n.get("ep")) + "p")
+
+    held = {}
+    for n in rows:
+        if str(n.get("ep") or "").strip():
+            held.setdefault(_cp.norm(n.get("work")), []).append(n)
+    kept, merged = [], []
+    for r in gone:
+        d = _cp._d(r.get("pub"))
+        into = next((n for n in held.get(_cp.norm(r.get("work")), ())
+                     if d and n.get("plat") != r.get("plat") and _cp._d(n.get("pub"))
+                     and abs((_cp._d(n.get("pub")) - d).days) <= _cp.MERGE_WINDOW_DAYS
+                     and same(r, n)), None)
+        if into is None:
+            kept.append(r)
+        else:
+            merged.append((r, into))
+    return kept, merged
 
 
 def corrections(path=None):
@@ -224,25 +287,38 @@ def main(argv=None):
     # that HAPPENED does not stop having happened, and a row the store no longer produces is
     # carried forward as it was published rather than dropped.
     #
-    # THE ROW SET GROWS AND NEVER SHRINKS, except where a month is named for regeneration. What
-    # this is not is a freeze: every row the store still produces is rewritten from the store, so a
-    # corrected name or a re-read access state reaches the archive on the next build, which is the
-    # half that has to keep moving.
+    # THE ROW SET GROWS AND NEVER SHRINKS, except where a month is named for regeneration, or
+    # where a published row's chapter is now listed from another platform and merges into that
+    # row (`superseded`, ruled 2026-12-04). What this is not is a freeze: every row the store
+    # still produces is rewritten from the store, so a corrected name or a re-read access state
+    # reaches the archive on the next build, which is the half that has to keep moving.
     rules.on_path()
     import emit as _emit
-    carried, dropped, corrected = [], [], []
+    carried, dropped, corrected, merged = [], [], [], []
     _withdrawn, _reclassified = corrections()
-    for name, text in written.items():
+    # WHAT HAS BEEN MERGED, KEPT BY THIS SITE. `superseded` drops a published row into the row the
+    # store now lists for its chapter, and nothing the store emits remembers that the row existed:
+    # its `also_on` is recomputed every build from whatever platforms the store still holds. So the
+    # merged rows are kept here, month by month, and every build considers them again with the
+    # month's own: the platform each came from goes back under `also_on`, and a row whose chapter
+    # the store no longer lists is carried again as it was published.
+    _merge_path = data / MERGED
+    _merge_was = (json.loads(_merge_path.read_text(encoding="utf-8")).get("months") or {}
+                  if _merge_path.exists() else {})
+    _merge_now, _merge_seen = {}, set()
+    for name, text in list(written.items()):
         if not re.fullmatch(r"feed/[0-9]{4}-[0-9]{2}\.json", name):
             continue
         # A MONTH NAMED FOR REGENERATION IS REBUILT AND KEEPS NOTHING, which is how a row leaves an
         # archive on purpose: 28 preview instalments were removed that way. Everything below is the
         # accident.
         if name[len("feed/"):-len(".json")] in a.regenerate:
+            _merge_seen.add(name[len("feed/"):-len(".json")])
             continue
         was = data / name
         if not was.exists():
             continue
+        _merge_seen.add(name[len("feed/"):-len(".json")])
         held = {r.get("id"): r for r in (json.loads(was.read_text(encoding="utf-8"))
                                          .get("releases") or [])}
         doc = json.loads(text)
@@ -250,6 +326,32 @@ def main(argv=None):
         gone = [held[i] for i in held if i not in now]
         dropped += [(name, r.get("id")) for r in gone if r.get("id") in _withdrawn]
         gone = [r for r in gone if r.get("id") not in _withdrawn]
+        _month = name[len("feed/"):-len(".json")]
+        _prior = [r for r in _merge_was.get(_month) or ()
+                  if r.get("id") not in now and r.get("id") not in held
+                  and r.get("id") not in _withdrawn]
+        gone, _into = superseded(
+            gone + [{k: v for k, v in r.items() if k != "merged_into"} for r in _prior],
+            doc.get("releases") or [])
+        # A MERGE ALSO HOLDS WHILE THE ROW IT MERGED INTO IS CARRIED, which is that row's own
+        # published copy once the store stops listing it. Only a merge already kept: two carried
+        # rows are never paired here, or each would take the other away.
+        _was_into = {r.get("id"): r.get("merged_into") for r in _prior}
+        _carried = {r.get("id"): r for r in gone}
+        _held_on = [(r, _carried[_was_into[r.get("id")]]) for r in gone
+                    if _was_into.get(r.get("id")) in _carried]
+        gone = [r for r in gone if not any(r is x for x, _n in _held_on)]
+        _into += _held_on
+        merged += [(name, r.get("id"), n.get("id")) for r, n in _into]
+        # EVERY PLATFORM THE MERGED ROW NAMED goes onto the row it merged into: its own, and the
+        # ones under its `also_on`, which were the archive's record of where else it ran.
+        for r, n in _into:
+            names = ({r.get("plat_name") or r.get("plat")} | set(r.get("also_on") or ())) - {
+                n.get("plat_name") or n.get("plat"), None, ""}
+            if not names <= set(n.get("also_on") or ()):
+                n["also_on"] = sorted(set(n.get("also_on") or ()) | names)
+        if _into:
+            _merge_now[_month] = [dict(r, merged_into=n.get("id")) for r, n in _into]
         for r in gone:
             if r.get("id") in _reclassified:
                 fields, _why = _reclassified[r["id"]]
@@ -257,7 +359,7 @@ def main(argv=None):
                     corrected.append((name, r["id"], {k: (r.get(k), v) for k, v in fields.items()
                                                      if r.get(k) != v}))
                 r.update(fields)
-        if not gone:
+        if not gone and not _into:
             continue
         # THE ROWS THE STORE NO LONGER PRODUCES, KEPT AS PUBLISHED. An update that HAPPENED does
         # not stop having happened, and the store is a snapshot of what the platforms say TODAY:
@@ -282,12 +384,23 @@ def main(argv=None):
                                  reverse=True)
         # A row carried from a file published before titles were cased is cased with the rest.
         written[name] = _emit.as_text(titlecase.present_rows(doc))
-        carried.append((name, len(gone), gone))
+        if gone:
+            carried.append((name, len(gone), gone))
+    # A MONTH THIS RUN DID NOT REACH KEEPS ITS RECORDS. The store emits only months holding a dated
+    # row, so a month can be missing for a night and come back; its merges come back with it. Only
+    # a month named for regeneration, which keeps nothing, loses them.
+    for _m, _rows in _merge_was.items():
+        if _m not in _merge_seen:
+            _merge_now[_m] = _rows
+    if _merge_now or _merge_path.exists():
+        written[MERGED] = _emit.as_text({"months": dict(sorted(_merge_now.items()))})
 
     # SAID OUT LOUD, EVERY TIME. A carry that printed nothing would be an archive quietly diverging
     # from the store with no way to see it, which is the shape the refusal was protecting against.
     for name, i in dropped:
         print(f"withdrawn: {name}: {i}: {_withdrawn[i]}")
+    for name, i, into in merged:
+        print(f"merged: {name}: {i} -> {into}: the store lists this chapter from another platform")
     for name, i, changed in corrected:
         print(f"reclassified: {name}: {i}: "
               + ", ".join(f"{k} {a!r} -> {b!r}" for k, (a, b) in changed.items())

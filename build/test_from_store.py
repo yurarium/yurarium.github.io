@@ -221,6 +221,115 @@ def main(s):
           json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]],
          ["a", "c"], "and is rebuilt as the store now states it")
 
+    # A PUBLISHED ROW WHOSE CHAPTER THE STORE NOW LISTS FROM ANOTHER PLATFORM MERGES INTO IT,
+    # ruled 2026-12-04, and through `main`, which is where a merge that is not wired does nothing.
+    days = {"id": "days41", "work": "今日はカノジョがいないから", "ep": "第41話 「仲戯」(1)",
+            "plat": "comic-days", "plat_name": "コミックDAYS", "pub": "2026-07-18"}
+    ichi = {"id": "ichi41", "work": "今日はカノジョがいないから", "ep": "第41話",
+            "plat": "ichicomi", "plat_name": "一迅プラス", "pub": "2026-07-18", "also_on": []}
+    (site / "data" / "feed" / "2026-07.json").write_text(
+        json.dumps({"releases": [days]}, ensure_ascii=False), encoding="utf-8")
+    produced["feed/2026-07.json"] = json.dumps({"releases": [ichi]}, ensure_ascii=False)
+    code, said = run()
+    rows = json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]
+    s.eq([r["id"] for r in rows], ["ichi41"],
+         "the chapter is in its month once, from the store's row")
+    s.eq(rows[0].get("also_on"), ["コミックDAYS"],
+         "which names the platform the published row was from")
+    s.check("merged:" in said and "days41" in said and "ichi41" in said,
+            "and the merge is said with both rows")
+    code, said = run()
+    rows = json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]
+    s.eq([(r["id"], r.get("also_on")) for r in rows], [("ichi41", ["コミックDAYS"])],
+         "and the build after it says the same, though the store's row names nothing")
+    kept = json.loads((site / "data" / from_store.MERGED).read_text())["months"]
+    s.eq([(r["id"], r["merged_into"]) for r in kept.get("2026-07") or []], [("days41", "ichi41")],
+         "because the site keeps the merged row, and what it merged into")
+    produced["feed/2026-07.json"] = json.dumps({"releases": []}, ensure_ascii=False)
+    code, said = run()
+    rows = json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]
+    s.eq([(r["id"], r.get("also_on")) for r in rows], [("ichi41", ["コミックDAYS"])],
+         "when the store stops listing the row it merged into, that row is carried and holds it")
+    # AND WHERE THE ROW IT MERGED INTO LEAVES THE MONTH ALTOGETHER, the merged row comes back.
+    (site / "data" / "feed" / "2026-07.json").write_text(
+        json.dumps({"releases": []}, ensure_ascii=False), encoding="utf-8")
+    code, said = run()
+    rows = json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]
+    s.eq([r["id"] for r in rows], ["days41"],
+         "a merged row whose chapter nothing in its month holds is carried again as published")
+    s.eq(json.loads((site / "data" / from_store.MERGED).read_text())["months"], {},
+         "and is no longer kept as merged")
+
+    def month(rows):
+        (site / "data" / "feed" / "2026-07.json").write_text(
+            json.dumps({"releases": rows}, ensure_ascii=False), encoding="utf-8")
+
+    def store(rows):
+        produced["feed/2026-07.json"] = json.dumps({"releases": rows}, ensure_ascii=False)
+
+    def record(months):
+        (site / "data" / from_store.MERGED).write_text(
+            json.dumps({"months": months}, ensure_ascii=False), encoding="utf-8")
+
+    def built():
+        return json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]
+
+    # WHAT THE MERGED ROW NAMED UNDER `also_on` GOES ACROSS TOO: it was the archive's record of
+    # where else the chapter ran, and the store's row may no longer know.
+    month([dict(days, also_on=["マガポケ"])])
+    store([ichi])
+    run()
+    s.eq([(r["id"], r.get("also_on")) for r in built()], [("ichi41", ["コミックDAYS", "マガポケ"])],
+         "a merged row's own also_on goes onto the row it merged into")
+
+    # TWO ROUTES ON ONE PLATFORM: the platform is not named as somewhere else it runs.
+    web_a = {"id": "web_a", "work": "上杉くん", "ep": "第35話", "plat": "sundaywebry",
+             "plat_name": "サンデーうぇぶり", "pub": "2026-07-18"}
+    web_b = dict(web_a, id="web_b", plat="sunday_webry", pub="2026-07-19", also_on=[])
+    record({})
+    month([web_a])
+    store([web_b])
+    run()
+    s.eq([(r["id"], r.get("also_on")) for r in built()], [("web_b", [])],
+         "a chapter read through two routes of one platform is one row, naming no other platform")
+
+    # A KEPT MERGE WHOSE ROW THE STORE LISTS AGAIN UNDER ITS OWN ID is that row, once.
+    record({"2026-07": [dict(days, merged_into="ichi41")]})
+    month([])
+    store([dict(days)])
+    run()
+    s.eq([r["id"] for r in built()], ["days41"], "a merged row the store lists again is there once")
+
+    # A KEPT MERGE LATER WITHDRAWN STAYS OUT.
+    reg2 = d / "corrections2.yaml"
+    reg2.write_text('withdrawn:\n  - id: "days41"\n    why: "never an update"\n', encoding="utf-8")
+    _was = from_store.CORRECTIONS
+    from_store.CORRECTIONS = reg2
+    try:
+        record({"2026-07": [dict(days, merged_into="ichi41")]})
+        month([])
+        store([])
+        run()
+    finally:
+        from_store.CORRECTIONS = _was
+    s.eq([r["id"] for r in built()], [], "a merged row withdrawn by name does not come back")
+
+    # A MONTH THE STORE DID NOT EMIT THIS RUN KEEPS ITS MERGES; ONE REGENERATED LOSES THEM.
+    record({"2026-06": [dict(days, merged_into="ichi41")],
+            "2026-07": [dict(days, merged_into="ichi41")]})
+    month([dict(days)])
+    store([ichi])
+    run("--regenerate", "2026-07")
+    s.eq(sorted(json.loads((site / "data" / from_store.MERGED).read_text())["months"]), ["2026-06"],
+         "a month not emitted keeps its records, and a regenerated month keeps none")
+    record({})
+    month([])
+    store([])
+    (site / "data" / "feed" / "2026-07.json").write_text(_dated(published), encoding="utf-8")
+    produced["feed/2026-07.json"] = _dated([("a", "2026-07-30"), ("c", "2026-07-10")])
+    (site / "data" / "feed" / "2026-07.json").write_text(_dated(published), encoding="utf-8")
+    produced["feed/2026-07.json"] = _dated([("a", "2026-07-30"), ("c", "2026-07-10")])
+
     # ── `--check` WRITES NOTHING, WHICH IS THE WHOLE OF WHAT IT PROMISES ──────────────────────
     produced = dict(EMPTY, **{"feed/current.json": _feed(["r1", "r2"]),
                               "feed/2026-07.json": _feed(["a", "c"])})
@@ -298,6 +407,62 @@ def main(s):
     s.check("app.js" not in status.replace("app-status.js", ""),
             "and it is not handed the other page's script")
 
+    merges(s)
+
+
+
+def merges(s):
+    """A published row whose chapter the store lists from another route merges into that row."""
+    rules.on_path()
+
+    def row(i, plat, ep, pub="2026-11-18", work="今日はカノジョがいないから", name=None, also=None):
+        return {"id": i, "work": work, "plat": plat, "plat_name": name or plat, "ep": ep,
+                "pub": pub, "also_on": also or []}
+    ichi = row("ichi41", "ichicomi", "第41話", name="一迅プラス", also=["コミックDAYS", "マガポケ"])
+    now = [ichi,
+           row("wl", "nicovideo", ""),
+           row("kimi", "kimicomi", "Step.15②", work="ステラ・ステップ", name="キミコミ"),
+           row("web", "sunday_webry", "第35話", work="上杉くん", name="サンデーうぇぶり", pub="2026-11-19"),
+           row("ch4", "ichicomi", "#4", work="w4", name="一迅プラス", also=["コミックDAYS"]),
+           row("p1", "comic-days", "第12話 「X」 前編", work="w12", name="コミックDAYS", also=["マガポケ"]),
+           row("q1", "comic-days", "第13話 「Y」(1)", work="w13", name="コミックDAYS", also=["マガポケ"]),
+           row("kimi2", "kimicomi", "Step.16", work="ステラ・ステップ", name="キミコミ")]
+    gone = [row("d1", "comic-days", "第41話 「仲戯」(1)", name="コミックDAYS"),
+            row("d2", "comic-days", "第41話(2)", name="コミックDAYS"),
+            row("mp", "magapoke", "第41話 「仲戯」", name="マガポケ"),
+            row("d42", "comic-days", "第42話 「新章」(1)", name="コミックDAYS"),
+            row("old", "ichicomi", "第41話", name="一迅プラス"),
+            row("late", "comic-days", "第41話 「仲戯」(1)", pub="2026-12-20", name="コミックDAYS"),
+            row("other", "comic-days", "第41話", work="別の作品", name="コミックDAYS"),
+            row("empty", "magapoke", "", name="マガポケ"),
+            row("pix", "pixivcomic", "Step.15② 光の向こうへ", work="ステラ・ステップ", name="pixivコミック"),
+            row("route", "sundaywebry", "第35話", work="上杉くん", name="サンデーうぇぶり"),
+            row("ch41", "comic-days", "#41", work="w4", name="コミックDAYS"),
+            row("p2", "magapoke", "第12話 「X」 後編", work="w12", name="マガポケ"),
+            row("q12", "magapoke", "第13話 「Y」(12)", work="w13", name="マガポケ"),
+            row("pix16", "pixivcomic", "Step.16", work="ステラ・ステップ", name="pixivコミック")]
+    kept, merged = from_store.superseded(gone, now)
+    into = {r["id"]: n["id"] for r, n in merged}
+    kept_ids = {r["id"] for r in kept}
+    s.eq(into.get("d1"), "ichi41",
+         "コミックDAYS's 第41話 part (1) merges into the whole chapter 一迅プラス now lists")
+    s.eq(into.get("d2"), "ichi41", "and a part spelled 第41話(2) does too")
+    s.eq(into.get("mp"), "ichi41", "and マガポケ's copy, which the store's row also names")
+    s.eq(into.get("route"), "web",
+         "a chapter read through two routes on one platform, a day apart, is one row")
+    s.check("d42" in kept_ids, "another chapter of the same work is carried, not merged")
+    s.check("old" in kept_ids, "a row from the same route is not a copy from another route")
+    s.check("late" in kept_ids, "the same chapter outside the merge's window of days is carried")
+    s.check("other" in kept_ids, "another work's 第41話 is carried")
+    s.check("empty" in kept_ids, "a work-level row, with no episode, merges into nothing")
+    s.check("pix" in kept_ids,
+            "a subtitled copy is not the store's subtitle-less row, which is not the whole chapter")
+    s.check("ch41" in kept_ids, "#41 is not the whole of #4")
+    s.check("p2" in kept_ids, "and one part never merges into another, however the part is spelled")
+    s.check("q12" in kept_ids, "part 12 does not merge into part 1, whose name it begins with")
+    s.eq(into.get("pix16"), "kimi2",
+         "the same episode exactly merges, whatever the store's row names under also_on")
+    s.eq(ichi["also_on"], ["コミックDAYS", "マガポケ"], "the store's row is not changed by a merge")
 
 if __name__ == "__main__":
     sys.exit(testkit.run(main, __file__))
