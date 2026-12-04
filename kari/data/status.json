@@ -1,8 +1,13 @@
 {
- "generated": "2026-12-04T15:22:38+00:00",
+ "generated": "2026-12-04T19:21:04+00:00",
  "since_last": {
-  "at": "2026-12-04T04:37:53+00:00",
-  "statistics": {}
+  "at": "2026-12-04T15:22:38+00:00",
+  "statistics": {
+   "works": 1,
+   "print_only": 1,
+   "with_identifier": 1,
+   "chapters": -115
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -24,23 +29,23 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-04",
-  "releases": 1193,
+  "at": "2026-12-05",
+  "releases": 1200,
   "works": 2778,
   "platforms": 19,
-  "series_rows": 3368,
-  "assembled": 3373,
-  "awaiting_identifier": 5,
+  "series_rows": 3369,
+  "assembled": 3375,
+  "awaiting_identifier": 6,
   "identification": {
-   "discovery-candidate": 871,
+   "discovery-candidate": 876,
    "known-work-match": 35,
-   "platform-genre": 287
+   "platform-genre": 289
   },
   "collapsed": {
-   "duplicate_chapters": 308,
-   "resolver": 176,
+   "duplicate_chapters": 312,
+   "resolver": 179,
    "samples": 0,
-   "thin_sitemap": 14
+   "thin_sitemap": 15
   }
  },
  "gate": {
@@ -532,8 +537,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 275,
-    "value": 275,
+    "budget": 264,
+    "value": 264,
     "measure": "arrival"
    },
    {
@@ -924,8 +929,8 @@
    {
     "name": "attested rows with no access state",
     "means": "attested releases that state no access on a platform whose other rows do, nearly always because the route that read them reads none. `rows with no access state, by route` lists them. A number to work down by route, not a tripwire: `adapters/fieldaudit.py` is the one for a platform going silent.",
-    "budget": 4,
-    "value": 4,
+    "budget": 3,
+    "value": 3,
     "measure": "report"
    },
    {
@@ -970,9 +975,9 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 108,
+    "consecutive": 109,
     "failing_since": "2026-10-16",
-    "days": 49,
+    "days": 50,
     "last_ok": null,
     "error": "net.Refused: www.cmoa.jp refused https://www.cmoa.jp/search/result/?genre_id=0000037&sort=14&page=1: HTTP 503 after 5 attempt(s)",
     "issue": true
@@ -980,9 +985,9 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 108,
+    "consecutive": 109,
     "failing_since": "2026-10-16",
-    "days": 49,
+    "days": 50,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-yuri.yaml dated 2026-08-04",
     "issue": true
@@ -990,9 +995,9 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 108,
+    "consecutive": 109,
     "failing_since": "2026-10-16",
-    "days": 49,
+    "days": 50,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -1000,9 +1005,9 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 56,
+    "consecutive": 57,
     "failing_since": "2026-11-09",
-    "days": 25,
+    "days": 26,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
@@ -1022,7 +1027,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 124,
+   "age_days": 125,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1036,7 +1041,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 118,
+   "age_days": 119,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1050,7 +1055,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-11-21",
-   "age_days": 13,
+   "age_days": 14,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1064,7 +1069,7 @@
    "works": 990,
    "rows": 2606,
    "retrieved": "2026-11-21",
-   "age_days": 13,
+   "age_days": 14,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1078,7 +1083,7 @@
    "works": 1801,
    "rows": 4320,
    "retrieved": "2026-11-26",
-   "age_days": 8,
+   "age_days": 9,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1092,7 +1097,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-11-28",
-   "age_days": 6,
+   "age_days": 7,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1105,7 +1110,7 @@
    "files": 2,
    "works": 130,
    "rows": 6373,
-   "retrieved": "2026-12-04",
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1119,7 +1124,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-04",
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1131,14 +1136,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1866,
-   "rows": 18093,
-   "retrieved": "2026-12-04",
+   "works": 1870,
+   "rows": 18101,
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17538,
-   "well_formed": 17538,
+   "checked_rows": 17544,
+   "well_formed": 17544,
    "malformed": 0,
    "drop": null
   },
@@ -1146,13 +1151,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1043,
-   "rows": 8007,
-   "retrieved": "2026-12-04",
+   "rows": 8015,
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7298,
-   "well_formed": 6972,
+   "checked_rows": 7306,
+   "well_formed": 6980,
    "malformed": 326,
    "drop": null
   },
@@ -1160,14 +1165,14 @@
    "source": "nicovideo",
    "files": 3,
    "works": 1353,
-   "rows": 11695,
-   "retrieved": "2026-12-04",
+   "rows": 11698,
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10843,
+   "checked_rows": 10846,
    "well_formed": 0,
-   "malformed": 10843,
+   "malformed": 10846,
    "drop": null
   },
   {
@@ -1175,7 +1180,7 @@
    "files": 888,
    "works": 888,
    "rows": 2327,
-   "retrieved": "2026-12-04",
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1188,13 +1193,13 @@
    "source": "webpages",
    "files": 52,
    "works": 724,
-   "rows": 10832,
-   "retrieved": "2026-12-04",
+   "rows": 10840,
+   "retrieved": "2026-12-05",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10776,
-   "well_formed": 10775,
+   "checked_rows": 10784,
+   "well_formed": 10783,
    "malformed": 1,
    "drop": null
   }
@@ -1261,7 +1266,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 254,
-    "kana titles with no stated division": 275,
+    "kana titles with no stated division": 264,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 564,
     "credits the corpus files as a venue": 16,
@@ -1317,7 +1322,7 @@
     "series names holding a page title": 0,
     "ruby spans that do not spell their own name": 11,
     "incomplete attested rows": 0,
-    "attested rows with no access state": 4,
+    "attested rows with no access state": 3,
     "works without English": 0,
     "volume rows with no publication date": 2677,
     "predicted updates already behind the run": 1,
@@ -1327,27 +1332,27 @@
   }
  ],
  "statistics": {
-  "works": 3368,
+  "works": 3369,
   "states": {
-   "print": 1786,
-   "oneshot": 530,
-   "completed": 508,
-   "active": 289,
+   "print": 1787,
+   "oneshot": 531,
+   "completed": 510,
+   "active": 286,
    "dormant": 148,
    "slow": 63,
    "unknown": 44
   },
   "english_basis": {
-   "translated": 2802,
+   "translated": 2803,
    "official-jp": 446,
    "licensed": 93,
    "romaji": 27
   },
   "print_works": 2654,
-  "print_only": 1786,
+  "print_only": 1787,
   "volumes": 6645,
-  "with_identifier": 3368,
-  "chapters": 31892,
+  "with_identifier": 3369,
+  "chapters": 31777,
   "delivery_dated": 1111
  }
 }
