@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-03T19:12:34+00:00",
+ "generated": "2026-12-04T04:37:53+00:00",
  "since_last": {
-  "at": "2026-12-03T13:14:06+00:00",
+  "at": "2026-12-03T19:12:34+00:00",
   "statistics": {
-   "chapters": 8
+   "chapters": 1
   }
  },
  "means": {
@@ -27,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-04",
-  "releases": 1191,
+  "releases": 1193,
   "works": 2778,
   "platforms": 19,
   "series_rows": 3368,
   "assembled": 3373,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 869,
+   "discovery-candidate": 871,
    "known-work-match": 35,
    "platform-genre": 287
   },
   "collapsed": {
    "duplicate_chapters": 308,
-   "resolver": 175,
+   "resolver": 176,
    "samples": 0,
    "thin_sitemap": 14
   }
@@ -534,8 +534,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 284,
-    "value": 284,
+    "budget": 275,
+    "value": 275,
     "measure": "arrival"
    },
    {
@@ -926,8 +926,8 @@
    {
     "name": "attested rows with no access state",
     "means": "attested releases that state no access on a platform whose other rows do, nearly always because the route that read them reads none. `rows with no access state, by route` lists them. A number to work down by route, not a tripwire: `adapters/fieldaudit.py` is the one for a platform going silent.",
-    "budget": 3,
-    "value": 3,
+    "budget": 4,
+    "value": 4,
     "measure": "report"
    },
    {
@@ -972,7 +972,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 107,
+    "consecutive": 108,
     "failing_since": "2026-10-16",
     "days": 49,
     "last_ok": null,
@@ -982,7 +982,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 107,
+    "consecutive": 108,
     "failing_since": "2026-10-16",
     "days": 49,
     "last_ok": null,
@@ -992,7 +992,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 107,
+    "consecutive": 108,
     "failing_since": "2026-10-16",
     "days": 49,
     "last_ok": null,
@@ -1002,7 +1002,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 55,
+    "consecutive": 56,
     "failing_since": "2026-11-09",
     "days": 25,
     "last_ok": null,
@@ -1133,8 +1133,8 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1864,
-   "rows": 18091,
+   "works": 1866,
+   "rows": 18093,
    "retrieved": "2026-12-04",
    "age_days": 0,
    "in_scope": true,
@@ -1263,7 +1263,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 254,
-    "kana titles with no stated division": 284,
+    "kana titles with no stated division": 275,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 564,
     "credits the corpus files as a venue": 16,
@@ -1319,7 +1319,7 @@
     "series names holding a page title": 0,
     "ruby spans that do not spell their own name": 11,
     "incomplete attested rows": 0,
-    "attested rows with no access state": 3,
+    "attested rows with no access state": 4,
     "works without English": 0,
     "volume rows with no publication date": 2677,
     "predicted updates already behind the run": 1,
@@ -1349,7 +1349,7 @@
   "print_only": 1786,
   "volumes": 6645,
   "with_identifier": 3368,
-  "chapters": 31891,
+  "chapters": 31892,
   "delivery_dated": 1111
  }
 }
