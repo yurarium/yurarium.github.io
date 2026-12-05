@@ -1,6 +1,172 @@
 {
  "releases": [
   {
+   "id": "alphapolis:https://www.alphapolis.co.jp/manga/official/791000435:１話先まで",
+   "work": "君の初恋を私は知らない",
+   "ep": "１話先まで",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-01",
+   "seen": "2026-12-05",
+   "basis": "heuristic",
+   "conf": "low",
+   "why": "date matched as a pattern in the page, not stated by the platform",
+   "moved": "",
+   "url": "https://www.alphapolis.co.jp/manga/official/791000435",
+   "author": "",
+   "plat": "www-alphapolis-co-jp",
+   "plat_name": "アルファポリス",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": "2026-12-05",
+   "late_discovered": true,
+   "access_modes": [],
+   "provenance": "attested",
+   "free": false,
+   "kind": "other",
+   "kind_basis": "chapter 1 of a work whose later chapters we had already seen: listed again, not a start",
+   "kind_inferred": true,
+   "preferred": "アルファポリス",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-05",
+   "wid": "w03257",
+   "work_en": {
+    "reading": "キミ ノ ハツコイ ヲ ワタシ ワ シラナイ",
+    "ruby": [
+     [
+      "君",
+      "きみ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "初恋",
+      "はつこい"
+     ],
+     [
+      "を",
+      null
+     ],
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "知",
+      "し"
+     ],
+     [
+      "らない",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Kimi no Hatsukoi o Watashi wa Shiranai",
+     "double": "Kimi no Hatsukoi o Watashi wa Shiranai",
+     "plain": "Kimi no Hatsukoi o Watashi wa Shiranai"
+    },
+    "en": "I Don't Know Your First Love",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "I Don't Know Your First Love"
+    },
+    "reading_basis": "analyser"
+   }
+  },
+  {
+   "id": "comicdays:episode:12207421983645810087",
+   "work": "雨夜の月",
+   "ep": "第５３−１話　放課後",
+   "type": "chapter",
+   "adv": false,
+   "web": "serialised",
+   "pub": "2026-12-05",
+   "seen": "2026-12-05",
+   "basis": "observed",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic-days.com/episode/12207421983645810087",
+   "author": "くずしろ",
+   "plat": "comic-days",
+   "plat_name": "コミックDAYS",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "access_modes": [
+    "purchase"
+   ],
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 53",
+   "kind_inferred": true,
+   "type_basis": "numbered chapter, though the platform feed did not say so",
+   "preferred": "コミックDAYS",
+   "also_on": [
+    "マガポケ"
+   ],
+   "is_preferred": true,
+   "feed_date": "2026-12-05",
+   "wid": "w00016",
+   "work_en": {
+    "reading": "アマヨ ノ ツキ",
+    "ruby": [
+     [
+      "雨夜",
+      "あまよ"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "月",
+      "つき"
+     ]
+    ],
+    "romaji": {
+     "macron": "Amayo no Tsuki",
+     "double": "Amayo no Tsuki",
+     "plain": "Amayo no Tsuki"
+    },
+    "translation_refused": "The publisher's own English is the literal rendering and sets it in lower case, so ours differs from it only in capitals.",
+    "en": "The Moon on a Rainy Night",
+    "basis": "official-jp",
+    "en_forms": {
+     "official-jp": "The Moon on a Rainy Night",
+     "licensed": "The Moon on a Rainy Night"
+    },
+    "reading_basis": "analyser",
+    "en_cite": {
+     "source": "mediaarts-db",
+     "url": "https://mediaarts-db.artmuseums.go.jp/id/C451264",
+     "kind": "bibliography",
+     "reviewed": "2026-08-07"
+    }
+   },
+   "author_en": {
+    "reading": "クズシロ",
+    "romaji": {
+     "macron": "Kuzushiro",
+     "double": "Kuzushiro",
+     "plain": "Kuzushiro"
+    },
+    "undivided": true,
+    "en": "Kuzushiro",
+    "basis": "romaji",
+    "reading_basis": "surface",
+    "id": "c00064"
+   }
+  },
+  {
    "id": "sunday_webry:episode:12207421984610793084",
    "work": "上杉くんは女の子をやめたい",
    "ep": "第38話",
