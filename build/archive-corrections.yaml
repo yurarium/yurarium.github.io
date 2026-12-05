@@ -20,6 +20,16 @@ withdrawn:
       A reader's comment beside the chapter list, saying that chapter 1's style made them look up
       the author's earlier work. Refused by `REFERENCE` in adapters/recon/extract.py from
       2026-11-09.
+  - id: "alphapolis:https://www.alphapolis.co.jp/manga/official/791000435:１話先まで"
+    why: >-
+      アルファポリス's notice 「１話先まで」 (as far as one chapter ahead), printed beside the date of
+      the next update on 君の初恋を私は知らない's page. The work's chapters are 第1回 to 第3回, from
+      2022. Refused by `PAGER` in the pipeline's adapters/recon/extract.py from 2026-12-05.
+  - id: "alphapolis:https://www.alphapolis.co.jp/manga/official/791000435:５回目の人生、転生したら死にそうな孤児でした"
+    why: >-
+      Another work's title, 「５回目の人生、転生したら死にそうな孤児でした」, read off the same page with
+      a date on 2026-11-05 and gone from it by 2026-11-09. It names no chapter of 君の初恋を私は知らない,
+      whose chapters are 第1回 to 第3回, from 2022.
 
 # `reclassified`: rows that happened and were called the wrong thing. Only `kind`, `kind_basis` and
 # `type` may be set; a row's dates and address are what it is a record of.
