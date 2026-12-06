@@ -110,6 +110,32 @@ withdrawn:
     why: *no-public-episode
   - id: "nicovideo:22191:2026-12-01"
     why: *no-public-episode
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:5/1 第5夜 『アウトレイジ』 を更新しました。"
+    why: &yawaspi-2018 >-
+      やわらかスピリッツ's 2018 notices for おやすみシェヘラザード, 「第N夜 を更新しました」 dated
+      2018/3/6 to 2018/5/1, and the links to the same five instalments. Read with the 「labels」
+      strategy, which assumes a page prints no dates and dates each label on the day it was read,
+      so all ten were filed as updates on 2026-08-16. The page names its fifth and final volume,
+      out 2020/6/11. The pipeline does not refuse these yet: the first-sighting lock keeps them
+      at 2026-08-16, outside the feed window, so only this archive carried them.
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:17 第4夜 『君の名は。』 を更新しました。"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:4/3 第3夜 『呪怨』 を更新しました。"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:20 第2夜 『ファンタスティック Mr.FOX』 を更新しました。"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:3/6 第1夜 『裏切りのサーカス』 を更新しました。"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:第5夜 『アウトレイジ』"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:第4夜 『君の名は。』"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:第3夜 『呪怨』"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:第2夜 『ファンタスティック Mr.FOX』"
+    why: *yawaspi-2018
+  - id: "yawaspi:https://yawaspi.com/oyasumi/index.html:第1夜 『裏切りのサーカス』"
+    why: *yawaspi-2018
 
 # `reclassified`: rows that happened and were called the wrong thing. Only `kind`, `kind_basis` and
 # `type` may be set; a row's dates and address are what it is a record of.
