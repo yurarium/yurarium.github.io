@@ -6,7 +6,8 @@
 # the month, so each is named here with its reason instead.
 #
 # `withdrawn`: rows that never were updates. Each is page furniture or a reader's words that the
-# chapter-list parser read as a chapter, and the parser has since been taught to refuse it.
+# chapter-list parser read as a chapter, or a date on a page with nothing to read, and the pipeline
+# has since been taught to refuse it.
 withdrawn:
   - id: "urasunday:https://urasunday.com/title/2565:10話ずつ"
     why: >-
@@ -30,6 +31,85 @@ withdrawn:
       Another work's title, 「５回目の人生、転生したら死にそうな孤児でした」, read off the same page with
       a date on 2026-11-05 and gone from it by 2026-11-09. It names no chapter of 君の初恋を私は知らない,
       whose chapters are 第1回 to 第3回, from 2022.
+  - id: "nicovideo:34558:2026-08-23"
+    why: &no-public-episode >-
+      ニコニコ漫画's 更新 date for a finished work whose episodes were all taken down. The pages of
+      おやすみシェヘラザード and 柚子森さん say 「この作品には公開中のエピソードがありません」 (no
+      episode of this work is public) where the list would be, and the date moved every few days
+      regardless. Refused by `NO_PUBLIC_EPISODES` in the pipeline's
+      adapters/nicovideo/releases.py from 2026-12-06.
+  - id: "nicovideo:34558:2026-09-01"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-04"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-08"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-13"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-14"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-17"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-19"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-21"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-22"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-25"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-27"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-09-28"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-01"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-04"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-08"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-09"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-12"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-13"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-16"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-17"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-19"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-23"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-10-24"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-11-03"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-11-08"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-11-13"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-11-23"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-12-01"
+    why: *no-public-episode
+  - id: "nicovideo:34558:2026-12-05"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-08-13"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-10-14"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-10-23"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-10-28"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-11-09"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-11-20"
+    why: *no-public-episode
+  - id: "nicovideo:22191:2026-12-01"
+    why: *no-public-episode
 
 # `reclassified`: rows that happened and were called the wrong thing. Only `kind`, `kind_basis` and
 # `type` may be set; a row's dates and address are what it is a record of.

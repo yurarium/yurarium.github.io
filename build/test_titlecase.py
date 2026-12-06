@@ -34,6 +34,9 @@ def main(s):
 
     # WHAT IS LEFT AS WRITTEN.
     s.eq(tc("The Gal JK and the OL"), "The Gal JK and the OL", "an acronym keeps its capitals")
+    s.eq(tc("SRG!! My sister is a reincarnated elf from a game!?"),
+         "SRG!! My Sister Is a Reincarnated Elf from a Game!?",
+         "initials before punctuation keep their capitals")
     s.eq(tc("GAL MAID & NEET PRINCESS"), "Gal Maid & NEET Princess",
          "even in a title that is otherwise shouting")
     s.eq(tc("BLOODY by DAY by DAY"), "Bloody by Day by Day",

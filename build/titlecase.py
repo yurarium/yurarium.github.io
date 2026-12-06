@@ -44,8 +44,11 @@ SMALL = frozenset("""
 
 #: Kept in capitals in any title. Read off the corpus on 2026-11-11: every word in capitals inside
 #: a mixed-case title, and every short title in capitals, judged one by one.
+#: SRG, added 2026-12-06, is the initials of Sister, Reincarnated and Game in `SRG!! My sister is a
+#: reincarnated elf from a game!?`, and was shown as Srg.
 ACRONYMS = frozenset("""
-    AI AM ASMR BBB BL CPL DK FC GL GP HG JC JD JK JS NEET NTR OL PM SAL SHWD SM SQ SSSS TS TV VR XX
+    AI AM ASMR BBB BL CPL DK FC GL GP HG JC JD JK JS NEET NTR OL PM SAL SHWD SM SQ SRG SSSS TS TV VR
+    XX
     II III IV VI VII VIII IX XI XII
 """.split())
 
