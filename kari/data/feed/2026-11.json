@@ -119,10 +119,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
+   "ahead_n": 1,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-07",
-   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
+   "ahead_next_free": "2026-12-14",
+   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 54",
    "kind_inferred": true,
@@ -504,10 +504,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 231",
    "kind_inferred": true,
@@ -13644,10 +13644,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
+   "ahead_n": 1,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-07",
-   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
+   "ahead_next_free": "2026-12-14",
+   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 53",
    "kind_inferred": true,
@@ -13888,7 +13888,7 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "free"
+    "free-timed"
    ],
    "provenance": "attested",
    "free": true,
@@ -28997,10 +28997,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
+   "ahead_n": 1,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-07",
-   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
+   "ahead_next_free": "2026-12-14",
+   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 52",
    "kind_inferred": true,
@@ -29564,6 +29564,92 @@
    }
   },
   {
+   "id": "manga-park:https://manga-park.com/title/98459:第5話③",
+   "work": "私のブルーガーネット",
+   "ep": "第5話③",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-16",
+   "seen": "2026-12-07",
+   "basis": "heuristic",
+   "conf": "low",
+   "why": "date matched as a pattern in the page, not stated by the platform",
+   "moved": "",
+   "url": "https://manga-park.com/title/98459",
+   "author": "秋山はる",
+   "author_basis": "carried from another record of the same work",
+   "plat": "manga-park-com",
+   "plat_name": "マンガPark",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [],
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 5",
+   "kind_inferred": true,
+   "preferred": "マンガPark",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-11-16",
+   "wid": "w00360",
+   "work_en": {
+    "reading": "ワタシ ノ ブルーガーネット",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "のブルーガーネット",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Burūgānetto",
+     "double": "Watashi no Buruugaanetto",
+     "plain": "Watashi no Buruganetto"
+    },
+    "en": "My Blue Garnet",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "My Blue Garnet"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "アキヤマ ハル",
+    "ruby": [
+     [
+      "秋山",
+      "あきやま"
+     ],
+     [
+      "はる",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Akiyama Haru",
+     "double": "Akiyama Haru",
+     "plain": "Akiyama Haru"
+    },
+    "en": "Haru Akiyama",
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784063106329"
+    },
+    "id": "c00483"
+   }
+  },
+  {
    "id": "nicovideo:80236:2026-11-16",
    "work": "魔法少女三十路",
    "ep": "第48話　もし35歳魔法少女が美少女姿になってたら（前編）",
@@ -29656,92 +29742,6 @@
      "reviewed": "2026-08-06"
     },
     "id": "c01102"
-   }
-  },
-  {
-   "id": "manga-park:https://manga-park.com/title/98459:第5話③",
-   "work": "私のブルーガーネット",
-   "ep": "第5話③",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-16",
-   "seen": "2026-12-07",
-   "basis": "heuristic",
-   "conf": "low",
-   "why": "date matched as a pattern in the page, not stated by the platform",
-   "moved": "",
-   "url": "https://manga-park.com/title/98459",
-   "author": "秋山はる",
-   "author_basis": "carried from another record of the same work",
-   "plat": "manga-park-com",
-   "plat_name": "マンガPark",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [],
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 5",
-   "kind_inferred": true,
-   "preferred": "マンガPark",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-16",
-   "wid": "w00360",
-   "work_en": {
-    "reading": "ワタシ ノ ブルーガーネット",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "のブルーガーネット",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Burūgānetto",
-     "double": "Watashi no Buruugaanetto",
-     "plain": "Watashi no Buruganetto"
-    },
-    "en": "My Blue Garnet",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "My Blue Garnet"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "reading": "アキヤマ ハル",
-    "ruby": [
-     [
-      "秋山",
-      "あきやま"
-     ],
-     [
-      "はる",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Akiyama Haru",
-     "double": "Akiyama Haru",
-     "plain": "Akiyama Haru"
-    },
-    "en": "Haru Akiyama",
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "openBD",
-     "kind": "publisher-jp",
-     "reviewed": "2026-08-06",
-     "isbn": "9784063106329"
-    },
-    "id": "c00483"
    }
   },
   {
@@ -40754,13 +40754,13 @@
    "plat": "comic-gardo",
    "plat_name": "コミックガルド",
    "ident": "discovery-candidate",
-   "free_from": null,
+   "free_from": "2026-12-07",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 5",
    "kind_inferred": true,
@@ -40874,10 +40874,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
+   "ahead_n": 1,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-07",
-   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
+   "ahead_next_free": "2026-12-14",
+   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 51",
    "kind_inferred": true,
@@ -40974,6 +40974,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
+   "ahead_n": 2,
+   "ahead_ep": "第39話(2)",
+   "ahead_next_free": "2026-12-21",
+   "ahead_next_ep": "第39話(1)",
    "kind": "new-chapter",
    "kind_basis": "extra or side story — content, not notice",
    "preferred": "COMIC FUZ",
@@ -57474,10 +57478,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
+   "ahead_n": 1,
    "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-07",
-   "ahead_next_ep": "５巻 第５５話「大空リフレクション」",
+   "ahead_next_free": "2026-12-14",
+   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 50",
    "kind_inferred": true,

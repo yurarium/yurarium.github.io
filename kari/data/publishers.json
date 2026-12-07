@@ -3,320 +3,12 @@
  "note": "One record per publishing house, holding the imprint lines it runs with the spellings each line is catalogued under and the years those cover. Publishers and distributors share one namespace: the seat is on the edge to the book.",
  "count": 163,
  "publishers": {
-  "h00025": {
-   "id": "h00025",
-   "name": "白泉社",
-   "rows": 13,
-   "works": [
-    "w00360",
-    "w00432",
-    "w00007",
-    "w03264",
-    "w00428",
-    "w00988",
-    "w03157",
-    "w01243",
-    "w03521",
-    "w01575",
-    "w02682",
-    "w02997"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "young-animal-comics",
-     "name": "YOUNG ANIMAL COMICS",
-     "parent": null,
-     "resolved": true,
-     "rows": 5,
-     "works": [
-      "w00432",
-      "w03264",
-      "w00428",
-      "w00988"
-     ],
-     "spellings": [
-      {
-       "raw": "YOUNG ANIMAL COMICS",
-       "rows": 5,
-       "years": [
-        "2017",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "hc-special",
-     "name": "HC SPECIAL",
-     "parent": null,
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00360",
-      "w00007"
-     ],
-     "spellings": [
-      {
-       "raw": "HC SPECIAL",
-       "rows": 2,
-       "years": [
-        "2024",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "楽園",
-     "parent": null,
-     "resolved": false,
-     "rows": 2,
-     "works": [
-      "w01575",
-      "w02997"
-     ],
-     "spellings": [
-      {
-       "raw": "楽園",
-       "rows": 2,
-       "years": [
-        "2018",
-        "2018"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "jets-comics",
-     "name": "JETS COMICS",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w03157"
-     ],
-     "spellings": [
-      {
-       "raw": "JETS COMICS",
-       "rows": 1,
-       "years": [
-        "2006",
-        "2006"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "love-jossie",
-     "name": "Love Jossie",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w02682"
-     ],
-     "spellings": [
-      {
-       "raw": "Love Jossie",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "rakuen-comics",
-     "name": "楽園コミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01243"
-     ],
-     "spellings": [
-      {
-       "raw": "楽園コミックス",
-       "rows": 1,
-       "years": [
-        "2010",
-        "2010"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00006": {
-   "id": "h00006",
-   "name": "スクウェア・エニックス",
-   "rows": 14,
-   "works": [
-    "w00013",
-    "w00175",
-    "w03308",
-    "w00197",
-    "w00232",
-    "w00117",
-    "w03239",
-    "w03236",
-    "w01358",
-    "w01268",
-    "w01434",
-    "w01455",
-    "w01459"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "gangan-comics-up",
-     "name": "ガンガンコミックスup!",
-     "parent": "ガンガンコミックス",
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00175",
-      "w01434",
-      "w01455",
-      "w01459"
-     ],
-     "spellings": [
-      {
-       "raw": "ガンガンコミックスup!",
-       "rows": 4,
-       "years": [
-        "2021",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gangan-comics-online",
-     "name": "ガンガンコミックスonline",
-     "parent": "ガンガンコミックス",
-     "resolved": true,
-     "rows": 3,
-     "works": [
-      "w03308",
-      "w00197",
-      "w00232"
-     ],
-     "spellings": [
-      {
-       "raw": "ガンガンコミックスonline",
-       "rows": 2,
-       "years": [
-        "2018",
-        "2025"
-       ]
-      },
-      {
-       "raw": "ガンガンコミックスonline　／　GC ONLIN",
-       "rows": 1,
-       "years": [
-        "2012",
-        "2012"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-gangan-comics",
-     "name": "ヤングガンガンコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 3,
-     "works": [
-      "w01358",
-      "w01268"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングガンガンコミックス",
-       "rows": 3,
-       "years": [
-        "2014",
-        "2018"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gangan-comics-joker",
-     "name": "ガンガンコミックスjoker",
-     "parent": "ガンガンコミックス",
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w03239",
-      "w03236"
-     ],
-     "spellings": [
-      {
-       "raw": "ガンガンコミックスjoker",
-       "rows": 2,
-       "years": [
-        "2024",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gangan-comics",
-     "name": "ガンガンコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00013"
-     ],
-     "spellings": [
-      {
-       "raw": "ガンガンコミックス",
-       "rows": 1,
-       "years": [
-        "2018",
-        "2018"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-gangan-comics",
-     "name": "ビッグガンガンコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00117"
-     ],
-     "spellings": [
-      {
-       "raw": "ビッグガンガンコミックス",
-       "rows": 1,
-       "years": [
-        "2022",
-        "2022"
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "h00001": {
    "id": "h00001",
    "name": "芳文社",
    "rows": 235,
    "works": [
+    "w00006",
     "w01826",
     "w00010",
     "w00026",
@@ -327,7 +19,6 @@
     "w02250",
     "w00058",
     "w02959",
-    "w00006",
     "w00140",
     "w03169",
     "w00041",
@@ -559,13 +250,13 @@
      "resolved": true,
      "rows": 172,
      "works": [
+      "w00006",
       "w01826",
       "w00010",
       "w00026",
       "w01897",
       "w00058",
       "w02959",
-      "w00006",
       "w03169",
       "w00041",
       "w01737",
@@ -1016,239 +707,218 @@
     }
    ]
   },
-  "h00008": {
-   "id": "h00008",
-   "name": "双葉社",
-   "rows": 22,
+  "h00015": {
+   "id": "h00015",
+   "name": "ヒーローズ",
+   "rows": 8,
    "works": [
-    "w00020",
-    "w00623",
-    "w00205",
-    "w00105",
-    "w00511",
-    "w00594",
-    "w00622",
-    "w00700",
-    "w00751",
-    "w00784",
-    "w00896",
-    "w00960",
-    "w01103",
-    "w01270",
-    "w01351",
-    "w01591",
-    "w02417",
-    "w02502",
-    "w02949",
-    "w02963",
-    "w01294",
-    "w01453"
+    "w02457",
+    "w00154",
+    "w00119",
+    "w00280",
+    "w00287",
+    "w01395",
+    "w01370",
+    "w01429"
    ],
    "seats": [
     "publisher"
    ],
    "lines": [
     {
-     "id": "action-comics",
-     "name": "アクションコミックス",
-     "parent": null,
+     "id": "heros-comics-furatto",
+     "name": "ヒーローズコミックスふらっと",
+     "parent": "HCヒーローズコミックス",
      "resolved": true,
-     "rows": 14,
+     "rows": 5,
      "works": [
-      "w00020",
-      "w00623",
-      "w00205",
-      "w00105",
-      "w00511",
-      "w00594",
-      "w00784",
-      "w00896",
-      "w00960",
-      "w01351",
-      "w02417",
-      "w02502",
-      "w02949",
-      "w02963"
+      "w02457",
+      "w00280",
+      "w01395",
+      "w01370",
+      "w01429"
      ],
      "spellings": [
       {
-       "raw": "ACTION COMICS",
-       "rows": 9,
-       "years": [
-        "2014",
-        "2025"
-       ]
-      },
-      {
-       "raw": "アクションコミックス",
+       "raw": "ヒーローズコミックスふらっと",
        "rows": 4,
        "years": [
-        "2009",
-        "2013"
+        "2019",
+        "2026"
        ]
       },
       {
-       "raw": "Action comics",
+       "raw": "ヒーローズコミックス ふらっと",
        "rows": 1,
        "years": [
-        "2021",
-        "2021"
+        "2026",
+        "2026"
        ]
       }
      ]
     },
     {
-     "id": "comic-highs-brand",
-     "name": "comic high's brand",
-     "parent": "アクションコミックス",
+     "id": "heros-comics-wild",
+     "name": "ヒーローズコミックスわいるど",
+     "parent": "HCヒーローズコミックス",
      "resolved": true,
-     "rows": 3,
+     "rows": 2,
      "works": [
-      "w01103",
-      "w01270",
-      "w01294"
+      "w00154",
+      "w00119"
      ],
      "spellings": [
       {
-       "raw": "Action comics　／　comic high's brand",
+       "raw": "ヒーローズコミックスわいるど",
        "rows": 2,
        "years": [
-        "2012",
-        "2012"
-       ]
-      },
-      {
-       "raw": "Action comics : comic high's brand",
-       "rows": 1,
-       "years": [
-        "2008",
-        "2008"
+        "2025",
+        "2025"
        ]
       }
      ]
     },
     {
-     "id": null,
-     "name": "web ACTION",
+     "id": "heros-comics",
+     "name": "HCヒーローズコミックス",
      "parent": null,
-     "resolved": false,
+     "resolved": true,
      "rows": 1,
      "works": [
-      "w00622"
+      "w00287"
      ],
      "spellings": [
       {
-       "raw": "web ACTION",
+       "raw": "HCヒーローズコミックス",
        "rows": 1,
        "years": [
-        "2022",
-        "2022"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "コミックハイ!",
-     "parent": null,
-     "resolved": false,
-     "rows": 1,
-     "works": [
-      "w01591"
-     ],
-     "spellings": [
-      {
-       "raw": "コミックハイ!",
-       "rows": 1,
-       "years": [
-        "2013",
-        "2013"
+        "2024",
+        "2024"
        ]
       }
      ]
     }
    ]
   },
-  "h00007": {
-   "id": "h00007",
-   "name": "マイクロマガジン社",
-   "rows": 10,
+  "h00025": {
+   "id": "h00025",
+   "name": "白泉社",
+   "rows": 13,
    "works": [
-    "w00011",
-    "w00048",
-    "w00075",
-    "w03332",
-    "w01814",
-    "w03340",
-    "w01920",
-    "w02423",
-    "w02770"
+    "w00007",
+    "w00360",
+    "w00432",
+    "w03264",
+    "w00428",
+    "w00988",
+    "w03157",
+    "w01243",
+    "w03521",
+    "w01575",
+    "w02682",
+    "w02997"
    ],
    "seats": [
     "publisher"
    ],
    "lines": [
     {
-     "id": "ride-comics",
-     "name": "ライドコミックス",
+     "id": "young-animal-comics",
+     "name": "YOUNG ANIMAL COMICS",
      "parent": null,
      "resolved": true,
-     "rows": 9,
+     "rows": 5,
      "works": [
-      "w00048",
-      "w00075",
-      "w03332",
-      "w01814",
-      "w03340",
-      "w01920",
-      "w02423",
-      "w02770"
+      "w00432",
+      "w03264",
+      "w00428",
+      "w00988"
      ],
      "spellings": [
       {
-       "raw": "ライドコミックス",
-       "rows": 6,
+       "raw": "YOUNG ANIMAL COMICS",
+       "rows": 5,
+       "years": [
+        "2017",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "hc-special",
+     "name": "HC SPECIAL",
+     "parent": null,
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w00007",
+      "w00360"
+     ],
+     "spellings": [
+      {
+       "raw": "HC SPECIAL",
+       "rows": 2,
+       "years": [
+        "2024",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "楽園",
+     "parent": null,
+     "resolved": false,
+     "rows": 2,
+     "works": [
+      "w01575",
+      "w02997"
+     ],
+     "spellings": [
+      {
+       "raw": "楽園",
+       "rows": 2,
        "years": [
         "2018",
-        "2025"
-       ]
-      },
-      {
-       "raw": "Ride Comics",
-       "rows": 3,
-       "years": [
-        "2020",
-        "2025"
+        "2018"
        ]
       }
      ]
-    }
-   ]
-  },
-  "h00048": {
-   "id": "h00048",
-   "name": "マンガボックス",
-   "rows": 2,
-   "works": [
-    "w02346",
-    "w02263"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
+    },
     {
-     "id": "comic-melo",
-     "name": "コミックMELO",
+     "id": "jets-comics",
+     "name": "JETS COMICS",
      "parent": null,
      "resolved": true,
      "rows": 1,
      "works": [
-      "w02346"
+      "w03157"
      ],
      "spellings": [
       {
-       "raw": "コミックMELO",
+       "raw": "JETS COMICS",
+       "rows": 1,
+       "years": [
+        "2006",
+        "2006"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "love-jossie",
+     "name": "Love Jossie",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w02682"
+     ],
+     "spellings": [
+      {
+       "raw": "Love Jossie",
        "rows": 1,
        "years": [
         null,
@@ -1258,21 +928,21 @@
      ]
     },
     {
-     "id": null,
-     "name": "マンガボックス",
+     "id": "rakuen-comics",
+     "name": "楽園コミックス",
      "parent": null,
-     "resolved": false,
+     "resolved": true,
      "rows": 1,
      "works": [
-      "w02263"
+      "w01243"
      ],
      "spellings": [
       {
-       "raw": "マンガボックス",
+       "raw": "楽園コミックス",
        "rows": 1,
        "years": [
-        null,
-        null
+        "2010",
+        "2010"
        ]
       }
      ]
@@ -1284,6 +954,7 @@
    "name": "KADOKAWA",
    "rows": 457,
    "works": [
+    "w03307",
     "w00014",
     "w02301",
     "w02337",
@@ -1320,7 +991,6 @@
     "w00277",
     "w02002",
     "w00065",
-    "w03307",
     "w00030",
     "w00135",
     "w00031",
@@ -1746,6 +1416,7 @@
      "resolved": true,
      "rows": 115,
      "works": [
+      "w03307",
       "w00014",
       "w02337",
       "w00018",
@@ -1753,7 +1424,6 @@
       "w00042",
       "w00222",
       "w00277",
-      "w03307",
       "w02969",
       "w02148",
       "w00231",
@@ -2855,6 +2525,429 @@
        "years": [
         "2019",
         "2019"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00006": {
+   "id": "h00006",
+   "name": "スクウェア・エニックス",
+   "rows": 14,
+   "works": [
+    "w00013",
+    "w00175",
+    "w03308",
+    "w00197",
+    "w00232",
+    "w00117",
+    "w03239",
+    "w03236",
+    "w01358",
+    "w01268",
+    "w01434",
+    "w01455",
+    "w01459"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "gangan-comics-up",
+     "name": "ガンガンコミックスup!",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00175",
+      "w01434",
+      "w01455",
+      "w01459"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスup!",
+       "rows": 4,
+       "years": [
+        "2021",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics-online",
+     "name": "ガンガンコミックスonline",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w03308",
+      "w00197",
+      "w00232"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスonline",
+       "rows": 2,
+       "years": [
+        "2018",
+        "2025"
+       ]
+      },
+      {
+       "raw": "ガンガンコミックスonline　／　GC ONLIN",
+       "rows": 1,
+       "years": [
+        "2012",
+        "2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-gangan-comics",
+     "name": "ヤングガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w01358",
+      "w01268"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングガンガンコミックス",
+       "rows": 3,
+       "years": [
+        "2014",
+        "2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics-joker",
+     "name": "ガンガンコミックスjoker",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w03239",
+      "w03236"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスjoker",
+       "rows": 2,
+       "years": [
+        "2024",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics",
+     "name": "ガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00013"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックス",
+       "rows": 1,
+       "years": [
+        "2018",
+        "2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-gangan-comics",
+     "name": "ビッグガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00117"
+     ],
+     "spellings": [
+      {
+       "raw": "ビッグガンガンコミックス",
+       "rows": 1,
+       "years": [
+        "2022",
+        "2022"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00008": {
+   "id": "h00008",
+   "name": "双葉社",
+   "rows": 22,
+   "works": [
+    "w00020",
+    "w00623",
+    "w00205",
+    "w00105",
+    "w00511",
+    "w00594",
+    "w00622",
+    "w00700",
+    "w00751",
+    "w00784",
+    "w00896",
+    "w00960",
+    "w01103",
+    "w01270",
+    "w01351",
+    "w01591",
+    "w02417",
+    "w02502",
+    "w02949",
+    "w02963",
+    "w01294",
+    "w01453"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "action-comics",
+     "name": "アクションコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 14,
+     "works": [
+      "w00020",
+      "w00623",
+      "w00205",
+      "w00105",
+      "w00511",
+      "w00594",
+      "w00784",
+      "w00896",
+      "w00960",
+      "w01351",
+      "w02417",
+      "w02502",
+      "w02949",
+      "w02963"
+     ],
+     "spellings": [
+      {
+       "raw": "ACTION COMICS",
+       "rows": 9,
+       "years": [
+        "2014",
+        "2025"
+       ]
+      },
+      {
+       "raw": "アクションコミックス",
+       "rows": 4,
+       "years": [
+        "2009",
+        "2013"
+       ]
+      },
+      {
+       "raw": "Action comics",
+       "rows": 1,
+       "years": [
+        "2021",
+        "2021"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "comic-highs-brand",
+     "name": "comic high's brand",
+     "parent": "アクションコミックス",
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w01103",
+      "w01270",
+      "w01294"
+     ],
+     "spellings": [
+      {
+       "raw": "Action comics　／　comic high's brand",
+       "rows": 2,
+       "years": [
+        "2012",
+        "2012"
+       ]
+      },
+      {
+       "raw": "Action comics : comic high's brand",
+       "rows": 1,
+       "years": [
+        "2008",
+        "2008"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "web ACTION",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w00622"
+     ],
+     "spellings": [
+      {
+       "raw": "web ACTION",
+       "rows": 1,
+       "years": [
+        "2022",
+        "2022"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "コミックハイ!",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w01591"
+     ],
+     "spellings": [
+      {
+       "raw": "コミックハイ!",
+       "rows": 1,
+       "years": [
+        "2013",
+        "2013"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00007": {
+   "id": "h00007",
+   "name": "マイクロマガジン社",
+   "rows": 10,
+   "works": [
+    "w00011",
+    "w00048",
+    "w00075",
+    "w03332",
+    "w01814",
+    "w03340",
+    "w01920",
+    "w02423",
+    "w02770"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "ride-comics",
+     "name": "ライドコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 9,
+     "works": [
+      "w00048",
+      "w00075",
+      "w03332",
+      "w01814",
+      "w03340",
+      "w01920",
+      "w02423",
+      "w02770"
+     ],
+     "spellings": [
+      {
+       "raw": "ライドコミックス",
+       "rows": 6,
+       "years": [
+        "2018",
+        "2025"
+       ]
+      },
+      {
+       "raw": "Ride Comics",
+       "rows": 3,
+       "years": [
+        "2020",
+        "2025"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00048": {
+   "id": "h00048",
+   "name": "マンガボックス",
+   "rows": 2,
+   "works": [
+    "w02346",
+    "w02263"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "comic-melo",
+     "name": "コミックMELO",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w02346"
+     ],
+     "spellings": [
+      {
+       "raw": "コミックMELO",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "マンガボックス",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w02263"
+     ],
+     "spellings": [
+      {
+       "raw": "マンガボックス",
+       "rows": 1,
+       "years": [
+        null,
+        null
        ]
       }
      ]
@@ -5609,99 +5702,6 @@
        "years": [
         "2026",
         "2026"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00015": {
-   "id": "h00015",
-   "name": "ヒーローズ",
-   "rows": 8,
-   "works": [
-    "w00154",
-    "w00119",
-    "w02457",
-    "w00280",
-    "w00287",
-    "w01395",
-    "w01370",
-    "w01429"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "heros-comics-furatto",
-     "name": "ヒーローズコミックスふらっと",
-     "parent": "HCヒーローズコミックス",
-     "resolved": true,
-     "rows": 5,
-     "works": [
-      "w02457",
-      "w00280",
-      "w01395",
-      "w01370",
-      "w01429"
-     ],
-     "spellings": [
-      {
-       "raw": "ヒーローズコミックスふらっと",
-       "rows": 4,
-       "years": [
-        "2019",
-        "2026"
-       ]
-      },
-      {
-       "raw": "ヒーローズコミックス ふらっと",
-       "rows": 1,
-       "years": [
-        "2026",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "heros-comics-wild",
-     "name": "ヒーローズコミックスわいるど",
-     "parent": "HCヒーローズコミックス",
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00154",
-      "w00119"
-     ],
-     "spellings": [
-      {
-       "raw": "ヒーローズコミックスわいるど",
-       "rows": 2,
-       "years": [
-        "2025",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "heros-comics",
-     "name": "HCヒーローズコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00287"
-     ],
-     "spellings": [
-      {
-       "raw": "HCヒーローズコミックス",
-       "rows": 1,
-       "years": [
-        "2024",
-        "2024"
        ]
       }
      ]

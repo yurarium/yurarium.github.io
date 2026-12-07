@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-06T16:54:31+00:00",
+ "generated": "2026-12-07T09:36:37+00:00",
  "since_last": {
-  "at": "2026-12-06T15:57:57+00:00",
+  "at": "2026-12-06T16:54:31+00:00",
   "statistics": {
-   "chapters": 1
+   "chapters": 6
   }
  },
  "means": {
@@ -27,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-07",
-  "releases": 1201,
+  "releases": 1205,
   "works": 2779,
   "platforms": 19,
   "series_rows": 3370,
   "assembled": 3375,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 875,
+   "discovery-candidate": 879,
    "known-work-match": 35,
    "platform-genre": 291
   },
   "collapsed": {
-   "duplicate_chapters": 309,
-   "resolver": 174,
+   "duplicate_chapters": 313,
+   "resolver": 175,
    "samples": 0,
    "thin_sitemap": 14
   }
@@ -544,8 +544,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 224,
-    "value": 224,
+    "budget": 214,
+    "value": 214,
     "measure": "arrival"
    },
    {
@@ -558,8 +558,8 @@
    {
     "name": "author readings no source states",
     "means": "author names a reader meets as a romanisation carrying the unverified mark, because the reading behind the romanisation is a morphological analyser's and nobody else's. A coverage deficit and not a fault count, and the number a naming round is against. It falls when a name is sourced or a reviewer weighs a reading, since those are the two bases `build.py` clears the mark for. A fall with no new citation behind it means the mark stopped rendering, which is the failure this counts to prevent.",
-    "budget": 564,
-    "value": 564,
+    "budget": 565,
+    "value": 565,
     "measure": "arrival"
    },
    {
@@ -719,8 +719,8 @@
    {
     "name": "one work under two names in a list",
     "means": "pairs of rows in one list whose titles fold equal and whose credits share a person, which is one work offered twice under two names. Measured on the shipped rows and never on the identity registry, so it reports the pairs the registry has not joined. A queue rather than a fault count: each pair needs deciding, and the number falls by deciding them.",
-    "budget": 4,
-    "value": 4,
+    "budget": 3,
+    "value": 3,
     "measure": "regression"
    },
    {
@@ -747,8 +747,8 @@
    {
     "name": "nicovideo works with no rights",
     "means": "ニコニコ works captured with no copyright line read off their page, which is the only field the platform gives that names a publisher. Falls when the capture re-runs against the widened pattern; does not reach zero, because a work its own author posted carries no copyright element at all.",
-    "budget": 80,
-    "value": 80,
+    "budget": 78,
+    "value": 78,
     "measure": "arrival"
    },
    {
@@ -982,7 +982,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 113,
+    "consecutive": 114,
     "failing_since": "2026-10-16",
     "days": 52,
     "last_ok": null,
@@ -992,7 +992,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 113,
+    "consecutive": 114,
     "failing_since": "2026-10-16",
     "days": 52,
     "last_ok": null,
@@ -1002,7 +1002,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 113,
+    "consecutive": 114,
     "failing_since": "2026-10-16",
     "days": 52,
     "last_ok": null,
@@ -1012,7 +1012,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 61,
+    "consecutive": 62,
     "failing_since": "2026-11-09",
     "days": 28,
     "last_ok": null,
@@ -1116,13 +1116,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6376,
+   "rows": 6378,
    "retrieved": "2026-12-07",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6329,
-   "well_formed": 6329,
+   "checked_rows": 6331,
+   "well_formed": 6331,
    "malformed": 0,
    "drop": null
   },
@@ -1143,14 +1143,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1871,
-   "rows": 18104,
+   "works": 1872,
+   "rows": 18108,
    "retrieved": "2026-12-07",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17546,
-   "well_formed": 17546,
+   "checked_rows": 17549,
+   "well_formed": 17549,
    "malformed": 0,
    "drop": null
   },
@@ -1158,28 +1158,28 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1043,
-   "rows": 8023,
+   "rows": 8024,
    "retrieved": "2026-12-07",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7314,
-   "well_formed": 6999,
+   "checked_rows": 7315,
+   "well_formed": 7000,
    "malformed": 315,
    "drop": null
   },
   {
    "source": "nicovideo",
    "files": 3,
-   "works": 1353,
-   "rows": 11698,
+   "works": 1351,
+   "rows": 11605,
    "retrieved": "2026-12-07",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10846,
+   "checked_rows": 10753,
    "well_formed": 0,
-   "malformed": 10846,
+   "malformed": 10753,
    "drop": null
   },
   {
@@ -1200,13 +1200,13 @@
    "source": "webpages",
    "files": 52,
    "works": 725,
-   "rows": 10846,
+   "rows": 10848,
    "retrieved": "2026-12-07",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10790,
-   "well_formed": 10788,
+   "checked_rows": 10792,
+   "well_formed": 10790,
    "malformed": 2,
    "drop": null
   }
@@ -1274,9 +1274,9 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 254,
-    "kana titles with no stated division": 224,
+    "kana titles with no stated division": 214,
     "claims whose evidence their basis does not admit": 102,
-    "author readings no source states": 564,
+    "author readings no source states": 565,
     "credits the corpus files as a venue": 16,
     "interpunct credits nobody has ruled on": 0,
     "credits carrying their own cataloguing": 38,
@@ -1299,11 +1299,11 @@
     "works shown under an outranked spelling": 0,
     "titles carrying cataloguing punctuation": 0,
     "works offered twice in a list": 0,
-    "one work under two names in a list": 4,
+    "one work under two names in a list": 3,
     "facts with more than one home": 12,
     "impossibilities asserted without evidence": 0,
     "invented markup in tests": 76,
-    "nicovideo works with no rights": 80,
+    "nicovideo works with no rights": 78,
     "modules reading a corpus file": 14,
     "adapters fetching without net.py": 30,
     "captures with no floor": 7,
@@ -1344,8 +1344,8 @@
   "states": {
    "print": 1786,
    "oneshot": 531,
-   "completed": 510,
-   "active": 282,
+   "completed": 511,
+   "active": 281,
    "dormant": 148,
    "slow": 66,
    "unknown": 47
@@ -1360,7 +1360,7 @@
   "print_only": 1786,
   "volumes": 6646,
   "with_identifier": 3370,
-  "chapters": 31921,
+  "chapters": 31927,
   "delivery_dated": 1111
  }
 }
