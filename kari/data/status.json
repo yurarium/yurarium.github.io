@@ -1,8 +1,12 @@
 {
- "generated": "2026-12-08T19:05:02+00:00",
+ "generated": "2026-12-08T20:22:52+00:00",
  "since_last": {
-  "at": "2026-12-08T05:11:44+00:00",
-  "statistics": {}
+  "at": "2026-12-08T19:05:02+00:00",
+  "statistics": {
+   "works": 1,
+   "with_identifier": 1,
+   "chapters": 14
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -24,23 +28,23 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-08",
-  "releases": 1188,
+  "at": "2026-12-09",
+  "releases": 1190,
   "works": 2779,
   "platforms": 19,
-  "series_rows": 3371,
-  "assembled": 3376,
+  "series_rows": 3372,
+  "assembled": 3377,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 863,
+   "discovery-candidate": 869,
    "known-work-match": 35,
-   "platform-genre": 290
+   "platform-genre": 286
   },
   "collapsed": {
-   "duplicate_chapters": 308,
-   "resolver": 175,
+   "duplicate_chapters": 307,
+   "resolver": 178,
    "samples": 0,
-   "thin_sitemap": 14
+   "thin_sitemap": 16
   }
  },
  "gate": {
@@ -500,8 +504,8 @@
    {
     "name": "author names romanised as one word",
     "means": "people whose Latin name a reader is shown closed up, because the reading behind it states no word break: 太陽まりい is filed タイヨウマリイ and reads Taiyōmarii where the person is 太陽 まりい. It falls when a source states a division and cannot fall any other way, since the only alternative is guessing where somebody's name divides. Some of the residue is names that genuinely have one element.",
-    "budget": 1232,
-    "value": 1232,
+    "budget": 1233,
+    "value": 1233,
     "measure": "arrival"
    },
    {
@@ -535,8 +539,8 @@
    {
     "name": "kana names with no stated division",
     "means": "author names written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because the surface states no boundary and the reading is the surface. A coverage deficit and not a fault count: こかむも is printed Kokamumo by its own publisher and belongs in this number as much as Igarashiyumiko did. It falls only when a source states a division, which `a division cites its source` is what enforces, and it never reaches zero.",
-    "budget": 254,
-    "value": 254,
+    "budget": 255,
+    "value": 255,
     "measure": "arrival"
    },
    {
@@ -598,8 +602,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 15,
-    "value": 15,
+    "budget": 16,
+    "value": 16,
     "measure": "arrival"
    },
    {
@@ -955,8 +959,8 @@
    {
     "name": "predicted updates already behind the run",
     "means": "works whose stated rhythm names a date the run has already passed, so the updates tab reports them overdue. Either the series has gone quiet or the date was worked out for a slot the month's chapter had already filled",
-    "budget": 1,
-    "value": 1,
+    "budget": 0,
+    "value": 0,
     "measure": "report"
    },
    {
@@ -980,9 +984,9 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 116,
+    "consecutive": 117,
     "failing_since": "2026-10-16",
-    "days": 53,
+    "days": 54,
     "last_ok": null,
     "error": "net.Refused: www.cmoa.jp refused https://www.cmoa.jp/search/result/?genre_id=0000037&sort=14&page=1: HTTP 503 after 5 attempt(s)",
     "issue": true
@@ -990,9 +994,9 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 116,
+    "consecutive": 117,
     "failing_since": "2026-10-16",
-    "days": 53,
+    "days": 54,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-yuri.yaml dated 2026-08-04",
     "issue": true
@@ -1000,9 +1004,9 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 116,
+    "consecutive": 117,
     "failing_since": "2026-10-16",
-    "days": 53,
+    "days": 54,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -1010,9 +1014,9 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 64,
+    "consecutive": 65,
     "failing_since": "2026-11-09",
-    "days": 29,
+    "days": 30,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
@@ -1023,7 +1027,7 @@
  },
  "standing": {
   "refused": [],
-  "withdrawn": 4
+  "withdrawn": 6
  },
  "connectors": [
   {
@@ -1032,7 +1036,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 128,
+   "age_days": 129,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1046,7 +1050,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 122,
+   "age_days": 123,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1060,7 +1064,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-11-21",
-   "age_days": 17,
+   "age_days": 18,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1074,7 +1078,7 @@
    "works": 991,
    "rows": 2607,
    "retrieved": "2026-11-21",
-   "age_days": 17,
+   "age_days": 18,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1088,7 +1092,7 @@
    "works": 1801,
    "rows": 4320,
    "retrieved": "2026-11-26",
-   "age_days": 12,
+   "age_days": 13,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1102,7 +1106,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-05",
-   "age_days": 3,
+   "age_days": 4,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1114,13 +1118,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6378,
-   "retrieved": "2026-12-08",
+   "rows": 6379,
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6331,
-   "well_formed": 6331,
+   "checked_rows": 6332,
+   "well_formed": 6332,
    "malformed": 0,
    "drop": null
   },
@@ -1129,7 +1133,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-08",
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1141,14 +1145,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1877,
-   "rows": 18113,
-   "retrieved": "2026-12-08",
+   "works": 1881,
+   "rows": 18120,
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17551,
-   "well_formed": 17551,
+   "checked_rows": 17556,
+   "well_formed": 17556,
    "malformed": 0,
    "drop": null
   },
@@ -1156,14 +1160,14 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1045,
-   "rows": 8026,
-   "retrieved": "2026-12-08",
+   "rows": 8030,
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7315,
-   "well_formed": 7000,
-   "malformed": 315,
+   "checked_rows": 7319,
+   "well_formed": 7005,
+   "malformed": 314,
    "drop": null
   },
   {
@@ -1171,7 +1175,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11605,
-   "retrieved": "2026-12-08",
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1185,7 +1189,7 @@
    "files": 889,
    "works": 889,
    "rows": 2328,
-   "retrieved": "2026-12-08",
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1198,14 +1202,14 @@
    "source": "webpages",
    "files": 52,
    "works": 725,
-   "rows": 10849,
-   "retrieved": "2026-12-08",
+   "rows": 10865,
+   "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10793,
-   "well_formed": 10791,
-   "malformed": 2,
+   "checked_rows": 10809,
+   "well_formed": 10808,
+   "malformed": 1,
    "drop": null
   }
  ],
@@ -1245,7 +1249,7 @@
   {
    "kind": "debt",
    "key": "data_debts",
-   "count": 49,
+   "count": 48,
    "what": "Bring down counts that may only ratchet downward",
    "rows": {
     "citations withheld from readers": 36,
@@ -1265,12 +1269,12 @@
     "credit phrases spelling a person otherwise": 3,
     "names rendered two ways": 0,
     "one work named two ways across its rows": 0,
-    "author names romanised as one word": 1232,
+    "author names romanised as one word": 1233,
     "divisions read back from a romanisation": 3,
     "divisions resting on a community database": 68,
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
-    "kana names with no stated division": 254,
+    "kana names with no stated division": 255,
     "kana titles with no stated division": 194,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 566,
@@ -1279,7 +1283,7 @@
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 15,
+    "credit fields an identifier does not cover": 16,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1330,25 +1334,25 @@
     "attested rows with no access state": 3,
     "works without English": 0,
     "volume rows with no publication date": 2677,
-    "predicted updates already behind the run": 1,
+    "predicted updates already behind the run": 0,
     "volume rows a page counts but cannot list": 0,
     "works named by a truncation": 0
    }
   }
  ],
  "statistics": {
-  "works": 3371,
+  "works": 3372,
   "states": {
    "print": 1786,
-   "oneshot": 532,
+   "oneshot": 533,
    "completed": 511,
-   "active": 279,
-   "dormant": 148,
-   "slow": 68,
-   "unknown": 47
+   "active": 278,
+   "dormant": 149,
+   "slow": 67,
+   "unknown": 48
   },
   "english_basis": {
-   "translated": 2804,
+   "translated": 2805,
    "official-jp": 447,
    "licensed": 93,
    "romaji": 27
@@ -1356,8 +1360,8 @@
   "print_works": 2655,
   "print_only": 1786,
   "volumes": 6646,
-  "with_identifier": 3371,
-  "chapters": 31931,
+  "with_identifier": 3372,
+  "chapters": 31945,
   "delivery_dated": 1111
  }
 }
