@@ -1,12 +1,8 @@
 {
- "generated": "2026-12-07T20:51:11+00:00",
+ "generated": "2026-12-08T05:11:44+00:00",
  "since_last": {
-  "at": "2026-12-07T20:14:16+00:00",
-  "statistics": {
-   "works": 1,
-   "with_identifier": 1,
-   "chapters": 4
-  }
+  "at": "2026-12-07T20:51:11+00:00",
+  "statistics": {}
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -546,8 +542,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 205,
-    "value": 205,
+    "budget": 194,
+    "value": 194,
     "measure": "arrival"
    },
    {
@@ -602,8 +598,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 16,
-    "value": 16,
+    "budget": 15,
+    "value": 15,
     "measure": "arrival"
    },
    {
@@ -679,15 +675,15 @@
    {
     "name": "titles showing a romanisation nobody has ruled on",
     "means": "titles falling through to a romanisation that nobody has examined. Distinct from the budget below, which counts every such title and cannot reach zero because a romanisation finishes a name; this counts the ones still owed a reading of the work, and it can. A rise means a new title nobody has looked at, which is ordinary and is the queue doing its job.",
-    "budget": 1,
-    "value": 1,
+    "budget": 0,
+    "value": 0,
     "measure": "arrival"
    },
    {
     "name": "works showing a romanisation",
     "means": "works with no English name, showing a romanisation instead. Distinct from the budget above, which a romanisation satisfies: this is the one that answers 'can a reader tell what this is'. Never reaches zero, because romanising is right for a coinage.",
-    "budget": 28,
-    "value": 28,
+    "budget": 27,
+    "value": 27,
     "measure": "arrival"
    },
    {
@@ -743,7 +739,7 @@
     "name": "invented markup in tests",
     "means": "page-shaped string literals of 200 characters or more in test files, which is markup somebody wrote from memory standing in for a page. Falls as tests move to data/fixtures/; does not reach zero, because some platforms have no cached page to cut. A rise means a test went back to inventing one.",
     "budget": 76,
-    "value": 76,
+    "value": 77,
     "measure": "source"
    },
    {
@@ -984,7 +980,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 115,
+    "consecutive": 116,
     "failing_since": "2026-10-16",
     "days": 53,
     "last_ok": null,
@@ -994,7 +990,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 115,
+    "consecutive": 116,
     "failing_since": "2026-10-16",
     "days": 53,
     "last_ok": null,
@@ -1004,7 +1000,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 115,
+    "consecutive": 116,
     "failing_since": "2026-10-16",
     "days": 53,
     "last_ok": null,
@@ -1014,7 +1010,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 63,
+    "consecutive": 64,
     "failing_since": "2026-11-09",
     "days": 29,
     "last_ok": null,
@@ -1145,14 +1141,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1876,
-   "rows": 18112,
+   "works": 1877,
+   "rows": 18113,
    "retrieved": "2026-12-08",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17550,
-   "well_formed": 17550,
+   "checked_rows": 17551,
+   "well_formed": 17551,
    "malformed": 0,
    "drop": null
   },
@@ -1228,11 +1224,10 @@
   {
    "kind": "research",
    "key": "english_names",
-   "count": 2,
+   "count": 1,
    "what": "Name in English the works that carry only a romanisation",
    "rows": [
-    "是騒騒",
-    "魔女とJK"
+    "是騒騒"
    ]
   },
   {
@@ -1250,7 +1245,7 @@
   {
    "kind": "debt",
    "key": "data_debts",
-   "count": 50,
+   "count": 49,
    "what": "Bring down counts that may only ratchet downward",
    "rows": {
     "citations withheld from readers": 36,
@@ -1276,7 +1271,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 254,
-    "kana titles with no stated division": 205,
+    "kana titles with no stated division": 194,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 566,
     "credits the corpus files as a venue": 16,
@@ -1284,7 +1279,7 @@
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 16,
+    "credit fields an identifier does not cover": 15,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1295,8 +1290,8 @@
     "titles read by a machine, unmarked": 1246,
     "uncertain readings": 64,
     "data reaching the site around the store": 0,
-    "titles showing a romanisation nobody has ruled on": 1,
-    "works showing a romanisation": 28,
+    "titles showing a romanisation nobody has ruled on": 0,
+    "works showing a romanisation": 27,
     "works carried forward": 0,
     "works shown under an outranked spelling": 0,
     "titles carrying cataloguing punctuation": 0,
@@ -1353,10 +1348,10 @@
    "unknown": 47
   },
   "english_basis": {
-   "translated": 2803,
+   "translated": 2804,
    "official-jp": 447,
    "licensed": 93,
-   "romaji": 28
+   "romaji": 27
   },
   "print_works": 2655,
   "print_only": 1786,
