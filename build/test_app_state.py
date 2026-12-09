@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """One producer per fact in the interface: today, the stored preferences, the Works badge.
 
-COVERS = ['kari/src/00-head.js', 'kari/src/20-app.js']
+COVERS = ['kari/src/00-head.js', 'kari/src/10-names.js', 'kari/src/20-app.js']
 
 THE FAULTS THIS IS FOR. Each was a fact the interface derived twice, with the copies disagreeing.
 
@@ -35,7 +35,7 @@ rules.on_path()                    # the pipeline's harness, and this repository
 import interface                                                        # noqa: E402
 import testkit                                                          # noqa: E402
 
-COVERS = ["kari/src/00-head.js", "kari/src/20-app.js"]
+COVERS = ["kari/src/00-head.js", "kari/src/10-names.js", "kari/src/20-app.js"]
 
 # 02:30 on 2 December in Japan, which is still 1 December in UTC.
 JST_EARLY = "2026-12-01T17:30:00Z"
@@ -57,6 +57,9 @@ def main(s):
         return
     app = pathlib.Path(interface.APP_JS).read_text(encoding="utf-8")
     today(s)
+    japan_time(s)
+    reading_mark(s)
+    every_date_noted(s, app)
     withdrawn_sources(s, app)
     releases_window(s)
     preferences(s, app)
@@ -163,6 +166,40 @@ def today(s):
                      .read_text(encoding="utf-8"), re.S | re.M).group(0)
     s.check("todayISO(" in body and "new Date()" not in body,
             "predictedRows asks todayISO for today rather than reading the clock itself")
+
+
+def japan_time(s):
+    """A day heading says it is Japan's day only where that day has not yet come for the reader."""
+    os.environ["TZ"] = "America/New_York"
+    try:
+        # 12:30 on 2 December in Tokyo is 22:30 on 1 December in New York.
+        at = "2026-12-02T03:30:00Z"
+        got = values([("japanTimeNote", "2026-12-02", at), ("japanTimeNote", "2026-12-01", at),
+                      ("japanTimeNote", "2026-12-03", at), ("japanTimeNote", "2026-12", at)],
+                     LANG="en")
+        s.eq(got, ["(Japan time)", "", "", ""],
+             "Japan's today is marked in New York while it is still yesterday there; the reader's "
+             "own today, a day still to come in Japan, and a month are not")
+        heads = values([("dayHeading", "2026-12-02", at), ("dayHeading", "2026-12-01", at)],
+                       LANG="en")
+        s.check("(Japan time)" in heads[0] and "(Japan time)" not in heads[1],
+                "and the heading carries the note, and the reader's own today's heading does not")
+        s.eq(values([("jstSpan", "2026-12-02", at), ("jstSpan", "2026-12-01", at)], LANG="en"),
+             [' <span class="jst">(Japan time)</span>', ""],
+             "a date in a line carries the same note on the same rule")
+        s.eq(values([("jstSpan", ["2026-11-20", "2026-12-02"], at)], LANG="en")[0],
+             ' <span class="jst">(Japan time)</span>', "and a span says it once when its end is ahead")
+    finally:
+        os.environ["TZ"] = "Asia/Tokyo"
+    os.environ["TZ"] = "Pacific/Auckland"
+    try:
+        # 12:30 on 2 December in Tokyo is 16:30 on 2 December in Auckland, which is ahead of Japan.
+        s.eq(values([("japanTimeNote", "2026-12-02", "2026-12-02T03:30:00Z")], LANG="en")[0], "",
+             "a reader ahead of Japan never sees it")
+    finally:
+        os.environ["TZ"] = "Asia/Tokyo"
+    s.eq(values([("japanTimeNote", "2026-12-02", JST_EARLY)], LANG="en")[0], "",
+         "a reader in Japan never sees it")
 
 
 def withdrawn_sources(s, app):
@@ -316,6 +353,66 @@ def work_page(s):
     s.check("No work answers" in page(PAGE_WORK="w00009",
                                       SERIES={"series": [{"id": "w00001", "work": "A"}]}),
             "and an id no work answers to says so")
+
+
+def reading_mark(s):
+    """An unconfirmed reading is said once, by the [?], and in a short sentence."""
+    guess = {"en": "Taiyo Marii", "basis": "romaji", "unverified": True}
+    wiki = dict(guess, reading_basis="community-printed")
+    html = values([("enHtml", guess, "", True), ("enHtml", wiki, "", True)], LANG="en")
+    s.eq(html[0].count("title="), 1, "the name and its [?] do not both say the reading is unconfirmed")
+    s.check('title="This reading is unconfirmed."' in html[0], "the [?] says it in one sentence")
+    s.check('title="This reading is unconfirmed. It comes from a community-edited database."'
+            in html[1], "and names the community database where that is the source")
+    body = pathlib.Path(interface.APP_JS).read_text(encoding="utf-8").split("function pubMark(")[1]
+    code = "\n".join(l for l in body.split("\n}\n")[0].splitlines()
+                     if not l.lstrip().startswith(("//", "*", "/*")))
+    s.check("esc('This reading is unconfirmed.')" in code,
+            "and a publisher's [?] says the same sentence")
+
+
+# A date shown with no Japan-time note, and why that is right for it.
+UNNOTED = {
+    "fmtDate(todayISO()": "the reader's own today, as a tooltip on the date-format button",
+    "fmtDate(m)": "a month, which is never ahead of the reader",
+    "fmtDate(lead.pub": "a publication date before a later find, so at least a day before Japan's today",
+    "fmtDate(r.pub": "the same, on the full list",
+    "fmtDate(r.feed_date": "the same row's tooltip, beside that earlier date",
+    "fmtDate(r.first, { year: true }) : ''": "the work's span, noted below it through shownDays",
+    "fmtDate(r.latest_any": "the same span",
+    ".map(d => fmtDate(d": "a related work's span, noted where it is shown with jstSpan([rel.first, rel.latest])",
+}
+
+
+def every_date_noted(s, app):
+    """Every Japanese day the interface shows carries the note, or is named here with a reason.
+
+    The footer stopped warning that a date may be a day ahead of the reader, on the strength of each
+    such date saying so itself. Two reviews in a row found dates that did not, so a new one has to
+    take the note or be argued into UNNOTED."""
+    src = pathlib.Path(interface.APP_JS).parent / "src" / "20-app.js"
+    lines = src.read_text(encoding="utf-8").splitlines()
+    bare = []
+    for i, l in enumerate(lines):
+        if "fmtDate(" not in l or l.lstrip().startswith(("//", "*", "/*")):
+            continue
+        if any(k in l for k in UNNOTED):
+            continue
+        # THE NOTE MUST NAME THE SAME DATE. A window that took any note in it let a date pass on
+        # its neighbour's: the print run's first date passed on its delivery date's note below it.
+        for arg in re.findall(r"fmtDate\(([\w.]+)", l):
+            near = "\n".join(lines[i:i + 8])
+            if not re.search(r"(?:jstSpan|aheadOfReader)\(\[?[^)]*?(?<![\w.])" + re.escape(arg) + r"\b",
+                             near):
+                bare.append(f"{i + 1}: {arg}")
+    s.eq(bare, [], "every date shown carries the Japan-time note or a stated reason it needs none")
+    # AND NONE IS PRINTED RAW, past fmtDate and so past the scan above. The Works list printed a
+    # print-only row's first date as the bare string and was found by review, not by this.
+    raw = [f"{i + 1}" for i, l in enumerate(lines)
+           if re.search(r"\$\{esc\([\w.]*\.(?:first|latest\w*|pub|published|delivered\w*|read|reviewed"
+                        r"|held_since|feed_date|next_\w+)\)\}", l)
+           and "datetime=" not in l and "title=" not in l]
+    s.eq(raw, [], "no date is printed raw, where the scan for the note cannot see it")
 
 
 if __name__ == "__main__":

@@ -213,10 +213,10 @@ function onceEach(rows) {
 
 function readCell(x) {
   const d = x.read ? esc(fmtDate(x.read, { year: true })) : '';
-  if (!d || !x.url) return d;
+  if (!d || !x.url) return d && d + jstSpan(x.read);
   const host = String(x.url).replace(/^https?:\/\//, '').split('/')[0];
   return `<a href="${esc(x.url)}" target="_blank" rel="noopener noreferrer nofollow"
-     title="${esc(host)}">${d}</a>`;
+     title="${esc(host)}">${d}</a>${jstSpan(x.read)}`;
 }
 
 /* Set once from run.json, re-rendered on every language change like the rest of the chrome. */
@@ -288,13 +288,13 @@ function renderTrackNote() {
      database describes is dated in JST and a run just after midnight in Tokyo is the middle of the
      previous afternoon in UTC. The consequence a reader meets is a retrieval date that has not
      happened yet where they are: 1,561 rows read 2026-08-11 on the 10th. The dates were right and
-     nothing said which clock they were read by. */
+     nothing said which clock they were read by. A date that is ahead of the reader now says so
+     itself (`jstSpan`), so this states the clock and leaves the consequence there. */
   p.innerHTML = ftLine(
     `更新の追跡開始は ${TRACK_FROM}。それ以前のウェブ漫画の公開日は正確とは限りません。`
     + `日付はすべて日本時間です。`,
     `Update tracking began on ${TRACK_FROM}. Web manga publication dates before ${TRACK_FROM}`
-    + ` may not be reliable. Every date on this site is Japan time, so one may be a day ahead of`
-    + ` yours.`);
+    + ` may not be reliable. Every date on this site is Japan time.`);
 }
 
 /* Said once rather than stamped on every reading. While essentially all of them are machine
@@ -319,8 +319,8 @@ function renderFuriNote() {
   // most readings are generated, which put a proportion in front of somebody looking at one name,
   // and the proportion is no longer even the same for both: 85% of title readings are the
   // analyser's against 14% of author readings, after a round of sourcing moved 460 of them.
-  // The mark's own tooltip says the reading is not attested by any source, so the note says
-  // the same thing in fewer words. Estimated was wrong: a reading is not an approximation,
+  // The mark's own tooltip says the reading is unconfirmed, and this says which readings carry
+  // it. Estimated was wrong: a reading is not an approximation,
   // it is either what people say or it is not.
   n.textContent = T('出典のない読みには印がつきます。', 'A reading no source states is marked.');
 }
@@ -1315,7 +1315,8 @@ async function paintVolumes(r) {
     const pr = (r.print || []).find(x => printIds(x).includes(g[0].run));
     const from = pr && pr.first ? fmtDate(pr.first, { year: true }) : '';
     return `<h4 class="wp-subh">${esc(T(`${g.length}巻${from ? `　${from}から` : ''}`,
-      `${g.length} ${g.length === 1 ? 'volume' : 'volumes'}${from ? ` from ${from}` : ''}`))}</h4>`;
+      `${g.length} ${g.length === 1 ? 'volume' : 'volumes'}${from ? ` from ${from}` : ''}`))}${
+      from ? jstSpan(pr.first) : ''}</h4>`;
   };
   el('wp-vols').innerHTML =
     `<h3 class="wp-sub">${esc(periodical
@@ -1339,11 +1340,11 @@ async function paintVolumes(r) {
          because a reader asking when they could buy this is owed an answer, and it says what it
          is. `available from` and not `on sale`, which also means discounted. */
       const d = v.published
-        ? `<time datetime="${esc(v.published)}">${esc(fmtDate(v.published, { year: true }))}</time>`
+        ? `<time datetime="${esc(v.published)}">${esc(fmtDate(v.published, { year: true }))}</time>${jstSpan(v.published)}`
         : v.delivered
           ? `<time class="vdeliv" datetime="${esc(v.delivered)}">${esc(T(
               `配信 ${fmtDate(v.delivered, { year: true })}`,
-              `available from ${fmtDate(v.delivered, { year: true })}`))}</time>`
+              `available from ${fmtDate(v.delivered, { year: true })}`))}</time>${jstSpan(v.delivered)}`
           : `<span class="vnod">${esc(T('刊行日不明', 'no date recorded'))}</span>`;
       // The ISBN is why most of these works are here at all: it is what a shop stated and what the
       // bibliography answered. A bibliographic record should show its identifier.
@@ -1462,6 +1463,47 @@ function localDayISO(d) {
 function todayISO(now) {
   return localDayISO(now == null ? new Date() : new Date(now));
 }
+/* JAPAN'S TODAY, whatever the reader's clock says. Every date here is a Japanese one, so this is
+   the latest day a row can be dated. */
+function japanDayISO(now) {
+  const parts = new Intl.DateTimeFormat('en-US', { timeZone: 'Asia/Tokyo', year: 'numeric',
+    month: '2-digit', day: '2-digit' }).formatToParts(now == null ? new Date() : new Date(now));
+  const get = t => (parts.find(x => x.type === t) || {}).value;
+  return `${get('year')}-${get('month')}-${get('day')}`;
+}
+
+/* A DAY THAT HAS COME IN JAPAN AND NOT YET WHERE THE READER IS says whose day it is. The footer
+   used to tell every reader that a date might be a day ahead of theirs, which was true of a few
+   dates for some hours and was said to everybody all the time. A date that is ahead now says so
+   itself, and only then. A day still to come in Japan too is an ordinary future date. */
+function aheadOfReader(iso, now) {
+  const d = String(iso || '').slice(0, 10);
+  return /^\d{4}-\d\d-\d\d$/.test(d) && d > todayISO(now) && d <= japanDayISO(now);
+}
+function japanTimeNote(iso, now) {
+  return aheadOfReader(iso, now) ? L('（日本時間）', '(Japan time)') : '';
+}
+/* THE SAME NOTE BESIDE A DATE IN A LINE, wherever a Japanese day is shown: a work's latest
+   chapter, a volume's date, the day a source was last seen. The footer no longer warns in general,
+   so every date shown that can be ahead of the reader carries it, not the day headings alone.
+   Given several (the two ends of a span), the note is said once if any of them is ahead.
+   Not here: a month, which is never ahead; and a publication date shown beside a later find,
+   which is at least a day before a date that is itself no later than Japan's today. */
+function jstSpan(isos, now) {
+  const d = [].concat(isos).find(x => aheadOfReader(x, now));
+  const n = d ? japanTimeNote(d, now) : '';
+  return n ? ` <span class="jst">${esc(n)}</span>` : '';
+}
+
+/* One day heading, for the compact list and the full one.
+   THE YEAR, WHEN IT IS NOT THIS YEAR. A date two years old shown as 08-22 reads as the
+   twenty-second of this month, so an overdue row from 2024 looked like an upcoming one.
+   頂のリヴィーツァ was announced for 2024-08-22 and displayed 08-22 beside 予告日超過. */
+function dayHeading(d, now) {
+  return `<time datetime="${esc(d)}">${esc(fmtDate(d, { dow: true, year: needsYear(d) }))}</time>`
+    + jstSpan(d, now);
+}
+
 // The reader's date `n` days from today, counted in calendar days on their own clock.
 function daysAheadISO(n, now) {
   const d = now == null ? new Date() : new Date(now);
@@ -1545,8 +1587,8 @@ function withdrawnLabel(s) {
   // `platName` shows in English mode.
   const ja = s.platform || '', en = platEn(ja);
   return seen
-    ? T(`${ja}での掲載は終了（最終確認 ${fmtDate(seen, { year: true })}）`,
-        `No longer on ${en} (last seen ${fmtDate(seen, { year: true })})`)
+    ? T(`${ja}での掲載は終了（最終確認 ${fmtDate(seen, { year: true })}${aheadOfReader(seen) ? '、日本時間' : ''}）`,
+        `No longer on ${en} (last seen ${fmtDate(seen, { year: true })}${aheadOfReader(seen) ? ', Japan time' : ''})`)
     : T(`${ja}での掲載は終了`, `No longer on ${en}`);
 }
 
@@ -1566,7 +1608,9 @@ function stateWhy(r) {
   const why = (SSTATE[r.state] || SSTATE.unknown)[2];
   if (!r.held_since) return why;
   const day = fmtDate(r.held_since, { year: true });
-  return T(`${day}時点の状態。以降は未確認`, `${why}, as of ${day}; not checked since`);
+  const jst = aheadOfReader(r.held_since);
+  return T(`${day}${jst ? '（日本時間）' : ''}時点の状態。以降は未確認`,
+    `${why}, as of ${day}${jst ? ' (Japan time)' : ''}; not checked since`);
 }
 
 /* Whether `platform` is one of the work's sources and the platform withdrew the work. */
@@ -1688,11 +1732,14 @@ function renderWorkPage() {
      serialisation has stopped closes the span; everything still running, dormant included, gets an
      open one, because dormant is a series nobody has declared finished. */
   const ENDED = { completed: 1, oneshot: 1, print: 1 };
+  const closed = ran.length === 2 && ran[0] !== ran[1] && ENDED[r.state];
   const span = ran.length === 2 && ran[0] !== ran[1]
     ? (ENDED[r.state] ? ran.join(' – ') : T(`${ran[0]}から`, `${ran[0]} – `))
     : (ran[0] || '');
+  // The dates the span shows, so the note goes only on a date the reader can see.
+  const shownDays = r.first ? (closed ? [r.first, r.latest_any] : [r.first]) : [r.latest_any];
   fact(r.first_event === 'shop-delivery' ? T('配信開始', 'Delivered from') : T('刊行', 'Published'),
-       esc(span));
+       esc(span) + (span ? jstSpan(shownDays) : ''));
   /* LENGTH IS THE WORK'S SIZE, not our coverage of it. Chapters is a floor, so it is written as
      one; volumes is a count the bibliography states outright. */
   const len = [];
@@ -1756,7 +1803,7 @@ function renderWorkPage() {
     ? `<span class="wf-sub">${esc(platName(r.stated_next.platform))}</span>` : '';
   const nextLine = nx && nx > String(r.latest || '') && nx >= todayISO()
     ? `<p class="wp-next">${esc(T('次回更新：', 'Next chapter: '))}${
-        esc(fmtDate(nx, { year: true }))}${nextWho}</p>`
+        esc(fmtDate(nx, { year: true }))}${jstSpan(nx)}${nextWho}</p>`
     : '';
   if (r.collection && r.collection !== r.work) {
     // A collection is a work, so its name obeys the same contract `workLabel` does and needs the
@@ -1791,7 +1838,7 @@ function renderWorkPage() {
     const sub = [len, when].filter(Boolean).join(', ');
     fact(label, `<a class="wlink" href="${esc(BASE)}work/${esc(rel.id)}/">${
       bilingual(() => workLabel(rel))}</a>${
-      sub ? `<span class="wf-sub">${esc(sub)}</span>` : ''}`);
+      sub ? `<span class="wf-sub">${esc(sub)}${when ? jstSpan([rel.first, rel.latest]) : ''}</span>` : ''}`);
   }
 
 
@@ -1841,7 +1888,7 @@ function renderWorkPage() {
     const when = s.latest
       ? `<span${s.latest_work_level ? ` title="${esc(T('作品単位の更新日。話は特定されない',
             'the date this work last updated; the platform names no chapter'))}"` : ''}>${
-           esc(fmtDate(s.latest, { year: true }))}${s.latest_work_level ? '*' : ''}</span>`
+           esc(fmtDate(s.latest, { year: true }))}${s.latest_work_level ? '*' : ''}</span>${jstSpan(s.latest)}`
       : `<span class="m">${esc(T('記録なし', 'not recorded'))}</span>`;
     return `<tr><td>${nm}</td><td>${esc(held)}</td><td>${esc(money)}</td><td>${when}</td></tr>`;
   };
@@ -1875,9 +1922,9 @@ function renderWorkPage() {
       <dd>${who || ''}</dd></div><div class="wf"><dt>${esc(T('巻数', 'Volumes'))}</dt>
       <dd>${pr.volumes ? esc(volCount(pr.volumes)) : ''}${
         pr.first ? `<span class="wf-sub">${esc(T('初刊 ', 'from '))}${
-          esc(fmtDate(pr.first, { year: true }))}</span>`
+          esc(fmtDate(pr.first, { year: true }))}${jstSpan(pr.first)}</span>`
         : pr.delivered_from ? `<span class="wf-sub">${esc(T('配信開始 ', 'delivered from '))}${
-          esc(fmtDate(pr.delivered_from, { year: true }))}</span>` : ''}</dd></div>${shop}</dl>`;
+          esc(fmtDate(pr.delivered_from, { year: true }))}${jstSpan(pr.delivered_from)}</span>` : ''}</dd></div>${shop}</dl>`;
   }).join('');
 
   /* SOURCES OF INFORMATION, collapsed. Most readers want the book; the ones who want the
@@ -2211,7 +2258,7 @@ function recWorkRows(ids, rolesById, asById) {
     // name instead of arriving as raw Japanese under an English heading.
     const spelt = (asById && asById[w.id])
       ? `<span class="wf-sub">${esc(T('この作品での表記', 'credited as'))} ${asById[w.id]}</span>` : '';
-    const when = w.first ? `<span class="wf-sub">${esc(fmtDate(w.first, { year: true }))}</span>` : '';
+    const when = w.first ? `<span class="wf-sub">${esc(fmtDate(w.first, { year: true }))}${jstSpan(w.first)}</span>` : '';
     // THE TITLE IS THE ROW, so it stacks the way a title stacks in every other list of works. This
     // is a list, and the tabs it duplicates already wrap their rows, so a reader who has set 併記
     // and follows a link from the 作品 tab to an author's page met the same 208 titles with the
@@ -2244,7 +2291,7 @@ function citeLine(cite, what) {
   const link = cite.url
     ? `<a href="${esc(cite.url)}" target="_blank" rel="noopener noreferrer nofollow">${who}</a>`
     : who;
-  const when = cite.reviewed ? `<span class="wf-sub">${esc(fmtDate(cite.reviewed, { year: true }))}</span>` : '';
+  const when = cite.reviewed ? `<span class="wf-sub">${esc(fmtDate(cite.reviewed, { year: true }))}${jstSpan(cite.reviewed)}</span>` : '';
   return `<div class="wf"><dt>${esc(what)}</dt><dd>${link}${when}</dd></div>`;
 }
 
@@ -3349,11 +3396,7 @@ function compactList(rows) {
       if (!groups.has(k)) groups.set(k, []);
       groups.get(k).push(r);
     }
-    // THE YEAR, WHEN IT IS NOT THIS YEAR. A date two years old shown as 08-22 reads as the
-    // twenty-second of this month, so an overdue row from 2024 looked like an upcoming one.
-    // 頂のリヴィーツァ was announced for 2024-08-22 and displayed 08-22 beside 予告日超過.
-    html += `<div class="cday"><div class="cday-d"><time datetime="${esc(d)}">${
-      esc(fmtDate(d, { dow: true, year: needsYear(d) }))}</time></div><div class="cday-l">`;
+    html += `<div class="cday"><div class="cday-d">${dayHeading(d)}</div><div class="cday-l">`;
     for (const g of groups.values()) {
       const lead = g.reduce((a, b) =>
         (KIND_RANK[b.kind] ?? 0) > (KIND_RANK[a.kind] ?? 0) ? b : a);
@@ -3495,8 +3538,7 @@ function detailList(rows) {
       // imported in one pass and only as good as each platform's back-catalogue dating: is a
       // single statement about the whole database. It belongs in the accompanying text, said once,
       // not re-asserted per day on the rows that happen to trip a heuristic.
-      html += `<div class="date-h"><time datetime="${esc(d)}">${
-        esc(fmtDate(d, { dow: true, year: needsYear(d) }))}</time></div>`;
+      html += `<div class="date-h">${dayHeading(d)}</div>`;
     }
     /* WHERE EACH LINK GOES, AND WHY THE ROW STOPPED BEING ONE.
        The row was a single anchor to the chapter on its platform, with a "record for this work"
@@ -3826,10 +3868,10 @@ function renderSeries() {
                  counts and pluralises in one place; this is the same rule, one row up. */
               const nv = (r.print || []).reduce((n, p) => n + (p.volumes || 0), 0);
               return `${nv} ${esc(L('巻', nv === 1 ? 'vol' : 'vols'))}${
-                r.first ? ` · ${esc(r.first)}` : ''}`;
+                r.first ? ` · ${esc(fmtDate(r.first, { year: true }))}${jstSpan(r.first)}` : ''}`;
             })()
           : `${partialCount(r.chapters, r.partial)} ${esc(T('話'))}${
-            r.latest ? ` · ${esc(T('最新'))} ${esc(fmtDate(r.latest, { year: true }))}${
+            r.latest ? ` · ${esc(T('最新'))} ${esc(fmtDate(r.latest, { year: true }))}${jstSpan(r.latest)}${
               r.latest_ep ? ' ' + floorHtml(esc(phraseOf(r.latest_ep))) : ''}` : ''}`}</div>
         ${r.author ? `<div class="line2"><span class="meta by">${authorLabel(r)}</span></div>` : ''}`)}
       ${r.id ? '</a>' : ''}

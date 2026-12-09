@@ -418,9 +418,9 @@ function uncertainMark(rec, e) {
   // THE SAME MARK, AND A DIFFERENT SENTENCE, WHERE A SOURCE DID PRINT THE KANA. The project owner
   // ruled on 2026-08-09 that Wikidata is noncanonical and is used to raise the floor on romaji, so
   // 73 readings hold `community-printed`: somebody typed the kana, and nobody who answers for the
-  // person's name did. "not attested by any source" would be false of those, and dropping the mark
-  // would be worse, because the pronunciation is exactly what is unconfirmed. So the superscript
-  // stands and the tooltip says which of the two states this is.
+  // person's name did. Dropping the mark would be wrong, because the pronunciation is exactly what
+  // is unconfirmed. So the superscript stands, says the same first sentence, and adds where the
+  // kana came from, which is where a reader would go to settle it.
   //
   // AND IT CARRIES THE FLOOR CLASS, which is the owner's correction of the same day: Wikidata does
   // not overcome the record's fallback basis, so a name resting on it is a name an English page
@@ -434,9 +434,8 @@ function uncertainMark(rec, e) {
   // two different hands rather than as two different facts. All three are sentences now.
   const wikidata = rec.reading_basis === 'community-printed';
   const why = wikidata
-    ? 'The reading this is romanised from comes from a community-edited database. No publisher '
-      + 'or library confirms it.'
-    : 'No source states the reading this is romanised from, and it may be wrong.';
+    ? 'This reading is unconfirmed. It comes from a community-edited database.'
+    : 'This reading is unconfirmed.';
   return `<sup class="${wikidata ? FLOOR_CLASS : 'unc'}" title="${esc(why)}">[?]</sup>`;
 }
 
@@ -456,6 +455,11 @@ function enHtml(rec, cls, isPerson) {
   // false. A translation is a third thing again: nothing about it is a pronunciation claim.
   const thing = isPerson ? 'name' : 'title';
   const who = isPerson ? 'person' : 'work';
+  // SAID ONCE. Where the [?] stands beside the name it already says the reading is unconfirmed,
+  // and the name's own tooltip said the same thing in other words a few pixels away. The [?] is
+  // the mark FEATURES-INTERFACE §5 keeps, so it speaks and the name says nothing on this point.
+  const unc = uncertainMark(rec, e);
+  const said = !!unc;
   // A ROMANISATION OF A CONFIRMED READING NEEDS NO NOTE. Transliterating attested kana is
   // mechanical, not a judgement, and a note saying we did it tells a reader nothing they can act
   // on. What is worth saying is that a pronunciation is UNCONFIRMED, and that a title is our
@@ -486,7 +490,7 @@ function enHtml(rec, cls, isPerson) {
   const why = rec.transliterates
     ? `These kana spell a ${thing} from another language, and its own spelling has not been found, `
       + 'so what is shown is a transliteration of a transliteration.'
-    : e.unverified
+    : (e.unverified && !said)
     ? `The pronunciation of this ${thing} has not been confirmed.`
     : (isPerson && e.basis === 'romaji' && rec.undivided)
       ? 'No source states where this name divides, so it is romanised as one word.'
@@ -503,7 +507,7 @@ function enHtml(rec, cls, isPerson) {
   // dotted underline under a name and offered no tooltip when a reader went looking for one.
   const mark = why ? ' ours' : '';
   const tip = why ? ` title="${esc(why)}"` : '';
-  return `<span class="en${mark} ${cls || ''}"${tip}>${esc(shown)}</span>${uncertainMark(rec, e)}`;
+  return `<span class="en${mark} ${cls || ''}"${tip}>${esc(shown)}</span>${unc}`;
 }
 
 /* Titles: EN replaces the Japanese, and in 併記 the whole ROW is rendered again in English by
@@ -1378,8 +1382,7 @@ function pubEn(n) {
 function pubMark(n) {
   const rec = pubRec(n);
   return (LANG === 'en' && rec && rec.basis === 'romaji' && (rec.uncertain || rec.unverified))
-    ? `<sup class="unc" title="${esc('the reading this is romanised from is not attested by any '
-      + 'source, and may be wrong')}">[?]</sup>`
+    ? `<sup class="unc" title="${esc('This reading is unconfirmed.')}">[?]</sup>`
     : '';
 }
 
