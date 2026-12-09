@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-09T04:19:32+00:00",
+ "generated": "2026-12-09T17:09:20+00:00",
  "since_last": {
-  "at": "2026-12-08T20:22:52+00:00",
+  "at": "2026-12-09T04:19:32+00:00",
   "statistics": {
-   "works": 1,
-   "with_identifier": 1,
    "chapters": 1
   }
  },
@@ -28,20 +26,20 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-09",
-  "releases": 1191,
+  "at": "2026-12-10",
+  "releases": 1186,
   "works": 2779,
   "platforms": 19,
   "series_rows": 3373,
   "assembled": 3378,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 870,
+   "discovery-candidate": 865,
    "known-work-match": 35,
    "platform-genre": 286
   },
   "collapsed": {
-   "duplicate_chapters": 307,
+   "duplicate_chapters": 309,
    "resolver": 179,
    "samples": 0,
    "thin_sitemap": 17
@@ -546,8 +544,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 186,
-    "value": 186,
+    "budget": 175,
+    "value": 175,
     "measure": "arrival"
    },
    {
@@ -602,8 +600,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 16,
-    "value": 16,
+    "budget": 15,
+    "value": 15,
     "measure": "arrival"
    },
    {
@@ -984,9 +982,9 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 118,
+    "consecutive": 119,
     "failing_since": "2026-10-16",
-    "days": 54,
+    "days": 55,
     "last_ok": null,
     "error": "net.Refused: www.cmoa.jp refused https://www.cmoa.jp/search/result/?genre_id=0000037&sort=14&page=1: HTTP 503 after 5 attempt(s)",
     "issue": true
@@ -994,9 +992,9 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 118,
+    "consecutive": 119,
     "failing_since": "2026-10-16",
-    "days": 54,
+    "days": 55,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-yuri.yaml dated 2026-08-04",
     "issue": true
@@ -1004,9 +1002,9 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 118,
+    "consecutive": 119,
     "failing_since": "2026-10-16",
-    "days": 54,
+    "days": 55,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -1014,9 +1012,9 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 66,
+    "consecutive": 67,
     "failing_since": "2026-11-09",
-    "days": 30,
+    "days": 31,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
@@ -1036,7 +1034,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 129,
+   "age_days": 130,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1050,7 +1048,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 123,
+   "age_days": 124,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1064,7 +1062,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-11-21",
-   "age_days": 18,
+   "age_days": 19,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1078,7 +1076,7 @@
    "works": 991,
    "rows": 2607,
    "retrieved": "2026-11-21",
-   "age_days": 18,
+   "age_days": 19,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1092,7 +1090,7 @@
    "works": 1801,
    "rows": 4320,
    "retrieved": "2026-11-26",
-   "age_days": 13,
+   "age_days": 14,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1106,7 +1104,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-05",
-   "age_days": 4,
+   "age_days": 5,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1119,7 +1117,7 @@
    "files": 2,
    "works": 130,
    "rows": 6379,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1133,7 +1131,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1147,7 +1145,7 @@
    "files": 86,
    "works": 1881,
    "rows": 18120,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1161,7 +1159,7 @@
    "files": 5,
    "works": 1045,
    "rows": 8030,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1175,7 +1173,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11605,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1189,7 +1187,7 @@
    "files": 889,
    "works": 889,
    "rows": 2328,
-   "retrieved": "2026-12-09",
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1202,13 +1200,13 @@
    "source": "webpages",
    "files": 52,
    "works": 728,
-   "rows": 10868,
-   "retrieved": "2026-12-09",
+   "rows": 10872,
+   "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10812,
-   "well_formed": 10811,
+   "checked_rows": 10816,
+   "well_formed": 10815,
    "malformed": 1,
    "drop": null
   }
@@ -1275,7 +1273,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 255,
-    "kana titles with no stated division": 186,
+    "kana titles with no stated division": 175,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
@@ -1283,7 +1281,7 @@
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 16,
+    "credit fields an identifier does not cover": 15,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1346,10 +1344,10 @@
    "print": 1786,
    "oneshot": 533,
    "completed": 511,
-   "active": 279,
+   "active": 278,
    "dormant": 149,
-   "slow": 67,
-   "unknown": 48
+   "slow": 69,
+   "unknown": 47
   },
   "english_basis": {
    "translated": 2806,
@@ -1361,7 +1359,7 @@
   "print_only": 1786,
   "volumes": 6646,
   "with_identifier": 3373,
-  "chapters": 31946,
+  "chapters": 31947,
   "delivery_dated": 1111
  }
 }
