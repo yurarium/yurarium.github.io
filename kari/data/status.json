@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-08T20:22:52+00:00",
+ "generated": "2026-12-09T04:19:32+00:00",
  "since_last": {
-  "at": "2026-12-08T19:05:02+00:00",
+  "at": "2026-12-08T20:22:52+00:00",
   "statistics": {
    "works": 1,
    "with_identifier": 1,
-   "chapters": 14
+   "chapters": 1
   }
  },
  "means": {
@@ -29,22 +29,22 @@
  },
  "last_run": {
   "at": "2026-12-09",
-  "releases": 1190,
+  "releases": 1191,
   "works": 2779,
   "platforms": 19,
-  "series_rows": 3372,
-  "assembled": 3377,
+  "series_rows": 3373,
+  "assembled": 3378,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 869,
+   "discovery-candidate": 870,
    "known-work-match": 35,
    "platform-genre": 286
   },
   "collapsed": {
    "duplicate_chapters": 307,
-   "resolver": 178,
+   "resolver": 179,
    "samples": 0,
-   "thin_sitemap": 16
+   "thin_sitemap": 17
   }
  },
  "gate": {
@@ -546,8 +546,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 194,
-    "value": 194,
+    "budget": 186,
+    "value": 186,
     "measure": "arrival"
    },
    {
@@ -560,8 +560,8 @@
    {
     "name": "author readings no source states",
     "means": "author names a reader meets as a romanisation carrying the unverified mark, because the reading behind the romanisation is a morphological analyser's and nobody else's. A coverage deficit and not a fault count, and the number a naming round is against. It falls when a name is sourced or a reviewer weighs a reading, since those are the two bases `build.py` clears the mark for. A fall with no new citation behind it means the mark stopped rendering, which is the failure this counts to prevent.",
-    "budget": 566,
-    "value": 566,
+    "budget": 567,
+    "value": 567,
     "measure": "arrival"
    },
    {
@@ -984,7 +984,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 117,
+    "consecutive": 118,
     "failing_since": "2026-10-16",
     "days": 54,
     "last_ok": null,
@@ -994,7 +994,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 117,
+    "consecutive": 118,
     "failing_since": "2026-10-16",
     "days": 54,
     "last_ok": null,
@@ -1004,7 +1004,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 117,
+    "consecutive": 118,
     "failing_since": "2026-10-16",
     "days": 54,
     "last_ok": null,
@@ -1014,7 +1014,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 65,
+    "consecutive": 66,
     "failing_since": "2026-11-09",
     "days": 30,
     "last_ok": null,
@@ -1201,14 +1201,14 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 725,
-   "rows": 10865,
+   "works": 728,
+   "rows": 10868,
    "retrieved": "2026-12-09",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10809,
-   "well_formed": 10808,
+   "checked_rows": 10812,
+   "well_formed": 10811,
    "malformed": 1,
    "drop": null
   }
@@ -1275,9 +1275,9 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 255,
-    "kana titles with no stated division": 194,
+    "kana titles with no stated division": 186,
     "claims whose evidence their basis does not admit": 102,
-    "author readings no source states": 566,
+    "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
     "interpunct credits nobody has ruled on": 0,
     "credits carrying their own cataloguing": 38,
@@ -1341,18 +1341,18 @@
   }
  ],
  "statistics": {
-  "works": 3372,
+  "works": 3373,
   "states": {
    "print": 1786,
    "oneshot": 533,
    "completed": 511,
-   "active": 278,
+   "active": 279,
    "dormant": 149,
    "slow": 67,
    "unknown": 48
   },
   "english_basis": {
-   "translated": 2805,
+   "translated": 2806,
    "official-jp": 447,
    "licensed": 93,
    "romaji": 27
@@ -1360,8 +1360,8 @@
   "print_works": 2655,
   "print_only": 1786,
   "volumes": 6646,
-  "with_identifier": 3372,
-  "chapters": 31945,
+  "with_identifier": 3373,
+  "chapters": 31946,
   "delivery_dated": 1111
  }
 }
