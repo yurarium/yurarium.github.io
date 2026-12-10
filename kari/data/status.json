@@ -1,8 +1,12 @@
 {
- "generated": "2026-12-09T21:44:07+00:00",
+ "generated": "2026-12-10T04:56:23+00:00",
  "since_last": {
-  "at": "2026-12-09T17:09:20+00:00",
-  "statistics": {}
+  "at": "2026-12-09T21:44:07+00:00",
+  "statistics": {
+   "works": 1,
+   "with_identifier": 1,
+   "chapters": 13
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -25,20 +29,20 @@
  },
  "last_run": {
   "at": "2026-12-10",
-  "releases": 1186,
+  "releases": 1207,
   "works": 2779,
   "platforms": 19,
-  "series_rows": 3373,
-  "assembled": 3378,
+  "series_rows": 3374,
+  "assembled": 3379,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 865,
-   "known-work-match": 35,
-   "platform-genre": 286
+   "discovery-candidate": 875,
+   "known-work-match": 40,
+   "platform-genre": 292
   },
   "collapsed": {
-   "duplicate_chapters": 309,
-   "resolver": 179,
+   "duplicate_chapters": 310,
+   "resolver": 175,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -500,8 +504,8 @@
    {
     "name": "author names romanised as one word",
     "means": "people whose Latin name a reader is shown closed up, because the reading behind it states no word break: 太陽まりい is filed タイヨウマリイ and reads Taiyōmarii where the person is 太陽 まりい. It falls when a source states a division and cannot fall any other way, since the only alternative is guessing where somebody's name divides. Some of the residue is names that genuinely have one element.",
-    "budget": 1233,
-    "value": 1233,
+    "budget": 1234,
+    "value": 1234,
     "measure": "arrival"
    },
    {
@@ -535,15 +539,15 @@
    {
     "name": "kana names with no stated division",
     "means": "author names written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because the surface states no boundary and the reading is the surface. A coverage deficit and not a fault count: こかむも is printed Kokamumo by its own publisher and belongs in this number as much as Igarashiyumiko did. It falls only when a source states a division, which `a division cites its source` is what enforces, and it never reaches zero.",
-    "budget": 255,
-    "value": 255,
+    "budget": 256,
+    "value": 256,
     "measure": "arrival"
    },
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 175,
-    "value": 175,
+    "budget": 168,
+    "value": 168,
     "measure": "arrival"
    },
    {
@@ -980,7 +984,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 119,
+    "consecutive": 120,
     "failing_since": "2026-10-16",
     "days": 55,
     "last_ok": null,
@@ -990,7 +994,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 119,
+    "consecutive": 120,
     "failing_since": "2026-10-16",
     "days": 55,
     "last_ok": null,
@@ -1000,7 +1004,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 119,
+    "consecutive": 120,
     "failing_since": "2026-10-16",
     "days": 55,
     "last_ok": null,
@@ -1010,7 +1014,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 67,
+    "consecutive": 68,
     "failing_since": "2026-11-09",
     "days": 31,
     "last_ok": null,
@@ -1114,13 +1118,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6379,
+   "rows": 6381,
    "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6332,
-   "well_formed": 6332,
+   "checked_rows": 6334,
+   "well_formed": 6334,
    "malformed": 0,
    "drop": null
   },
@@ -1156,13 +1160,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1045,
-   "rows": 8030,
+   "rows": 8039,
    "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7319,
-   "well_formed": 7005,
+   "checked_rows": 7328,
+   "well_formed": 7014,
    "malformed": 314,
    "drop": null
   },
@@ -1197,14 +1201,14 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 728,
-   "rows": 10872,
+   "works": 729,
+   "rows": 10877,
    "retrieved": "2026-12-10",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10816,
-   "well_formed": 10815,
+   "checked_rows": 10821,
+   "well_formed": 10820,
    "malformed": 1,
    "drop": null
   }
@@ -1265,13 +1269,13 @@
     "credit phrases spelling a person otherwise": 3,
     "names rendered two ways": 0,
     "one work named two ways across its rows": 0,
-    "author names romanised as one word": 1233,
+    "author names romanised as one word": 1234,
     "divisions read back from a romanisation": 3,
     "divisions resting on a community database": 68,
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
-    "kana names with no stated division": 255,
-    "kana titles with no stated division": 175,
+    "kana names with no stated division": 256,
+    "kana titles with no stated division": 168,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
@@ -1337,18 +1341,18 @@
   }
  ],
  "statistics": {
-  "works": 3373,
+  "works": 3374,
   "states": {
    "print": 1786,
    "oneshot": 533,
-   "completed": 511,
-   "active": 278,
+   "completed": 512,
+   "active": 279,
    "dormant": 149,
-   "slow": 69,
+   "slow": 68,
    "unknown": 47
   },
   "english_basis": {
-   "translated": 2806,
+   "translated": 2807,
    "official-jp": 447,
    "licensed": 93,
    "romaji": 27
@@ -1356,8 +1360,8 @@
   "print_works": 2655,
   "print_only": 1786,
   "volumes": 6646,
-  "with_identifier": 3373,
-  "chapters": 31947,
+  "with_identifier": 3374,
+  "chapters": 31960,
   "delivery_dated": 1111
  }
 }
