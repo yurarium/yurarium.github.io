@@ -4197,8 +4197,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-27T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -4290,8 +4291,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-27T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -4383,8 +4385,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-27T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -4476,8 +4479,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-27T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -4567,7 +4571,7 @@
    "plat": "magcomi",
    "plat_name": "MAGCOMI",
    "ident": "discovery-candidate",
-   "free_from": "2026-12-11",
+   "free_from": "2026-12-25",
    "access_modes": [
     "purchase"
    ],
@@ -5012,6 +5016,10 @@
    "plat_name": "サンデーうぇぶり",
    "ident": "discovery-candidate",
    "free_from": "2026-11-26T15:00:00Z",
+   "access_modes": [
+    "withdrawn"
+   ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -5108,10 +5116,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 88",
    "kind_inferred": true,
@@ -5177,17 +5185,17 @@
    "ident": "discovery-candidate",
    "free_from": null,
    "access_modes": [
-    "free"
+    "free-timed"
    ],
    "became_free": false,
-   "access_changed": null,
+   "access_changed": "free -> free-timed",
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
-   "ahead_ep": "第88話(2)",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "第88話(1)",
+   "ahead_n": 3,
+   "ahead_ep": "第89話(2)",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "第88話(2)",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -6638,9 +6646,7 @@
    "kind_basis": "episode numbered 32",
    "kind_inferred": true,
    "preferred": "カドコミ",
-   "also_on": [
-    "ニコニコ漫画"
-   ],
+   "also_on": [],
    "is_preferred": true,
    "feed_date": "2026-11-27",
    "wid": "w02180",
@@ -7181,7 +7187,7 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "free"
+    "free-timed"
    ],
    "provenance": "attested",
    "free": true,
@@ -7770,13 +7776,13 @@
    "plat": "comic-earthstar",
    "plat_name": "コミック アース・スター",
    "ident": "discovery-candidate",
-   "free_from": null,
+   "free_from": "2026-12-10",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 16",
    "kind_inferred": true,
@@ -16854,10 +16860,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -18559,6 +18565,52 @@
    }
   },
   {
+   "id": "tonarinoyj:https://tonarinoyj.jp/episode/12207421984537962123:血も涙もある‼︎",
+   "work": "血も涙もある&#x203c;︎",
+   "ep": "血も涙もある‼︎",
+   "type": "oneshot",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-20",
+   "seen": "2026-12-11",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://tonarinoyj.jp/episode/12207421984537962123",
+   "author": "ヤマグチ",
+   "plat": "remaining",
+   "plat_name": "となりのヤングジャンプ",
+   "ident": "discovery-candidate",
+   "free_from": "2026-11-20",
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "oneshot",
+   "kind_basis": "one-shot: the platform lists one episode",
+   "kind_inferred": true,
+   "preferred": "となりのヤングジャンプ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-11-20",
+   "author_en": {
+    "reading": "ヤマグチ",
+    "romaji": {
+     "macron": "Yamaguchi",
+     "double": "Yamaguchi",
+     "plain": "Yamaguchi"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "surface",
+    "id": "c02485"
+   }
+  },
+  {
    "id": "manga-one:https://manga-one.com/viewer/290902:第23話",
    "work": "かわいい同盟",
    "ep": "第23話",
@@ -18899,85 +18951,6 @@
    }
   },
   {
-   "id": "tonarinoyj:https://tonarinoyj.jp/episode/12207421984537962123",
-   "work": "血も涙もある‼︎",
-   "ep": "血も涙もある‼︎",
-   "type": "oneshot",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-20",
-   "seen": "2026-12-11",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://tonarinoyj.jp/episode/12207421984537962123",
-   "author": "ヤマグチ",
-   "plat": "tonarinoyj",
-   "plat_name": "となりのヤングジャンプ",
-   "ident": "discovery-candidate",
-   "free_from": "2026-11-20",
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "oneshot",
-   "kind_basis": "one-shot: the platform lists one episode",
-   "kind_inferred": true,
-   "preferred": "となりのヤングジャンプ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-20",
-   "wid": "w03562",
-   "work_en": {
-    "reading": "チ モ ナミダ モ アル!!",
-    "ruby": [
-     [
-      "血",
-      "ち"
-     ],
-     [
-      "も",
-      null
-     ],
-     [
-      "涙",
-      "なみだ"
-     ],
-     [
-      "もある‼︎",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Chi mo Namida mo Aru!!",
-     "double": "Chi mo Namida mo Aru!!",
-     "plain": "Chi mo Namida mo Aru!!"
-    },
-    "en": "Blood and Tears, I've Got Both!!",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Blood and Tears, I've Got Both!!"
-    },
-    "reading_basis": "researched"
-   },
-   "author_en": {
-    "reading": "ヤマグチ",
-    "romaji": {
-     "macron": "Yamaguchi",
-     "double": "Yamaguchi",
-     "plain": "Yamaguchi"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "surface",
-    "id": "c02485"
-   }
-  },
-  {
    "id": "nicovideo:40675:2026-11-20",
    "work": "魔法少女にあこがれて",
    "ep": "Episode65",
@@ -19187,6 +19160,85 @@
     "reading_basis": "analyser",
     "unverified": true,
     "id": "c01144"
+   }
+  },
+  {
+   "id": "tonarinoyj:https://tonarinoyj.jp/episode/12207421984537962123",
+   "work": "血も涙もある‼︎",
+   "ep": "血も涙もある‼︎",
+   "type": "oneshot",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-20",
+   "seen": "2026-12-11",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://tonarinoyj.jp/episode/12207421984537962123",
+   "author": "ヤマグチ",
+   "plat": "tonarinoyj",
+   "plat_name": "となりのヤングジャンプ",
+   "ident": "discovery-candidate",
+   "free_from": "2026-11-20",
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "oneshot",
+   "kind_basis": "one-shot: the platform lists one episode",
+   "kind_inferred": true,
+   "preferred": "となりのヤングジャンプ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-11-20",
+   "wid": "w03562",
+   "work_en": {
+    "reading": "チ モ ナミダ モ アル!!",
+    "ruby": [
+     [
+      "血",
+      "ち"
+     ],
+     [
+      "も",
+      null
+     ],
+     [
+      "涙",
+      "なみだ"
+     ],
+     [
+      "もある‼︎",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Chi mo Namida mo Aru!!",
+     "double": "Chi mo Namida mo Aru!!",
+     "plain": "Chi mo Namida mo Aru!!"
+    },
+    "en": "Blood and Tears, I've Got Both!!",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Blood and Tears, I've Got Both!!"
+    },
+    "reading_basis": "researched"
+   },
+   "author_en": {
+    "reading": "ヤマグチ",
+    "romaji": {
+     "macron": "Yamaguchi",
+     "double": "Yamaguchi",
+     "plain": "Yamaguchi"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "surface",
+    "id": "c02485"
    }
   },
   {
@@ -32128,8 +32180,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-13T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -32286,8 +32339,9 @@
    "ident": "discovery-candidate",
    "free_from": "2026-11-13T03:00:00Z",
    "access_modes": [
-    "free"
+    "withdrawn"
    ],
+   "access_basis": "the platform's own episode list marks this chapter no longer readable",
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
@@ -32718,10 +32772,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -32794,10 +32848,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 2,
-   "ahead_ep": "第88話(2)",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "第88話(1)",
+   "ahead_n": 3,
+   "ahead_ep": "第89話(2)",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "第88話(2)",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -33970,12 +34024,12 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
-   "kind_basis": "numbered 3, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_basis": "episode numbered 3",
    "kind_inferred": true,
    "preferred": "ビビビコミック",
    "also_on": [],
@@ -46086,10 +46140,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 86",
    "kind_inferred": true,
@@ -47409,7 +47463,7 @@
    "provenance": "attested",
    "free": true,
    "kind": "new-chapter",
-   "kind_basis": "numbered 5, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_basis": "episode numbered 5",
    "kind_inferred": true,
    "preferred": "Gコミ",
    "also_on": [],
@@ -47921,10 +47975,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 14",
    "kind_inferred": true,

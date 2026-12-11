@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-10T23:33:26+00:00",
+ "generated": "2026-12-11T07:21:38+00:00",
  "since_last": {
-  "at": "2026-12-10T19:02:55+00:00",
-  "statistics": {}
+  "at": "2026-12-10T23:33:26+00:00",
+  "statistics": {
+   "chapters": 16
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -25,26 +27,26 @@
  },
  "last_run": {
   "at": "2026-12-11",
-  "releases": 1203,
+  "releases": 1221,
   "works": 2779,
   "platforms": 19,
   "series_rows": 3374,
   "assembled": 3379,
   "awaiting_identifier": 5,
   "identification": {
-   "discovery-candidate": 871,
+   "discovery-candidate": 885,
    "known-work-match": 40,
-   "platform-genre": 292
+   "platform-genre": 296
   },
   "collapsed": {
-   "duplicate_chapters": 310,
-   "resolver": 178,
+   "duplicate_chapters": 318,
+   "resolver": 179,
    "samples": 0,
    "thin_sitemap": 17
   }
  },
  "gate": {
-  "invariants_passing": 66,
+  "invariants_passing": 65,
   "invariants": [
    {
     "name": "no machine tells in reader text",
@@ -313,8 +315,10 @@
    },
    {
     "name": "the store refused no row",
-    "violations": 0,
-    "examples": []
+    "violations": 1,
+    "examples": [
+     "('2',)"
+    ]
    },
    {
     "name": "every source file parses",
@@ -542,8 +546,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 158,
-    "value": 158,
+    "budget": 150,
+    "value": 150,
     "measure": "arrival"
    },
    {
@@ -598,8 +602,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 16,
-    "value": 16,
+    "budget": 15,
+    "value": 15,
     "measure": "arrival"
    },
    {
@@ -864,8 +868,8 @@
    {
     "name": "updates naming a work we do not hold",
     "means": "release rows whose work has no record, so the row links to the platform and nowhere else and the work cannot be browsed, searched or classified. Coverage stated as a deficit, because there is no floor to hold it up: it falls as the works are judged against DEFINITIONS §2 and given records, and it reaches zero, since every row counted here names a work to decide about. A rise means a discovery pass has started reporting updates for works no capture covers. Rulings already made are in data/queue/unheld-works.yaml and reduce nothing.",
-    "budget": 2,
-    "value": 2,
+    "budget": 3,
+    "value": 3,
     "measure": "arrival"
    },
    {
@@ -934,8 +938,8 @@
    {
     "name": "attested rows with no access state",
     "means": "attested releases that state no access on a platform whose other rows do, nearly always because the route that read them reads none. `rows with no access state, by route` lists them. A number to work down by route, not a tripwire: `adapters/fieldaudit.py` is the one for a platform going silent.",
-    "budget": 4,
-    "value": 4,
+    "budget": 3,
+    "value": 3,
     "measure": "report"
    },
    {
@@ -980,7 +984,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 121,
+    "consecutive": 122,
     "failing_since": "2026-10-16",
     "days": 56,
     "last_ok": null,
@@ -990,7 +994,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 121,
+    "consecutive": 122,
     "failing_since": "2026-10-16",
     "days": 56,
     "last_ok": null,
@@ -1000,7 +1004,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 121,
+    "consecutive": 122,
     "failing_since": "2026-10-16",
     "days": 56,
     "last_ok": null,
@@ -1010,35 +1014,15 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 69,
+    "consecutive": 70,
     "failing_since": "2026-11-09",
     "days": 32,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
-   },
-   {
-    "source": "yurinavi-discover",
-    "stage": "stage-0",
-    "consecutive": 1,
-    "failing_since": "2026-12-11",
-    "days": 0,
-    "last_ok": "2026-12-10",
-    "error": "urllib.error.URLError: <urlopen error timed out>",
-    "issue": false
-   },
-   {
-    "source": "yurinavi-webyuri",
-    "stage": "stage-0",
-    "consecutive": 1,
-    "failing_since": "2026-12-11",
-    "days": 0,
-    "last_ok": "2026-12-10",
-    "error": "urllib.error.URLError: <urlopen error timed out>",
-    "issue": false
    }
   ],
-  "healthy": 169,
+  "healthy": 171,
   "threshold": 3
  },
  "standing": {
@@ -1134,13 +1118,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6381,
+   "rows": 6383,
    "retrieved": "2026-12-11",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6334,
-   "well_formed": 6334,
+   "checked_rows": 6336,
+   "well_formed": 6336,
    "malformed": 0,
    "drop": null
   },
@@ -1161,14 +1145,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1885,
-   "rows": 18124,
+   "works": 1891,
+   "rows": 18141,
    "retrieved": "2026-12-11",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17556,
-   "well_formed": 17556,
+   "checked_rows": 17569,
+   "well_formed": 17569,
    "malformed": 0,
    "drop": null
   },
@@ -1176,13 +1160,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1045,
-   "rows": 8039,
+   "rows": 8046,
    "retrieved": "2026-12-11",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7328,
-   "well_formed": 7014,
+   "checked_rows": 7335,
+   "well_formed": 7021,
    "malformed": 314,
    "drop": null
   },
@@ -1217,14 +1201,14 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 730,
-   "rows": 10881,
+   "works": 731,
+   "rows": 10888,
    "retrieved": "2026-12-11",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10824,
-   "well_formed": 10823,
+   "checked_rows": 10831,
+   "well_formed": 10830,
    "malformed": 1,
    "drop": null
   }
@@ -1291,7 +1275,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 256,
-    "kana titles with no stated division": 158,
+    "kana titles with no stated division": 150,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
@@ -1299,7 +1283,7 @@
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 16,
+    "credit fields an identifier does not cover": 15,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1337,7 +1321,7 @@
     "shelf admissions a reader cannot follow": 5,
     "scraped counters in chapter names": 0,
     "announced works the corpus does not hold": 0,
-    "updates naming a work we do not hold": 2,
+    "updates naming a work we do not hold": 3,
     "works whose first publication country is unattested": 2776,
     "scope questions left open": 2,
     "targets a capture wrote no row for": 7,
@@ -1347,7 +1331,7 @@
     "series names holding a page title": 0,
     "ruby spans that do not spell their own name": 11,
     "incomplete attested rows": 0,
-    "attested rows with no access state": 4,
+    "attested rows with no access state": 3,
     "works without English": 0,
     "volume rows with no publication date": 2677,
     "predicted updates already behind the run": 0,
@@ -1361,11 +1345,12 @@
   "states": {
    "print": 1786,
    "oneshot": 533,
-   "completed": 512,
-   "active": 278,
+   "completed": 513,
+   "active": 276,
    "dormant": 149,
    "slow": 70,
-   "unknown": 46
+   "unknown": 46,
+   "hiatus": 1
   },
   "english_basis": {
    "translated": 2807,
@@ -1377,7 +1362,7 @@
   "print_only": 1786,
   "volumes": 6646,
   "with_identifier": 3374,
-  "chapters": 31965,
+  "chapters": 31981,
   "delivery_dated": 1111
  }
 }

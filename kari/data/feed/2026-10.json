@@ -748,7 +748,7 @@
    "ident": "discovery-candidate",
    "free_from": "2026-10-29T15:00:00Z",
    "access_modes": [
-    "free"
+    "purchase"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
@@ -926,10 +926,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 86",
    "kind_inferred": true,
@@ -2350,7 +2350,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-30",
-   "seen": "2026-12-10",
+   "seen": "2026-12-11",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -2644,111 +2644,6 @@
    }
   },
   {
-   "id": "nicovideo:60277:2026-10-30",
-   "work": "見えてますよ！愛沢さん",
-   "ep": "コミックス第6巻情報！",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-10-30",
-   "seen": "2026-12-11",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "work-level update date stated by the platform; chapter not identified",
-   "moved": "",
-   "url": "https://manga.nicovideo.jp/watch/mg1171206",
-   "author": "棘尾どろしー",
-   "plat": "nicovideo",
-   "plat_name": "ニコニコ漫画",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "other",
-   "kind_basis": "notice, artwork, trial or announcement",
-   "preferred": "ニコニコ漫画",
-   "also_on": [],
-   "is_preferred": true,
-   "episode_count": 5,
-   "free_episodes": 5,
-   "started": "2022-10-21",
-   "work_level": true,
-   "syndicated": true,
-   "origin_note": "carried on ニコニコ漫画; originates on キミコミ, which is where it should be read",
-   "channel": null,
-   "feed_date": "2026-10-30",
-   "wid": "w00114",
-   "work_en": {
-    "reading": "ミエテマス ヨ ! アイザワサン",
-    "ruby": [
-     [
-      "見",
-      "み"
-     ],
-     [
-      "えてますよ! ",
-      null
-     ],
-     [
-      "愛沢",
-      "あいざわ"
-     ],
-     [
-      "さん",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Mietemasu Yo! Aizawasan",
-     "double": "Mietemasu Yo! Aizawasan",
-     "plain": "Mietemasu Yo! Aizawasan"
-    },
-    "en": "I See You, Aizawa-san!",
-    "basis": "licensed",
-    "en_forms": {
-     "licensed": "I See You, Aizawa-san!",
-     "translated": "It's Showing, Aizawa-san!"
-    },
-    "reading_basis": "researched",
-    "en_cite": {
-     "source": "sevenseasentertainment.com",
-     "url": "https://sevenseasentertainment.com/series/i-see-you-aizawa-san/",
-     "kind": "licensor",
-     "reviewed": "2026-08-05"
-    }
-   },
-   "author_en": {
-    "reading": "オドロオ ドロシー",
-    "ruby": [
-     [
-      "棘尾",
-      "おどろお"
-     ],
-     [
-      "どろしー",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Odorō Doroshī",
-     "double": "Odoroo Doroshii",
-     "plain": "Odoro Doroshi"
-    },
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "national-library",
-     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033947041",
-     "kind": "national-library",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00211"
-   }
-  },
-  {
    "id": "nicovideo:73060:2026-10-30",
    "work": "負けませんからと言い張る顔のいい女の子を、全力で屈服させる百合のお話",
    "ep": "第12話",
@@ -2916,6 +2811,111 @@
     },
     "reading_basis": "researched",
     "basis": "romaji"
+   }
+  },
+  {
+   "id": "nicovideo:60277:2026-10-30",
+   "work": "見えてますよ！愛沢さん",
+   "ep": "コミックス第6巻情報！",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-10-30",
+   "seen": "2026-12-11",
+   "basis": "observed",
+   "conf": "reported",
+   "why": "work-level update date stated by the platform; chapter not identified",
+   "moved": "",
+   "url": "https://manga.nicovideo.jp/watch/mg1171206",
+   "author": "棘尾どろしー",
+   "plat": "nicovideo",
+   "plat_name": "ニコニコ漫画",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "other",
+   "kind_basis": "notice, artwork, trial or announcement",
+   "preferred": "ニコニコ漫画",
+   "also_on": [],
+   "is_preferred": true,
+   "episode_count": 5,
+   "free_episodes": 5,
+   "started": "2022-10-21",
+   "work_level": true,
+   "syndicated": true,
+   "origin_note": "carried on ニコニコ漫画; originates on キミコミ, which is where it should be read",
+   "channel": null,
+   "feed_date": "2026-10-30",
+   "wid": "w00114",
+   "work_en": {
+    "reading": "ミエテマス ヨ ! アイザワサン",
+    "ruby": [
+     [
+      "見",
+      "み"
+     ],
+     [
+      "えてますよ! ",
+      null
+     ],
+     [
+      "愛沢",
+      "あいざわ"
+     ],
+     [
+      "さん",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Mietemasu Yo! Aizawasan",
+     "double": "Mietemasu Yo! Aizawasan",
+     "plain": "Mietemasu Yo! Aizawasan"
+    },
+    "en": "I See You, Aizawa-san!",
+    "basis": "licensed",
+    "en_forms": {
+     "licensed": "I See You, Aizawa-san!",
+     "translated": "It's Showing, Aizawa-san!"
+    },
+    "reading_basis": "researched",
+    "en_cite": {
+     "source": "sevenseasentertainment.com",
+     "url": "https://sevenseasentertainment.com/series/i-see-you-aizawa-san/",
+     "kind": "licensor",
+     "reviewed": "2026-08-05"
+    }
+   },
+   "author_en": {
+    "reading": "オドロオ ドロシー",
+    "ruby": [
+     [
+      "棘尾",
+      "おどろお"
+     ],
+     [
+      "どろしー",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Odorō Doroshī",
+     "double": "Odoroo Doroshii",
+     "plain": "Odoro Doroshi"
+    },
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "national-library",
+     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033947041",
+     "kind": "national-library",
+     "reviewed": "2026-08-04"
+    },
+    "id": "c00211"
    }
   },
   {
@@ -15573,10 +15573,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 85",
    "kind_inferred": true,
@@ -17098,7 +17098,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-23",
-   "seen": "2026-12-10",
+   "seen": "2026-12-11",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -29741,10 +29741,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 4,
+   "ahead_n": 3,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-11",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（１）",
+   "ahead_next_free": "2026-12-18",
+   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 85",
    "kind_inferred": true,
@@ -47993,7 +47993,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-02",
-   "seen": "2026-12-10",
+   "seen": "2026-12-11",
    "basis": "stated",
    "conf": "reported",
    "why": "",
@@ -59026,7 +59026,7 @@
    "provenance": "attested",
    "free": true,
    "kind": "other",
-   "kind_basis": "reads as a volume, artwork or notice, and only 7 of 183 chapters in this series do (4%) — not how this series names its instalments",
+   "kind_basis": "reads as a volume, artwork or notice, and only 7 of 186 chapters in this series do (4%) — not how this series names its instalments",
    "kind_inferred": true,
    "preferred": "サンデーうぇぶり",
    "also_on": [],
@@ -76238,11 +76238,11 @@
    "ident": "discovery-candidate",
    "free_from": null,
    "access_modes": [
-    "free"
+    "purchase"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": true,
+   "free": false,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 15",
    "kind_inferred": true,

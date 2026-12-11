@@ -8,6 +8,9 @@
    "name": "芳文社",
    "rows": 235,
    "works": [
+    "w00026",
+    "w01737",
+    "w00155",
     "w00040",
     "w01897",
     "w00194",
@@ -15,7 +18,6 @@
     "w02818",
     "w02150",
     "w00202",
-    "w00026",
     "w00181",
     "w02428",
     "w03225",
@@ -31,8 +33,6 @@
     "w00140",
     "w03169",
     "w00041",
-    "w01737",
-    "w00155",
     "w00109",
     "w00112",
     "w03224",
@@ -250,13 +250,14 @@
      "resolved": true,
      "rows": 172,
      "works": [
+      "w00026",
+      "w01737",
       "w01897",
       "w00194",
       "w03312",
       "w02818",
       "w02150",
       "w00202",
-      "w00026",
       "w00181",
       "w02428",
       "w03225",
@@ -268,7 +269,6 @@
       "w02959",
       "w03169",
       "w00041",
-      "w01737",
       "w00112",
       "w03224",
       "w02729",
@@ -707,11 +707,231 @@
     }
    ]
   },
+  "h00009": {
+   "id": "h00009",
+   "name": "集英社",
+   "rows": 27,
+   "works": [
+    "w00029",
+    "w00188",
+    "w00072",
+    "w00051",
+    "w00158",
+    "w00716",
+    "w00157",
+    "w00192",
+    "w03221",
+    "w00378",
+    "w00392",
+    "w00404",
+    "w00526",
+    "w00633",
+    "w00544",
+    "w00909",
+    "w00731",
+    "w00736",
+    "w00790",
+    "w00946",
+    "w00982",
+    "w01700",
+    "w03558",
+    "w01433"
+   ],
+   "seats": [
+    "publisher",
+    "distributor"
+   ],
+   "lines": [
+    {
+     "id": "young-jump-comics",
+     "name": "ヤングジャンプコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 6,
+     "works": [
+      "w00051",
+      "w00157",
+      "w03221",
+      "w00378",
+      "w00392",
+      "w00790"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングジャンプコミックス",
+       "rows": 5,
+       "years": [
+        "2017",
+        "2026"
+       ]
+      },
+      {
+       "raw": "ヤングジャンプ・コミックス",
+       "rows": 1,
+       "years": [
+        "2012",
+        "2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-jump-comics-ultra",
+     "name": "ヤングジャンプコミックス・ウルトラ",
+     "parent": "ヤングジャンプコミックス",
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00716",
+      "w00633",
+      "w00909",
+      "w00946"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングジャンプコミックス・ウルトラ",
+       "rows": 4,
+       "years": [
+        "2022",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "jump-comics",
+     "name": "ジャンプコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w00029",
+      "w00404",
+      "w00544"
+     ],
+     "spellings": [
+      {
+       "raw": "ジャンプコミックス",
+       "rows": 3,
+       "years": [
+        "2024",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "jump-comics-plus",
+     "name": "JUMP COMICS+",
+     "parent": "ジャンプコミックス",
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w00736"
+     ],
+     "spellings": [
+      {
+       "raw": "JUMP COMICS+",
+       "rows": 2,
+       "years": [
+        "2023",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "margaret-comics",
+     "name": "マーガレットコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w00072",
+      "w01433"
+     ],
+     "spellings": [
+      {
+       "raw": "マーガレットコミックス",
+       "rows": 2,
+       "years": [
+        "2023",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "margaret-comics-digital",
+     "name": "マーガレットコミックスDIGITAL",
+     "parent": "マーガレットコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w03558"
+     ],
+     "spellings": [
+      {
+       "raw": "マーガレットコミックスDIGITAL",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-jump-comics-digital",
+     "name": "ヤングジャンプコミックスDIGITAL",
+     "parent": "ヤングジャンプコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01700"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングジャンプコミックスDIGITAL",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-jump-comics-gj",
+     "name": "ヤングジャンプコミックスGJ",
+     "parent": "ヤングジャンプコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00982"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングジャンプコミックスGJ",
+       "rows": 1,
+       "years": [
+        "2019",
+        "2019"
+       ]
+      }
+     ]
+    }
+   ]
+  },
   "h00002": {
    "id": "h00002",
    "name": "KADOKAWA",
    "rows": 457,
    "works": [
+    "w02180",
+    "w00103",
+    "w00320",
+    "w01998",
     "w01734",
     "w00113",
     "w00196",
@@ -729,7 +949,6 @@
     "w00212",
     "w01975",
     "w03049",
-    "w01998",
     "w00042",
     "w00122",
     "w00206",
@@ -740,13 +959,11 @@
     "w02236",
     "w00062",
     "w00222",
-    "w02180",
     "w00098",
     "w00027",
     "w02363",
     "w00080",
     "w00032",
-    "w00320",
     "w00082",
     "w03569",
     "w01860",
@@ -762,7 +979,6 @@
     "w00147",
     "w00022",
     "w00332",
-    "w00103",
     "w03081",
     "w00183",
     "w00184",
@@ -1386,12 +1602,12 @@
      "resolved": true,
      "rows": 44,
      "works": [
+      "w02180",
+      "w00320",
       "w00124",
       "w02518",
       "w03049",
-      "w02180",
       "w00032",
-      "w00320",
       "w02002",
       "w00031",
       "w00138",
@@ -1571,11 +1787,11 @@
      "resolved": true,
      "rows": 20,
      "works": [
+      "w00103",
       "w00094",
       "w00122",
       "w00077",
       "w00147",
-      "w00103",
       "w00268",
       "w00017",
       "w00176",
@@ -2289,33 +2505,171 @@
     }
    ]
   },
-  "h00021": {
-   "id": "h00021",
-   "name": "主婦と生活社",
-   "rows": 3,
+  "h00003": {
+   "id": "h00003",
+   "name": "小学館",
+   "rows": 49,
    "works": [
-    "w02103",
-    "w00248",
-    "w01630"
+    "w00102",
+    "w03101",
+    "w00095",
+    "w00021",
+    "w00033",
+    "w00313",
+    "w00522",
+    "w00079",
+    "w00044",
+    "w02200",
+    "w00282",
+    "w00302",
+    "w00981",
+    "w00697",
+    "w00987",
+    "w00823",
+    "w00980",
+    "w00918",
+    "w01792",
+    "w00990",
+    "w01349",
+    "w01311",
+    "w01288",
+    "w01352",
+    "w01317",
+    "w01245",
+    "w01247",
+    "w01292",
+    "w01340",
+    "w01604",
+    "w01761",
+    "w01861",
+    "w01864",
+    "w02003",
+    "w02026",
+    "w02052",
+    "w02100",
+    "w02117",
+    "w02220",
+    "w02225",
+    "w02226",
+    "w02265",
+    "w03361",
+    "w01478"
    ],
    "seats": [
     "publisher"
    ],
    "lines": [
     {
-     "id": "pash-comics",
-     "name": "PASH! コミックス",
+     "id": "sunday-gx-comics",
+     "name": "サンデーGXコミックス",
      "parent": null,
      "resolved": true,
-     "rows": 2,
+     "rows": 6,
      "works": [
-      "w02103",
-      "w00248"
+      "w00095",
+      "w00987",
+      "w00990",
+      "w01245",
+      "w02265"
      ],
      "spellings": [
       {
-       "raw": "PASH! コミックス",
-       "rows": 2,
+       "raw": "サンデーGXコミックス",
+       "rows": 6,
+       "years": [
+        "2011",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-comics",
+     "name": "ビッグコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 6,
+     "works": [
+      "w00079",
+      "w00282",
+      "w00302",
+      "w01792",
+      "w01340",
+      "w02220"
+     ],
+     "spellings": [
+      {
+       "raw": "ビッグコミックス",
+       "rows": 6,
+       "years": [
+        "2018",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ura-shonen-sunday-comics",
+     "name": "裏少年サンデーコミックス",
+     "parent": "少年サンデーコミックス",
+     "resolved": true,
+     "rows": 5,
+     "works": [
+      "w00522",
+      "w00044",
+      "w01349",
+      "w01311",
+      "w01288"
+     ],
+     "spellings": [
+      {
+       "raw": "裏少年サンデーコミックス",
+       "rows": 5,
+       "years": [
+        "2014",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sunday-webry-shonen-sunday-comics",
+     "name": "サンデーうぇぶり少年サンデーコミックス",
+     "parent": "少年サンデーコミックス",
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00102",
+      "w00981",
+      "w00823"
+     ],
+     "spellings": [
+      {
+       "raw": "サンデーうぇぶり少年サンデーコミックス",
+       "rows": 4,
+       "years": [
+        "2018",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "manga-one-comics",
+     "name": "マンガワンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00313",
+      "w02200",
+      "w02100",
+      "w02225"
+     ],
+     "spellings": [
+      {
+       "raw": "マンガワンコミックス",
+       "rows": 4,
        "years": [
         "2023",
         "2025"
@@ -2324,21 +2678,355 @@
      ]
     },
     {
-     "id": "r-comics",
-     "name": "アールコミックス",
+     "id": "ciao-comics",
+     "name": "ちゃおコミックス",
      "parent": null,
      "resolved": true,
-     "rows": 1,
+     "rows": 3,
      "works": [
-      "w01630"
+      "w01864",
+      "w02117",
+      "w02226"
      ],
      "spellings": [
       {
-       "raw": "アールコミックス",
+       "raw": "ちゃおコミックス",
+       "rows": 3,
+       "years": [
+        "2020",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "やわらかスピリッツ",
+     "parent": null,
+     "resolved": false,
+     "rows": 2,
+     "works": [
+      "w01352"
+     ],
+     "spellings": [
+      {
+       "raw": "やわらかスピリッツ",
+       "rows": 2,
+       "years": [
+        "2018",
+        "2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gessan-shonen-sunday-comics-special",
+     "name": "ゲッサン少年サンデーコミックススペシャル",
+     "parent": "少年サンデーコミックス",
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w00980",
+      "w01478"
+     ],
+     "spellings": [
+      {
+       "raw": "ゲッサン少年サンデーコミックススペシャル",
+       "rows": 2,
+       "years": [
+        "2021",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "sunday-webry-comics",
+     "name": "サンデーうぇぶりコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w03101",
+      "w03361"
+     ],
+     "spellings": [
+      {
+       "raw": "サンデーうぇぶりコミックス",
+       "rows": 2,
+       "years": [
+        "2026",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "スピリッツ女子部",
+     "parent": null,
+     "resolved": false,
+     "rows": 2,
+     "works": [
+      "w02026",
+      "w02052"
+     ],
+     "spellings": [
+      {
+       "raw": "スピリッツ女子部",
+       "rows": 2,
+       "years": [
+        "2022",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-spirits-comics",
+     "name": "ビッグスピリッツコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w01352",
+      "w01317"
+     ],
+     "spellings": [
+      {
+       "raw": "Big Spirits Comics",
+       "rows": 1,
+       "years": [
+        "2018",
+        "2018"
+       ]
+      },
+      {
+       "raw": "ビッグスピリッツコミックス",
+       "rows": 1,
+       "years": [
+        "2016",
+        "2016"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-comics-special-hibana",
+     "name": "BIG COMICS SPECIALヒバナ",
+     "parent": "ビッグコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01292"
+     ],
+     "spellings": [
+      {
+       "raw": "BIG COMICS SPECIALヒバナ",
+       "rows": 1,
+       "years": [
+        "2015",
+        "2015"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ciao-deluxe",
+     "name": "ちゃおデラックス",
+     "parent": "ちゃおコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01604"
+     ],
+     "spellings": [
+      {
+       "raw": "ちゃおデラックス",
        "rows": 1,
        "years": [
         null,
         null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "ciao-plus-comics",
+     "name": "ちゃおプラスコミックス",
+     "parent": "ちゃおコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00033"
+     ],
+     "spellings": [
+      {
+       "raw": "ちゃおプラスコミックス",
+       "rows": 1,
+       "years": [
+        "2025",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "corocoro-comics-special",
+     "name": "コロコロコミックススペシャル",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00021"
+     ],
+     "spellings": [
+      {
+       "raw": "コロコロコミックススペシャル",
+       "rows": 1,
+       "years": [
+        "2024",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "digicolle",
+     "name": "デジコレ",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w02003"
+     ],
+     "spellings": [
+      {
+       "raw": "デジコレ",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "digicolle-macaron",
+     "name": "デジコレ　マカロン",
+     "parent": "デジコレ",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01861"
+     ],
+     "spellings": [
+      {
+       "raw": "デジコレ　マカロン",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-spirits-comics-special",
+     "name": "ビッグスピリッツコミックススペシャル",
+     "parent": "ビッグスピリッツコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01247"
+     ],
+     "spellings": [
+      {
+       "raw": "ビッグスピリッツコミックススペシャル",
+       "rows": 1,
+       "years": [
+        "2014",
+        "2014"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "マンガワン女子部",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w01761"
+     ],
+     "spellings": [
+      {
+       "raw": "マンガワン女子部",
+       "rows": 1,
+       "years": [
+        "2020",
+        "2020"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "yoru-sunday-shonen-sunday-comics",
+     "name": "夜サンデー少年サンデーコミックス",
+     "parent": "少年サンデーコミックス",
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00697"
+     ],
+     "spellings": [
+      {
+       "raw": "夜サンデー少年サンデーコミックス",
+       "rows": 1,
+       "years": [
+        "2022",
+        "2022"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "shonen-sunday-comics",
+     "name": "少年サンデーコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00918"
+     ],
+     "spellings": [
+      {
+       "raw": "少年サンデーコミックス",
+       "rows": 1,
+       "years": [
+        "2021",
+        "2021"
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "裏サンデー女子部",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w00522"
+     ],
+     "spellings": [
+      {
+       "raw": "裏サンデー女子部",
+       "rows": 1,
+       "years": [
+        "2019",
+        "2019"
        ]
       }
      ]
@@ -2350,18 +3038,18 @@
    "name": "竹書房",
    "rows": 44,
    "works": [
+    "w00187",
+    "w00215",
     "w00195",
     "w00099",
     "w00216",
     "w00316",
     "w00239",
-    "w00215",
     "w00035",
     "w00151",
     "w00354",
     "w00153",
     "w00189",
-    "w00187",
     "w03306",
     "w00190",
     "w00238",
@@ -2403,18 +3091,18 @@
      "resolved": true,
      "rows": 41,
      "works": [
+      "w00187",
+      "w00215",
       "w00195",
       "w00099",
       "w00216",
       "w00316",
       "w00239",
-      "w00215",
       "w00035",
       "w00151",
       "w00354",
       "w00153",
       "w00189",
-      "w00187",
       "w03306",
       "w00190",
       "w00238",
@@ -2487,6 +3175,313 @@
        "years": [
         "2026",
         "2026"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00019": {
+   "id": "h00019",
+   "name": "ホーム社",
+   "rows": 7,
+   "works": [
+    "w00188",
+    "w00158",
+    "w00192",
+    "w00526",
+    "w00731"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "ogyaa",
+     "name": "オギャー!!",
+     "parent": "集英社ホームコミックス",
+     "resolved": true,
+     "rows": 7,
+     "works": [
+      "w00188",
+      "w00158",
+      "w00192",
+      "w00526",
+      "w00731"
+     ],
+     "spellings": [
+      {
+       "raw": "オギャー!!",
+       "rows": 4,
+       "years": [
+        "2022",
+        "2023"
+       ]
+      },
+      {
+       "raw": "集英社ホームコミックス. オギャー!!",
+       "rows": 3,
+       "years": [
+        "2023",
+        "2026"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00014": {
+   "id": "h00014",
+   "name": "文藝春秋",
+   "rows": 1,
+   "works": [
+    "w00106"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "seasons-fantasy",
+     "name": "Seasons Fantasy",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00106"
+     ],
+     "spellings": [
+      {
+       "raw": "Seasons Fantasy",
+       "rows": 1,
+       "years": [
+        "2025",
+        "2025"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00005": {
+   "id": "h00005",
+   "name": "キルタイムコミュニケーション",
+   "rows": 20,
+   "works": [
+    "w00114",
+    "w01987",
+    "w00009",
+    "w00254",
+    "w00008",
+    "w03262",
+    "w00315",
+    "w00185",
+    "w00382",
+    "w00387",
+    "w00421",
+    "w00425",
+    "w00673",
+    "w00985",
+    "w03530",
+    "w01976",
+    "w02076",
+    "w02102",
+    "w02153",
+    "w02470"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "valkyrie-comics",
+     "name": "ヴァルキリーコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 11,
+     "works": [
+      "w00114",
+      "w01987",
+      "w00009",
+      "w00254",
+      "w03262",
+      "w00185",
+      "w00382",
+      "w03530",
+      "w01976",
+      "w02102",
+      "w02153"
+     ],
+     "spellings": [
+      {
+       "raw": "ヴァルキリーコミックス",
+       "rows": 11,
+       "years": [
+        "2020",
+        "2023"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "shiny-comics",
+     "name": "シャイニーコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00008",
+      "w00673",
+      "w02076",
+      "w02470"
+     ],
+     "spellings": [
+      {
+       "raw": "シャイニーコミックス",
+       "rows": 3,
+       "years": [
+        "2025",
+        "2025"
+       ]
+      },
+      {
+       "raw": "コミックシャイニー",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-unreal-comics",
+     "name": "ヤングアンリアルコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 4,
+     "works": [
+      "w00387",
+      "w00421",
+      "w00425",
+      "w00985"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングアンリアルコミックス",
+       "rows": 4,
+       "years": [
+        "2018",
+        "2024"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "brise-comics",
+     "name": "ブリーゼコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00315"
+     ],
+     "spellings": [
+      {
+       "raw": "ブリーゼコミックス",
+       "rows": 1,
+       "years": [
+        "2026",
+        "2026"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00021": {
+   "id": "h00021",
+   "name": "主婦と生活社",
+   "rows": 3,
+   "works": [
+    "w02103",
+    "w00248",
+    "w01630"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "pash-comics",
+     "name": "PASH! コミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w02103",
+      "w00248"
+     ],
+     "spellings": [
+      {
+       "raw": "PASH! コミックス",
+       "rows": 2,
+       "years": [
+        "2023",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "r-comics",
+     "name": "アールコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w01630"
+     ],
+     "spellings": [
+      {
+       "raw": "アールコミックス",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00011": {
+   "id": "h00011",
+   "name": "アース・スターエンターテイメント",
+   "rows": 1,
+   "works": [
+    "w00043"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "earth-star-comics",
+     "name": "EARTH STAR COMICS",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00043"
+     ],
+     "spellings": [
+      {
+       "raw": "EARTH STAR COMICS",
+       "rows": 1,
+       "years": [
+        "2025",
+        "2025"
        ]
       }
      ]
@@ -2659,8 +3654,8 @@
    "rows": 255,
    "works": [
     "w00054",
-    "w01224",
     "w01225",
+    "w01224",
     "w01226",
     "w03170",
     "w00199",
@@ -2989,8 +3984,8 @@
      "resolved": true,
      "rows": 4,
      "works": [
-      "w01224",
       "w01225",
+      "w01224",
       "w03170",
       "w00707"
      ],
@@ -5129,534 +6124,6 @@
     }
    ]
   },
-  "h00003": {
-   "id": "h00003",
-   "name": "小学館",
-   "rows": 49,
-   "works": [
-    "w00021",
-    "w00033",
-    "w00102",
-    "w00313",
-    "w00095",
-    "w03101",
-    "w00522",
-    "w00079",
-    "w00044",
-    "w02200",
-    "w00282",
-    "w00302",
-    "w00981",
-    "w00697",
-    "w00987",
-    "w00823",
-    "w00980",
-    "w00918",
-    "w01792",
-    "w00990",
-    "w01349",
-    "w01311",
-    "w01288",
-    "w01352",
-    "w01317",
-    "w01245",
-    "w01247",
-    "w01292",
-    "w01340",
-    "w01604",
-    "w01761",
-    "w01861",
-    "w01864",
-    "w02003",
-    "w02026",
-    "w02052",
-    "w02100",
-    "w02117",
-    "w02220",
-    "w02225",
-    "w02226",
-    "w02265",
-    "w03361",
-    "w01478"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "sunday-gx-comics",
-     "name": "サンデーGXコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 6,
-     "works": [
-      "w00095",
-      "w00987",
-      "w00990",
-      "w01245",
-      "w02265"
-     ],
-     "spellings": [
-      {
-       "raw": "サンデーGXコミックス",
-       "rows": 6,
-       "years": [
-        "2011",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-comics",
-     "name": "ビッグコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 6,
-     "works": [
-      "w00079",
-      "w00282",
-      "w00302",
-      "w01792",
-      "w01340",
-      "w02220"
-     ],
-     "spellings": [
-      {
-       "raw": "ビッグコミックス",
-       "rows": 6,
-       "years": [
-        "2018",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ura-shonen-sunday-comics",
-     "name": "裏少年サンデーコミックス",
-     "parent": "少年サンデーコミックス",
-     "resolved": true,
-     "rows": 5,
-     "works": [
-      "w00522",
-      "w00044",
-      "w01349",
-      "w01311",
-      "w01288"
-     ],
-     "spellings": [
-      {
-       "raw": "裏少年サンデーコミックス",
-       "rows": 5,
-       "years": [
-        "2014",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sunday-webry-shonen-sunday-comics",
-     "name": "サンデーうぇぶり少年サンデーコミックス",
-     "parent": "少年サンデーコミックス",
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00102",
-      "w00981",
-      "w00823"
-     ],
-     "spellings": [
-      {
-       "raw": "サンデーうぇぶり少年サンデーコミックス",
-       "rows": 4,
-       "years": [
-        "2018",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "manga-one-comics",
-     "name": "マンガワンコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00313",
-      "w02200",
-      "w02100",
-      "w02225"
-     ],
-     "spellings": [
-      {
-       "raw": "マンガワンコミックス",
-       "rows": 4,
-       "years": [
-        "2023",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ciao-comics",
-     "name": "ちゃおコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 3,
-     "works": [
-      "w01864",
-      "w02117",
-      "w02226"
-     ],
-     "spellings": [
-      {
-       "raw": "ちゃおコミックス",
-       "rows": 3,
-       "years": [
-        "2020",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "やわらかスピリッツ",
-     "parent": null,
-     "resolved": false,
-     "rows": 2,
-     "works": [
-      "w01352"
-     ],
-     "spellings": [
-      {
-       "raw": "やわらかスピリッツ",
-       "rows": 2,
-       "years": [
-        "2018",
-        "2018"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "gessan-shonen-sunday-comics-special",
-     "name": "ゲッサン少年サンデーコミックススペシャル",
-     "parent": "少年サンデーコミックス",
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00980",
-      "w01478"
-     ],
-     "spellings": [
-      {
-       "raw": "ゲッサン少年サンデーコミックススペシャル",
-       "rows": 2,
-       "years": [
-        "2021",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "sunday-webry-comics",
-     "name": "サンデーうぇぶりコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w03101",
-      "w03361"
-     ],
-     "spellings": [
-      {
-       "raw": "サンデーうぇぶりコミックス",
-       "rows": 2,
-       "years": [
-        "2026",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "スピリッツ女子部",
-     "parent": null,
-     "resolved": false,
-     "rows": 2,
-     "works": [
-      "w02026",
-      "w02052"
-     ],
-     "spellings": [
-      {
-       "raw": "スピリッツ女子部",
-       "rows": 2,
-       "years": [
-        "2022",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-spirits-comics",
-     "name": "ビッグスピリッツコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w01352",
-      "w01317"
-     ],
-     "spellings": [
-      {
-       "raw": "Big Spirits Comics",
-       "rows": 1,
-       "years": [
-        "2018",
-        "2018"
-       ]
-      },
-      {
-       "raw": "ビッグスピリッツコミックス",
-       "rows": 1,
-       "years": [
-        "2016",
-        "2016"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-comics-special-hibana",
-     "name": "BIG COMICS SPECIALヒバナ",
-     "parent": "ビッグコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01292"
-     ],
-     "spellings": [
-      {
-       "raw": "BIG COMICS SPECIALヒバナ",
-       "rows": 1,
-       "years": [
-        "2015",
-        "2015"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ciao-deluxe",
-     "name": "ちゃおデラックス",
-     "parent": "ちゃおコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01604"
-     ],
-     "spellings": [
-      {
-       "raw": "ちゃおデラックス",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "ciao-plus-comics",
-     "name": "ちゃおプラスコミックス",
-     "parent": "ちゃおコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00033"
-     ],
-     "spellings": [
-      {
-       "raw": "ちゃおプラスコミックス",
-       "rows": 1,
-       "years": [
-        "2025",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "corocoro-comics-special",
-     "name": "コロコロコミックススペシャル",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00021"
-     ],
-     "spellings": [
-      {
-       "raw": "コロコロコミックススペシャル",
-       "rows": 1,
-       "years": [
-        "2024",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "digicolle",
-     "name": "デジコレ",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w02003"
-     ],
-     "spellings": [
-      {
-       "raw": "デジコレ",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "digicolle-macaron",
-     "name": "デジコレ　マカロン",
-     "parent": "デジコレ",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01861"
-     ],
-     "spellings": [
-      {
-       "raw": "デジコレ　マカロン",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-spirits-comics-special",
-     "name": "ビッグスピリッツコミックススペシャル",
-     "parent": "ビッグスピリッツコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01247"
-     ],
-     "spellings": [
-      {
-       "raw": "ビッグスピリッツコミックススペシャル",
-       "rows": 1,
-       "years": [
-        "2014",
-        "2014"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "マンガワン女子部",
-     "parent": null,
-     "resolved": false,
-     "rows": 1,
-     "works": [
-      "w01761"
-     ],
-     "spellings": [
-      {
-       "raw": "マンガワン女子部",
-       "rows": 1,
-       "years": [
-        "2020",
-        "2020"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "yoru-sunday-shonen-sunday-comics",
-     "name": "夜サンデー少年サンデーコミックス",
-     "parent": "少年サンデーコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00697"
-     ],
-     "spellings": [
-      {
-       "raw": "夜サンデー少年サンデーコミックス",
-       "rows": 1,
-       "years": [
-        "2022",
-        "2022"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "shonen-sunday-comics",
-     "name": "少年サンデーコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00918"
-     ],
-     "spellings": [
-      {
-       "raw": "少年サンデーコミックス",
-       "rows": 1,
-       "years": [
-        "2021",
-        "2021"
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "裏サンデー女子部",
-     "parent": null,
-     "resolved": false,
-     "rows": 1,
-     "works": [
-      "w00522"
-     ],
-     "spellings": [
-      {
-       "raw": "裏サンデー女子部",
-       "rows": 1,
-       "years": [
-        "2019",
-        "2019"
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "h00040": {
    "id": "h00040",
    "name": "ナンバーナイン",
@@ -6893,358 +7360,6 @@
     }
    ]
   },
-  "h00009": {
-   "id": "h00009",
-   "name": "集英社",
-   "rows": 27,
-   "works": [
-    "w00029",
-    "w00072",
-    "w00051",
-    "w00158",
-    "w00716",
-    "w00157",
-    "w00188",
-    "w00192",
-    "w03221",
-    "w00378",
-    "w00392",
-    "w00404",
-    "w00526",
-    "w00633",
-    "w00544",
-    "w00909",
-    "w00731",
-    "w00736",
-    "w00790",
-    "w00946",
-    "w00982",
-    "w01700",
-    "w03558",
-    "w01433"
-   ],
-   "seats": [
-    "publisher",
-    "distributor"
-   ],
-   "lines": [
-    {
-     "id": "young-jump-comics",
-     "name": "ヤングジャンプコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 6,
-     "works": [
-      "w00051",
-      "w00157",
-      "w03221",
-      "w00378",
-      "w00392",
-      "w00790"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングジャンプコミックス",
-       "rows": 5,
-       "years": [
-        "2017",
-        "2026"
-       ]
-      },
-      {
-       "raw": "ヤングジャンプ・コミックス",
-       "rows": 1,
-       "years": [
-        "2012",
-        "2012"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-jump-comics-ultra",
-     "name": "ヤングジャンプコミックス・ウルトラ",
-     "parent": "ヤングジャンプコミックス",
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00716",
-      "w00633",
-      "w00909",
-      "w00946"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングジャンプコミックス・ウルトラ",
-       "rows": 4,
-       "years": [
-        "2022",
-        "2025"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "jump-comics",
-     "name": "ジャンプコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 3,
-     "works": [
-      "w00029",
-      "w00404",
-      "w00544"
-     ],
-     "spellings": [
-      {
-       "raw": "ジャンプコミックス",
-       "rows": 3,
-       "years": [
-        "2024",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "jump-comics-plus",
-     "name": "JUMP COMICS+",
-     "parent": "ジャンプコミックス",
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00736"
-     ],
-     "spellings": [
-      {
-       "raw": "JUMP COMICS+",
-       "rows": 2,
-       "years": [
-        "2023",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "margaret-comics",
-     "name": "マーガレットコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00072",
-      "w01433"
-     ],
-     "spellings": [
-      {
-       "raw": "マーガレットコミックス",
-       "rows": 2,
-       "years": [
-        "2023",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "margaret-comics-digital",
-     "name": "マーガレットコミックスDIGITAL",
-     "parent": "マーガレットコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w03558"
-     ],
-     "spellings": [
-      {
-       "raw": "マーガレットコミックスDIGITAL",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-jump-comics-digital",
-     "name": "ヤングジャンプコミックスDIGITAL",
-     "parent": "ヤングジャンプコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01700"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングジャンプコミックスDIGITAL",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-jump-comics-gj",
-     "name": "ヤングジャンプコミックスGJ",
-     "parent": "ヤングジャンプコミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00982"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングジャンプコミックスGJ",
-       "rows": 1,
-       "years": [
-        "2019",
-        "2019"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00005": {
-   "id": "h00005",
-   "name": "キルタイムコミュニケーション",
-   "rows": 20,
-   "works": [
-    "w00114",
-    "w01987",
-    "w00009",
-    "w00254",
-    "w00008",
-    "w03262",
-    "w00315",
-    "w00185",
-    "w00382",
-    "w00387",
-    "w00421",
-    "w00425",
-    "w00673",
-    "w00985",
-    "w03530",
-    "w01976",
-    "w02076",
-    "w02102",
-    "w02153",
-    "w02470"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "valkyrie-comics",
-     "name": "ヴァルキリーコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 11,
-     "works": [
-      "w00114",
-      "w01987",
-      "w00009",
-      "w00254",
-      "w03262",
-      "w00185",
-      "w00382",
-      "w03530",
-      "w01976",
-      "w02102",
-      "w02153"
-     ],
-     "spellings": [
-      {
-       "raw": "ヴァルキリーコミックス",
-       "rows": 11,
-       "years": [
-        "2020",
-        "2023"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "shiny-comics",
-     "name": "シャイニーコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00008",
-      "w00673",
-      "w02076",
-      "w02470"
-     ],
-     "spellings": [
-      {
-       "raw": "シャイニーコミックス",
-       "rows": 3,
-       "years": [
-        "2025",
-        "2025"
-       ]
-      },
-      {
-       "raw": "コミックシャイニー",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-unreal-comics",
-     "name": "ヤングアンリアルコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 4,
-     "works": [
-      "w00387",
-      "w00421",
-      "w00425",
-      "w00985"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングアンリアルコミックス",
-       "rows": 4,
-       "years": [
-        "2018",
-        "2024"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "brise-comics",
-     "name": "ブリーゼコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00315"
-     ],
-     "spellings": [
-      {
-       "raw": "ブリーゼコミックス",
-       "rows": 1,
-       "years": [
-        "2026",
-        "2026"
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "h00062": {
    "id": "h00062",
    "name": "メディアファクトリー",
@@ -7477,72 +7592,6 @@
     }
    ]
   },
-  "h00014": {
-   "id": "h00014",
-   "name": "文藝春秋",
-   "rows": 1,
-   "works": [
-    "w00106"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "seasons-fantasy",
-     "name": "Seasons Fantasy",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00106"
-     ],
-     "spellings": [
-      {
-       "raw": "Seasons Fantasy",
-       "rows": 1,
-       "years": [
-        "2025",
-        "2025"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00011": {
-   "id": "h00011",
-   "name": "アース・スターエンターテイメント",
-   "rows": 1,
-   "works": [
-    "w00043"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "earth-star-comics",
-     "name": "EARTH STAR COMICS",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00043"
-     ],
-     "spellings": [
-      {
-       "raw": "EARTH STAR COMICS",
-       "rows": 1,
-       "years": [
-        "2025",
-        "2025"
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "h00039": {
    "id": "h00039",
    "name": "とりからの巣",
@@ -7572,55 +7621,6 @@
        "years": [
         null,
         null
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00019": {
-   "id": "h00019",
-   "name": "ホーム社",
-   "rows": 7,
-   "works": [
-    "w00158",
-    "w00188",
-    "w00192",
-    "w00526",
-    "w00731"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "ogyaa",
-     "name": "オギャー!!",
-     "parent": "集英社ホームコミックス",
-     "resolved": true,
-     "rows": 7,
-     "works": [
-      "w00158",
-      "w00188",
-      "w00192",
-      "w00526",
-      "w00731"
-     ],
-     "spellings": [
-      {
-       "raw": "オギャー!!",
-       "rows": 4,
-       "years": [
-        "2022",
-        "2023"
-       ]
-      },
-      {
-       "raw": "集英社ホームコミックス. オギャー!!",
-       "rows": 3,
-       "years": [
-        "2023",
-        "2026"
        ]
       }
      ]
