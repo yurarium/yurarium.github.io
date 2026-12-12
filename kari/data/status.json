@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-11T23:56:19+00:00",
+ "generated": "2026-12-12T06:45:56+00:00",
  "since_last": {
-  "at": "2026-12-11T19:59:59+00:00",
+  "at": "2026-12-11T23:56:19+00:00",
   "statistics": {}
  },
  "means": {
@@ -25,16 +25,16 @@
  },
  "last_run": {
   "at": "2026-12-12",
-  "releases": 1215,
+  "releases": 1217,
   "works": 2779,
   "platforms": 19,
   "series_rows": 3374,
-  "assembled": 3379,
-  "awaiting_identifier": 5,
+  "assembled": 3380,
+  "awaiting_identifier": 6,
   "identification": {
    "discovery-candidate": 881,
    "known-work-match": 40,
-   "platform-genre": 294
+   "platform-genre": 296
   },
   "collapsed": {
    "duplicate_chapters": 319,
@@ -544,8 +544,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 140,
-    "value": 140,
+    "budget": 132,
+    "value": 132,
     "measure": "arrival"
    },
    {
@@ -866,8 +866,8 @@
    {
     "name": "updates naming a work we do not hold",
     "means": "release rows whose work has no record, so the row links to the platform and nowhere else and the work cannot be browsed, searched or classified. Coverage stated as a deficit, because there is no floor to hold it up: it falls as the works are judged against DEFINITIONS §2 and given records, and it reaches zero, since every row counted here names a work to decide about. A rise means a discovery pass has started reporting updates for works no capture covers. Rulings already made are in data/queue/unheld-works.yaml and reduce nothing.",
-    "budget": 3,
-    "value": 3,
+    "budget": 7,
+    "value": 7,
     "measure": "arrival"
    },
    {
@@ -982,7 +982,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 123,
+    "consecutive": 124,
     "failing_since": "2026-10-16",
     "days": 57,
     "last_ok": null,
@@ -992,7 +992,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 123,
+    "consecutive": 124,
     "failing_since": "2026-10-16",
     "days": 57,
     "last_ok": null,
@@ -1002,7 +1002,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 123,
+    "consecutive": 124,
     "failing_since": "2026-10-16",
     "days": 57,
     "last_ok": null,
@@ -1012,7 +1012,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 71,
+    "consecutive": 72,
     "failing_since": "2026-11-09",
     "days": 33,
     "last_ok": null,
@@ -1157,14 +1157,14 @@
   {
    "source": "kadokomi",
    "files": 5,
-   "works": 1045,
-   "rows": 8046,
+   "works": 1046,
+   "rows": 8048,
    "retrieved": "2026-12-12",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7335,
-   "well_formed": 7021,
+   "checked_rows": 7337,
+   "well_formed": 7023,
    "malformed": 314,
    "drop": null
   },
@@ -1273,7 +1273,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 256,
-    "kana titles with no stated division": 140,
+    "kana titles with no stated division": 132,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
@@ -1319,7 +1319,7 @@
     "shelf admissions a reader cannot follow": 5,
     "scraped counters in chapter names": 0,
     "announced works the corpus does not hold": 0,
-    "updates naming a work we do not hold": 3,
+    "updates naming a work we do not hold": 7,
     "works whose first publication country is unattested": 2776,
     "scope questions left open": 2,
     "targets a capture wrote no row for": 7,
