@@ -1,6 +1,189 @@
 {
  "releases": [
   {
+   "id": "kadokomi:KC_0217550000200011_E",
+   "work": "朝食は8時のカフェで",
+   "ep": "第1話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-12",
+   "seen": "2026-12-14",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic-walker.com/detail/KC_021755_S/episodes/KC_0217550000200011_E",
+   "series_url": "https://comic-walker.com/detail/KC_021755_S",
+   "author": "真くん",
+   "plat": "kadokomi",
+   "plat_name": "カドコミ",
+   "ident": "platform-genre",
+   "free_from": null,
+   "discovered_on": "2026-12-14",
+   "late_discovered": true,
+   "access_modes": [
+    "free"
+   ],
+   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-series",
+   "kind_basis": "episode numbered 1",
+   "kind_inferred": true,
+   "preferred": "カドコミ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-14",
+   "wid": "w03585",
+   "work_en": {
+    "reading": "チョウショク ワ 8 ジ ノ カフェデ",
+    "ruby": [
+     [
+      "朝食",
+      "ちょうしょく"
+     ],
+     [
+      "は8",
+      null
+     ],
+     [
+      "時",
+      "じ"
+     ],
+     [
+      "のカフェで",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Chōshoku wa 8-ji no Kafede",
+     "double": "Choushoku wa 8-ji no Kafede",
+     "plain": "Choshoku wa 8-ji no Kafede"
+    },
+    "en": "Breakfast at the 8 O'Clock Cafe",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Breakfast at the 8 O'Clock Cafe"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "シンクン",
+    "ruby": [
+     [
+      "真",
+      "しん"
+     ],
+     [
+      "くん",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Shinkun",
+     "double": "Shinkun",
+     "plain": "Shinkun"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "national-library",
+     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033517222",
+     "kind": "national-library",
+     "reviewed": "2026-08-04"
+    },
+    "id": "c00008"
+   }
+  },
+  {
+   "id": "manga-park:https://manga-park.com/title/98459:第6話③",
+   "work": "私のブルーガーネット",
+   "ep": "第6話③",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-14",
+   "seen": "2026-12-14",
+   "basis": "heuristic",
+   "conf": "low",
+   "why": "date matched as a pattern in the page, not stated by the platform",
+   "moved": "",
+   "url": "https://manga-park.com/title/98459",
+   "author": "秋山はる",
+   "author_basis": "carried from another record of the same work",
+   "plat": "manga-park-com",
+   "plat_name": "マンガPark",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [],
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 6",
+   "kind_inferred": true,
+   "preferred": "マンガPark",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-14",
+   "wid": "w00360",
+   "work_en": {
+    "reading": "ワタシ ノ ブルーガーネット",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "のブルーガーネット",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Burūgānetto",
+     "double": "Watashi no Buruugaanetto",
+     "plain": "Watashi no Buruganetto"
+    },
+    "en": "My Blue Garnet",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "My Blue Garnet"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "アキヤマ ハル",
+    "ruby": [
+     [
+      "秋山",
+      "あきやま"
+     ],
+     [
+      "はる",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Akiyama Haru",
+     "double": "Akiyama Haru",
+     "plain": "Akiyama Haru"
+    },
+    "en": "Haru Akiyama",
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "openBD",
+     "kind": "publisher-jp",
+     "reviewed": "2026-08-06",
+     "isbn": "9784063106329"
+    },
+    "id": "c00483"
+   }
+  },
+  {
    "id": "comicfuz:82237",
    "work": "君が一等星に光るまで",
    "ep": "episode11（1）",
@@ -8,7 +191,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -115,7 +298,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -216,7 +399,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -299,7 +482,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -416,7 +599,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -526,7 +709,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -596,6 +779,105 @@
    }
   },
   {
+   "id": "pixivcomic:https://comic.pixiv.net/works/13903:第3話（2）",
+   "work": "この関西人がウザすぎる!!〜なにわギャルとイケズ京男に振り回されています〜",
+   "ep": "第3話（2）",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-13",
+   "seen": "2026-12-14",
+   "basis": "rendered",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic.pixiv.net/works/13903",
+   "author": "ささみりせ",
+   "plat": "pixivcomic",
+   "plat_name": "pixivコミック",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 3",
+   "kind_inferred": true,
+   "preferred": "pixivコミック",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-13",
+   "wid": "w02346",
+   "work_en": {
+    "reading": "コノ カンサイジン ガ ウザ スギル!! 〜 ナニワ ギャル ト イケズ キョウ オトコ ニ フリマワサレテ イマス 〜",
+    "ruby": [
+     [
+      "この",
+      null
+     ],
+     [
+      "関西人",
+      "かんさいじん"
+     ],
+     [
+      "がウザすぎる!!〜なにわギャルとイケズ",
+      null
+     ],
+     [
+      "京男",
+      "きょうおとこ"
+     ],
+     [
+      "に",
+      null
+     ],
+     [
+      "振",
+      "ふ"
+     ],
+     [
+      "り",
+      null
+     ],
+     [
+      "回",
+      "まわ"
+     ],
+     [
+      "されています〜",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Kono Kansaijin ga Uza Sugiru!! ~ Naniwa Gyaru to Ikezu Kyō Otoko ni Furimawasarete Imasu ~",
+     "double": "Kono Kansaijin ga Uza Sugiru!! ~ Naniwa Gyaru to Ikezu Kyou Otoko ni Furimawasarete Imasu ~",
+     "plain": "Kono Kansaijin ga Uza Sugiru!! ~ Naniwa Gyaru to Ikezu Kyo Otoko ni Furimawasarete Imasu ~"
+    },
+    "en": "These Kansai People Are Too Much!!: Run Ragged by a Naniwa Gyaru and a Sly Kyoto Boy",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "These Kansai People Are Too Much!!: Run Ragged by a Naniwa Gyaru and a Sly Kyoto Boy"
+    },
+    "reading_basis": "researched"
+   },
+   "author_en": {
+    "reading": "ササミリセ",
+    "romaji": {
+     "macron": "Sasamirise",
+     "double": "Sasamirise",
+     "plain": "Sasamirise"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "surface",
+    "id": "c01965"
+   }
+  },
+  {
    "id": "manga-park:https://manga-park.com/title/67724:第47話①",
    "work": "ロックは淑女の嗜みでして",
    "ep": "第47話①",
@@ -603,7 +885,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-13",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "heuristic",
    "conf": "low",
    "why": "date matched as a pattern in the page, not stated by the platform",
@@ -709,7 +991,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -803,7 +1085,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -871,7 +1153,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -945,6 +1227,150 @@
    }
   },
   {
+   "id": "kadokomi:KC_0216690000300011_E",
+   "work": "私の彼女はボディビルダー",
+   "ep": "第2話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-12",
+   "seen": "2026-12-14",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic-walker.com/detail/KC_021669_S/episodes/KC_0216690000300011_E",
+   "series_url": "https://comic-walker.com/detail/KC_021669_S",
+   "author": "sono.N",
+   "plat": "kadokomi",
+   "plat_name": "カドコミ",
+   "ident": "platform-genre",
+   "free_from": null,
+   "access_modes": [
+    "free"
+   ],
+   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 2",
+   "kind_inferred": true,
+   "preferred": "カドコミ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-12",
+   "work_en": {
+    "reading": "ワタシ ノ カノジョ ワ ボディ ビルダー",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "彼女",
+      "かのじょ"
+     ],
+     [
+      "はボディビルダー",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Kanojo wa Bodi Birudā",
+     "double": "Watashi no Kanojo wa Bodi Birudaa",
+     "plain": "Watashi no Kanojo wa Bodi Biruda"
+    },
+    "en": "My Girlfriend Is a Bodybuilder",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "My Girlfriend Is a Bodybuilder"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "en": "sono.N",
+    "basis": "stated",
+    "unverified": true,
+    "id": "c00346"
+   }
+  },
+  {
+   "id": "kadokomi:KC_0216690000200011_E",
+   "work": "私の彼女はボディビルダー",
+   "ep": "第1話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-12",
+   "seen": "2026-12-14",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic-walker.com/detail/KC_021669_S/episodes/KC_0216690000200011_E",
+   "series_url": "https://comic-walker.com/detail/KC_021669_S",
+   "author": "sono.N",
+   "plat": "kadokomi",
+   "plat_name": "カドコミ",
+   "ident": "platform-genre",
+   "free_from": null,
+   "access_modes": [
+    "free"
+   ],
+   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-series",
+   "kind_basis": "episode numbered 1",
+   "kind_inferred": true,
+   "preferred": "カドコミ",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-12-12",
+   "work_en": {
+    "reading": "ワタシ ノ カノジョ ワ ボディ ビルダー",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "彼女",
+      "かのじょ"
+     ],
+     [
+      "はボディビルダー",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Kanojo wa Bodi Birudā",
+     "double": "Watashi no Kanojo wa Bodi Birudaa",
+     "plain": "Watashi no Kanojo wa Bodi Biruda"
+    },
+    "en": "My Girlfriend Is a Bodybuilder",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "My Girlfriend Is a Bodybuilder"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "en": "sono.N",
+    "basis": "stated",
+    "unverified": true,
+    "id": "c00346"
+   }
+  },
+  {
    "id": "kadokomi:KC_0216990000400021_E",
    "work": "けもみみ巫女の異世界神社再興記 神様がくれた奇跡の力のせいで祀られすぎて困ってます。",
    "ep": "第3話②",
@@ -952,7 +1378,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1112,7 +1538,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1235,7 +1661,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1336,7 +1762,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1423,150 +1849,6 @@
    }
   },
   {
-   "id": "kadokomi:KC_0216690000300011_E",
-   "work": "私の彼女はボディビルダー",
-   "ep": "第2話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-12-12",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-walker.com/detail/KC_021669_S/episodes/KC_0216690000300011_E",
-   "series_url": "https://comic-walker.com/detail/KC_021669_S",
-   "author": "sono.N",
-   "plat": "kadokomi",
-   "plat_name": "カドコミ",
-   "ident": "platform-genre",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 2",
-   "kind_inferred": true,
-   "preferred": "カドコミ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-12-12",
-   "work_en": {
-    "reading": "ワタシ ノ カノジョ ワ ボディ ビルダー",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "はボディビルダー",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Kanojo wa Bodi Birudā",
-     "double": "Watashi no Kanojo wa Bodi Birudaa",
-     "plain": "Watashi no Kanojo wa Bodi Biruda"
-    },
-    "en": "My Girlfriend Is a Bodybuilder",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "My Girlfriend Is a Bodybuilder"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "en": "sono.N",
-    "basis": "stated",
-    "unverified": true,
-    "id": "c00346"
-   }
-  },
-  {
-   "id": "kadokomi:KC_0216690000200011_E",
-   "work": "私の彼女はボディビルダー",
-   "ep": "第1話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-12-12",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-walker.com/detail/KC_021669_S/episodes/KC_0216690000200011_E",
-   "series_url": "https://comic-walker.com/detail/KC_021669_S",
-   "author": "sono.N",
-   "plat": "kadokomi",
-   "plat_name": "カドコミ",
-   "ident": "platform-genre",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-series",
-   "kind_basis": "episode numbered 1",
-   "kind_inferred": true,
-   "preferred": "カドコミ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-12-12",
-   "work_en": {
-    "reading": "ワタシ ノ カノジョ ワ ボディ ビルダー",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "彼女",
-      "かのじょ"
-     ],
-     [
-      "はボディビルダー",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Kanojo wa Bodi Birudā",
-     "double": "Watashi no Kanojo wa Bodi Birudaa",
-     "plain": "Watashi no Kanojo wa Bodi Biruda"
-    },
-    "en": "My Girlfriend Is a Bodybuilder",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "My Girlfriend Is a Bodybuilder"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "en": "sono.N",
-    "basis": "stated",
-    "unverified": true,
-    "id": "c00346"
-   }
-  },
-  {
    "id": "championcross:https://championcross.jp/episodes/c588f534a4870/:第29.5話　アンタあの娘のなんなのさ",
    "work": "阿佐ヶ谷サキュバス同人物語",
    "ep": "第29.5話　アンタあの娘のなんなのさ",
@@ -1574,7 +1856,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1675,7 +1957,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -1791,7 +2073,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -1881,7 +2163,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -1974,7 +2256,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -2040,7 +2322,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -2120,7 +2402,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -2220,7 +2502,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -2287,7 +2569,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -2390,7 +2672,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -2483,7 +2765,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-12",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -3111,7 +3393,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3187,7 +3469,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3254,7 +3536,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3346,7 +3628,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3446,7 +3728,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3521,7 +3803,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3587,7 +3869,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3701,7 +3983,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3804,7 +4086,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3907,7 +4189,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -3983,7 +4265,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4076,7 +4358,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4178,7 +4460,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4319,7 +4601,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4431,7 +4713,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4530,7 +4812,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-11",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -4636,7 +4918,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -4874,7 +5156,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -4947,7 +5229,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5034,7 +5316,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5102,7 +5384,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5222,7 +5504,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5308,7 +5590,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5429,7 +5711,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5515,7 +5797,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5595,7 +5877,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -5722,7 +6004,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -5839,7 +6121,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -5927,7 +6209,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -5989,7 +6271,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6097,7 +6379,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -6162,7 +6444,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -6242,7 +6524,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-10",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -6340,7 +6622,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-10-27",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6550,7 +6832,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6651,7 +6933,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6756,7 +7038,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6851,7 +7133,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -6946,7 +7228,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -7041,7 +7323,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -7125,7 +7407,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -7203,7 +7485,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -7296,7 +7578,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -7382,7 +7664,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7463,7 +7745,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7536,7 +7818,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7598,7 +7880,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7660,7 +7942,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7721,7 +8003,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7801,7 +8083,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7888,7 +8170,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -7960,7 +8242,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -8032,7 +8314,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8205,7 +8487,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-09",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8468,7 +8750,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8552,7 +8834,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8619,7 +8901,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8747,7 +9029,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8840,7 +9122,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -8958,7 +9240,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -9039,7 +9321,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9125,7 +9407,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9275,7 +9557,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9386,7 +9668,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9486,7 +9768,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9615,7 +9897,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -9685,7 +9967,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -9761,7 +10043,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -9847,7 +10129,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -9922,7 +10204,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -9997,7 +10279,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -10097,7 +10379,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-08",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -10381,7 +10663,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-07",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -10481,7 +10763,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-07",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -10562,7 +10844,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-07",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -10642,7 +10924,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-07",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -10737,7 +11019,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-07",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "heuristic",
    "conf": "low",
    "why": "date matched as a pattern in the page, not stated by the platform",
@@ -10823,7 +11105,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-11-24",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -10906,7 +11188,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -11007,7 +11289,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -11090,7 +11372,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -11174,7 +11456,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -11291,7 +11573,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -11368,7 +11650,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -11467,7 +11749,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -11566,7 +11848,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "heuristic",
    "conf": "low",
    "why": "date matched as a pattern in the page, not stated by the platform",
@@ -11682,7 +11964,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-06",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "heuristic",
    "conf": "low",
    "why": "date matched as a pattern in the page, not stated by the platform",
@@ -11988,7 +12270,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12077,7 +12359,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12159,7 +12441,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12230,7 +12512,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12390,7 +12672,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12513,7 +12795,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12600,7 +12882,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12694,7 +12976,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -12788,7 +13070,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -12867,7 +13149,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -12957,7 +13239,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -13023,7 +13305,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -13089,7 +13371,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -13187,7 +13469,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -13254,7 +13536,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-05",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -14008,7 +14290,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14084,7 +14366,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14184,7 +14466,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14319,7 +14601,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14392,7 +14674,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14458,7 +14740,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14563,7 +14845,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14644,7 +14926,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14763,7 +15045,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14881,7 +15163,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -14993,7 +15275,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -15097,7 +15379,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -15268,7 +15550,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -15409,7 +15691,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -15494,7 +15776,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -15595,7 +15877,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-04",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -15840,7 +16122,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -15913,7 +16195,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -15981,7 +16263,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16074,7 +16356,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16181,7 +16463,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16261,7 +16543,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -16349,7 +16631,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16450,7 +16732,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -16505,6 +16787,122 @@
    }
   },
   {
+   "id": "pixivcomic:https://comic.pixiv.net/works/10005:第55話",
+   "work": "酒と鬼は二合まで",
+   "ep": "第55話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-12-03",
+   "seen": "2026-12-14",
+   "basis": "rendered",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic.pixiv.net/works/10005",
+   "author": "原作：羽柴実里 作画：zinbei",
+   "plat": "pixivcomic",
+   "plat_name": "pixivコミック",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 55",
+   "kind_inferred": true,
+   "preferred": "pixivコミック",
+   "also_on": [
+    "ニコニコ漫画"
+   ],
+   "is_preferred": true,
+   "feed_date": "2026-12-03",
+   "wid": "w00175",
+   "work_en": {
+    "reading": "サケ ト オンナ ワ ニ ゴウ マデ",
+    "ruby": [
+     [
+      "酒",
+      "さけ"
+     ],
+     [
+      "と",
+      null
+     ],
+     [
+      "鬼",
+      "おんな"
+     ],
+     [
+      "は",
+      null
+     ],
+     [
+      "二合",
+      "にごう"
+     ],
+     [
+      "まで",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Sake to Onna wa ni Gō made",
+     "double": "Sake to Onna wa ni Gou made",
+     "plain": "Sake to Onna wa ni Go made"
+    },
+    "en": "Alcohol and Ogre-Girls",
+    "basis": "official-jp",
+    "en_forms": {
+     "official-jp": "Alcohol and Ogre-Girls",
+     "translated": "Sake and the Demon, Two Cups at Most"
+    },
+    "reading_basis": "researched",
+    "en_cite": {
+     "source": "小学館",
+     "url": "https://yawaspi.com/alcoholandogre-girls/",
+     "kind": "publisher-jp",
+     "reviewed": "2026-11-11"
+    }
+   },
+   "author_en": {
+    "reading": "ハシバ ミサト, zinbei",
+    "ruby": [
+     [
+      "原作：",
+      null
+     ],
+     [
+      "羽柴",
+      "はしば"
+     ],
+     [
+      "実里",
+      "みさと"
+     ],
+     [
+      " 作画：",
+      null
+     ],
+     [
+      "zinbei",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Hashiba Misato, zinbei",
+     "double": "Hashiba Misato, zinbei",
+     "plain": "Hashiba Misato, zinbei"
+    },
+    "reading_basis": "stated",
+    "basis": "romaji"
+   }
+  },
+  {
    "id": "takecomic:https://takecomic.jp/series/86a4f1e41d627:16話",
    "work": "シュナイダーラリー",
    "ep": "16話",
@@ -16512,7 +16910,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16601,7 +16999,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -16677,125 +17075,6 @@
    }
   },
   {
-   "id": "nicovideo:66651:2026-12-03",
-   "work": "酒と鬼は二合まで",
-   "ep": "第55話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-12-03",
-   "seen": "2026-12-13",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "work-level update date stated by the platform; chapter not identified",
-   "moved": "",
-   "url": "https://manga.nicovideo.jp/watch/mg1183170",
-   "author": "原作：羽柴実里 作画：zinbei",
-   "plat": "nicovideo",
-   "plat_name": "ニコニコ漫画",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 55",
-   "kind_inferred": true,
-   "preferred": "ニコニコ漫画",
-   "also_on": [],
-   "is_preferred": true,
-   "episode_count": 5,
-   "free_episodes": 5,
-   "started": "2023-12-07",
-   "work_level": true,
-   "syndicated": true,
-   "origin_note": "carried on ニコニコ漫画; originates on ビッコミ, which is where it should be read",
-   "channel": null,
-   "feed_date": "2026-12-03",
-   "wid": "w00175",
-   "work_en": {
-    "reading": "サケ ト オンナ ワ ニ ゴウ マデ",
-    "ruby": [
-     [
-      "酒",
-      "さけ"
-     ],
-     [
-      "と",
-      null
-     ],
-     [
-      "鬼",
-      "おんな"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "二合",
-      "にごう"
-     ],
-     [
-      "まで",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Sake to Onna wa ni Gō made",
-     "double": "Sake to Onna wa ni Gou made",
-     "plain": "Sake to Onna wa ni Go made"
-    },
-    "en": "Alcohol and Ogre-Girls",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "Alcohol and Ogre-Girls",
-     "translated": "Sake and the Demon, Two Cups at Most"
-    },
-    "reading_basis": "researched",
-    "en_cite": {
-     "source": "小学館",
-     "url": "https://yawaspi.com/alcoholandogre-girls/",
-     "kind": "publisher-jp",
-     "reviewed": "2026-11-11"
-    }
-   },
-   "author_en": {
-    "reading": "ハシバ ミサト, zinbei",
-    "ruby": [
-     [
-      "原作：",
-      null
-     ],
-     [
-      "羽柴",
-      "はしば"
-     ],
-     [
-      "実里",
-      "みさと"
-     ],
-     [
-      " 作画：",
-      null
-     ],
-     [
-      "zinbei",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Hashiba Misato, zinbei",
-     "double": "Hashiba Misato, zinbei",
-     "plain": "Hashiba Misato, zinbei"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
-   }
-  },
-  {
    "id": "nicovideo:78560:2026-12-03",
    "work": "スチームドリーム",
    "ep": "第7話②",
@@ -16803,7 +17082,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-03",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -16883,7 +17162,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-11-14",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "rendered",
    "conf": "reported",
    "why": "",
@@ -16976,7 +17255,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-11-30",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -17228,7 +17507,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17301,7 +17580,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17386,7 +17665,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17531,7 +17810,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17615,7 +17894,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17699,7 +17978,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17795,7 +18074,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -17888,7 +18167,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -17969,7 +18248,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -18031,7 +18310,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -18204,7 +18483,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -18284,7 +18563,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -18434,7 +18713,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-02",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -18821,7 +19100,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -18922,7 +19201,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19051,7 +19330,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19127,7 +19406,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19182,6 +19461,7 @@
      "double": "Futari no Kyori no Hakarikata",
      "plain": "Futari no Kyori no Hakarikata"
     },
+    "translation_refused": "Our own rendering, which stood here until the series art was read, was this same English: ふたり is the two of them and 測りかた the way of measuring. Ours would repeat the work's own title word for word.",
     "en": "How to Measure the Distance between Us",
     "basis": "official-jp",
     "en_forms": {
@@ -19232,7 +19512,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19337,7 +19617,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19440,7 +19720,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19543,7 +19823,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19646,7 +19926,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19738,7 +20018,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19850,7 +20130,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "bootstrap",
    "conf": "reported",
    "why": "",
@@ -19942,7 +20222,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -20048,7 +20328,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -20135,7 +20415,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "platform-stated",
    "conf": "reported",
    "why": "",
@@ -20241,7 +20521,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20318,7 +20598,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20384,7 +20664,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20500,7 +20780,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20612,7 +20892,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20683,7 +20963,7 @@
    "adv": true,
    "web": "serialised",
    "pub": "2026-12-01",
-   "seen": "2026-12-13",
+   "seen": "2026-12-14",
    "basis": "observed",
    "conf": "reported",
    "why": "work-level update date stated by the platform; chapter not identified",
@@ -20745,829 +21025,10 @@
     "reading_basis": "surface",
     "id": "c00643"
    }
-  },
-  {
-   "id": "tonarino_yj:episode:12207421984454510603",
-   "work": "高嶺の花たれ 秘河白蓮",
-   "ep": "[特別読切] 高嶺の花たれ 秘河白蓮",
-   "type": "oneshot",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-25",
-   "seen": "2026-11-30",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://tonarinoyj.jp/episode/12207421984454510603",
-   "author": "せうゆプリン",
-   "plat": "tonarinoyj",
-   "plat_name": "となりのヤングジャンプ",
-   "ident": "discovery-candidate",
-   "free_from": "2026-11-25T03:00:00Z",
-   "discovered_on": "2026-11-30",
-   "late_discovered": true,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "oneshot",
-   "kind_basis": "a one-shot, complete in one instalment",
-   "preferred": "となりのヤングジャンプ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w03571",
-   "work_en": {
-    "reading": "タカネノハナ タレ  ヒ ガ ビャクレン",
-    "ruby": [
-     [
-      "高嶺",
-      "たかね"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "花",
-      "はな"
-     ],
-     [
-      "たれ ",
-      null
-     ],
-     [
-      "秘",
-      "ひ"
-     ],
-     [
-      "河",
-      "が"
-     ],
-     [
-      "白蓮",
-      "びゃくれん"
-     ]
-    ],
-    "romaji": {
-     "macron": "Takanenohana Tare Hi ga Byakuren",
-     "double": "Takanenohana Tare Hi ga Byakuren",
-     "plain": "Takanenohana Tare Hi ga Byakuren"
-    },
-    "en": "Be the Unattainable Flower: Higawa Byakuren",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Be the Unattainable Flower: Higawa Byakuren"
-    },
-    "reading_basis": "analyser",
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "セウユプリン",
-    "romaji": {
-     "macron": "Seuyupurin",
-     "double": "Seuyupurin",
-     "plain": "Seuyupurin"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "surface",
-    "id": "c02493"
-   }
-  },
-  {
-   "id": "comicfuz:64809",
-   "work": "星屑テレパス",
-   "ep": "５巻 第５４話「青空リフトオフ」",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-fuz.com/manga/viewer/64809",
-   "series_url": "https://comic-fuz.com/manga/2062",
-   "author": "大熊らすこ",
-   "plat": "comic-fuz",
-   "plat_name": "COMIC FUZ",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free-timed"
-   ],
-   "became_free": true,
-   "access_changed": "purchase -> free-timed",
-   "date_means": "free-from",
-   "provenance": "attested",
-   "free": true,
-   "ahead_n": 1,
-   "ahead_ep": "５巻 第５６話「彗星エンカウント」",
-   "ahead_next_free": "2026-12-14",
-   "ahead_next_ep": "５巻 第５６話「彗星エンカウント」",
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 54",
-   "kind_inferred": true,
-   "preferred": "COMIC FUZ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00006",
-   "work_en": {
-    "reading": "ホシクズ テレパス",
-    "ruby": [
-     [
-      "星屑",
-      "ほしくず"
-     ],
-     [
-      "テレパス",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Hoshikuzu Terepasu",
-     "double": "Hoshikuzu Terepasu",
-     "plain": "Hoshikuzu Terepasu"
-    },
-    "en": "Hoshikuzu Telepath",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "Hoshikuzu Telepath",
-     "translated": "Stardust Telepath"
-    },
-    "reading_basis": "analyser",
-    "en_cite": {
-     "source": "series-art",
-     "url": "https://img.comic-fuz.com/c/1B7F9X/kO.webp?h=LURmZTnmqZhrkIClzALZgA&e=5000000000",
-     "kind": "platform",
-     "reviewed": "2026-11-11"
-    }
-   },
-   "author_en": {
-    "reading": "オオクマ ラスコ",
-    "ruby": [
-     [
-      "大熊",
-      "おおくま"
-     ],
-     [
-      "らすこ",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Ōkuma Rasuko",
-     "double": "Ookuma Rasuko",
-     "plain": "Okuma Rasuko"
-    },
-    "en": "Rasuko Ookuma",
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "national-library",
-     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034783226",
-     "kind": "national-library",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00147"
-   }
-  },
-  {
-   "id": "kadokomi:KC_0067780003400021_E",
-   "work": "堕天使そぷらのちゃんの復讐",
-   "ep": "第24話-2",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-walker.com/detail/KC_006778_S/episodes/KC_0067780003400021_E",
-   "series_url": "https://comic-walker.com/detail/KC_006778_S",
-   "author": "藤本セツナ",
-   "plat": "kadokomi",
-   "plat_name": "カドコミ",
-   "ident": "platform-genre",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 24",
-   "kind_inferred": true,
-   "preferred": "カドコミ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00077",
-   "work_en": {
-    "reading": "ダテンシ ソプラノチャン ノ フクシュウ",
-    "ruby": [
-     [
-      "堕天",
-      "だてん"
-     ],
-     [
-      "使",
-      "し"
-     ],
-     [
-      "そぷらのちゃんの",
-      null
-     ],
-     [
-      "復讐",
-      "ふくしゅう"
-     ]
-    ],
-    "romaji": {
-     "macron": "Datenshi Sopuranochan no Fukushū",
-     "double": "Datenshi Sopuranochan no Fukushuu",
-     "plain": "Datenshi Sopuranochan no Fukushu"
-    },
-    "en": "Fallen Angel Soprano's Revenge",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Fallen Angel Soprano's Revenge"
-    },
-    "reading_basis": "researched"
-   },
-   "author_en": {
-    "reading": "フジモト セツナ",
-    "ruby": [
-     [
-      "藤本",
-      "ふじもと"
-     ],
-     [
-      "セツナ",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Fujimoto Setsuna",
-     "double": "Fujimoto Setsuna",
-     "plain": "Fujimoto Setsuna"
-    },
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "national-library",
-     "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I04000000A24779300000",
-     "kind": "national-library",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00153"
-   }
-  },
-  {
-   "id": "kadokomi:KC_0181630000700011_E",
-   "work": "今夜は夜雀の屋台で",
-   "ep": "6皿目",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-walker.com/detail/KC_018163_S/episodes/KC_0181630000700011_E",
-   "series_url": "https://comic-walker.com/detail/KC_018163_S",
-   "author": "東方Project, 水山めろ",
-   "plat": "kadokomi",
-   "plat_name": "カドコミ",
-   "ident": "platform-genre",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 6",
-   "kind_inferred": true,
-   "preferred": "カドコミ",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00088",
-   "work_en": {
-    "reading": "コンヤ ワ ヨル スズメ ノ ヤタイデ",
-    "ruby": [
-     [
-      "今夜",
-      "こんや"
-     ],
-     [
-      "は",
-      null
-     ],
-     [
-      "夜",
-      "よる"
-     ],
-     [
-      "雀",
-      "すずめ"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "屋台",
-      "やたい"
-     ],
-     [
-      "で",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Kon'ya wa Yoru Suzume no Yataide",
-     "double": "Kon'ya wa Yoru Suzume no Yataide",
-     "plain": "Kon'ya wa Yoru Suzume no Yataide"
-    },
-    "en": "Tonight at the Mystia's Yatai",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "Tonight at the Mystia's Yatai",
-     "translated": "Tonight, at the Night Sparrow's Stall"
-    },
-    "reading_basis": "analyser",
-    "en_cite": {
-     "source": "comic-walker",
-     "url": "https://comic-walker.com/detail/KC_018163_S",
-     "kind": "publisher-jp",
-     "reviewed": "2026-11-02"
-    },
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "トウホウプロジェクト, ミズヤマ メロ",
-    "ruby": [
-     [
-      "東方Project",
-      "とうほうぷろじぇくと"
-     ],
-     [
-      ", ",
-      null
-     ],
-     [
-      "水山",
-      "みずやま"
-     ],
-     [
-      "めろ",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Tōhōpurojekuto, Mizuyama Mero",
-     "double": "Touhoupurojekuto, Mizuyama Mero",
-     "plain": "Tohopurojekuto, Mizuyama Mero"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
-   }
-  },
-  {
-   "id": "kadokomi:KC_0083870001200011_E",
-   "work": "ウェイバーズ",
-   "ep": "第十一話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic-walker.com/detail/KC_008387_S/episodes/KC_0083870001200011_E",
-   "series_url": "https://comic-walker.com/detail/KC_008387_S",
-   "author": "山本和音",
-   "plat": "kadokomi",
-   "plat_name": "カドコミ",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "access_basis": "project owner, 2026-08-01: カドコミ chapters are free to read",
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 11",
-   "kind_inferred": true,
-   "preferred": "カドコミ",
-   "also_on": [
-    "ニコニコ漫画"
-   ],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w02008",
-   "work_en": {
-    "reading": "ウェイバーズ",
-    "romaji": {
-     "macron": "Weibāzu",
-     "double": "Weibaazu",
-     "plain": "Weibazu"
-    },
-    "en": "Waver(S)",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "Waver(S)",
-     "translated": "Wavers"
-    },
-    "reading_basis": "surface",
-    "en_cite": {
-     "source": "comic-walker.com",
-     "url": "https://comic-walker.com/detail/KC_008387_S",
-     "kind": "platform",
-     "reviewed": "2026-08-07"
-    }
-   },
-   "author_en": {
-    "reading": "ヤマモト カズネ",
-    "ruby": [
-     [
-      "山本和音",
-      "やまもとかずね"
-     ]
-    ],
-    "romaji": {
-     "macron": "Yamamoto Kazune",
-     "double": "Yamamoto Kazune",
-     "plain": "Yamamoto Kazune"
-    },
-    "en": "Kazune Yamamoto",
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "MADB",
-     "url": "https://mediaarts-db.artmuseums.go.jp/id/M1034899",
-     "kind": "national-library",
-     "reviewed": "2026-08-08"
-    },
-    "id": "c00159"
-   }
-  },
-  {
-   "id": "hanayume-plus:https://hanayume.com/series/f3ce082d639de:＃23①",
-   "work": "フレンドガールフレンド",
-   "ep": "＃23①",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://hanayume.com/series/f3ce082d639de",
-   "author": "瑠夏子",
-   "plat": "hanayume",
-   "plat_name": "花とゆめ+",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 231",
-   "kind_inferred": true,
-   "preferred": "花とゆめ+",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00007",
-   "work_en": {
-    "reading": "フレンド ガール フレンド",
-    "romaji": {
-     "macron": "Furendo Gāru Furendo",
-     "double": "Furendo Gaaru Furendo",
-     "plain": "Furendo Garu Furendo"
-    },
-    "en": "Friend Girl Friend",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "Friend Girl Friend",
-     "translated": "Friend Girlfriend"
-    },
-    "reading_basis": "surface",
-    "en_cite": {
-     "source": "series-art",
-     "url": "https://cdn-public.comici.jp/series/467500/20260402141642517BAF272EE0E346011DDB8C31B53EF2BC7.webp",
-     "kind": "platform",
-     "reviewed": "2026-11-11"
-    }
-   },
-   "author_en": {
-    "reading": "ルカコ",
-    "ruby": [
-     [
-      "瑠夏子",
-      "るかこ"
-     ]
-    ],
-    "romaji": {
-     "macron": "Rukako",
-     "double": "Rukako",
-     "plain": "Rukako"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "national-library",
-     "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I592XXXXXfrgirlf00111",
-     "kind": "national-library",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00054"
-   }
-  },
-  {
-   "id": "corocoro-online:https://www.corocoro.jp/title/773:第11話",
-   "work": "獄門撫子此処ニ在リ",
-   "ep": "第11話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "rendered",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://www.corocoro.jp/title/773",
-   "author": "【漫画】銃爺",
-   "plat": "corocoro",
-   "plat_name": "コロコロオンライン",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [],
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 11",
-   "kind_inferred": true,
-   "preferred": "コロコロオンライン",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00081",
-   "work_en": {
-    "reading": "ゴクモン ナデシコ ココ ニ アリ",
-    "ruby": [
-     [
-      "獄門撫子此処",
-      "ごくもんなでしこここ"
-     ],
-     [
-      "ニ",
-      null
-     ],
-     [
-      "在",
-      "あ"
-     ],
-     [
-      "リ",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Gokumon Nadeshiko Koko ni Ari",
-     "double": "Gokumon Nadeshiko Koko ni Ari",
-     "plain": "Gokumon Nadeshiko Koko ni Ari"
-    },
-    "en": "Gokumon Nadeshiko Is Here",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Gokumon Nadeshiko Is Here"
-    },
-    "reading_basis": "researched"
-   },
-   "author_en": {
-    "reading": "ガンジイ",
-    "ruby": [
-     [
-      "【漫画】",
-      null
-     ],
-     [
-      "銃爺",
-      "がんじい"
-     ]
-    ],
-    "romaji": {
-     "macron": "Ganjii",
-     "double": "Ganjii",
-     "plain": "Ganjii"
-    },
-    "undivided": true,
-    "en": "Ganjii",
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "publisher-jp",
-     "url": "https://shogakukan-comic.jp/author?cd=15957",
-     "kind": "publisher-jp",
-     "reviewed": "2026-08-04"
-    },
-    "id": "c00158"
-   }
-  },
-  {
-   "id": "nicovideo:77287:2026-11-30",
-   "work": "タイムトラベル少女 ～ミライのサキ～",
-   "ep": "第9話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "work-level update date stated by the platform; chapter not identified",
-   "moved": "",
-   "url": "https://manga.nicovideo.jp/watch/mg1181459",
-   "author": "ぱぺっときゃすと！",
-   "plat": "nicovideo",
-   "plat_name": "ニコニコ漫画",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "numbered 9, but this is the only chapter we hold: the work was already running when we first saw it",
-   "kind_inferred": true,
-   "preferred": "ニコニコ漫画",
-   "also_on": [],
-   "is_preferred": true,
-   "episode_count": 9,
-   "free_episodes": 9,
-   "started": "2026-03-31",
-   "work_level": true,
-   "feed_date": "2026-11-30",
-   "wid": "w03226",
-   "work_en": {
-    "reading": "タイムトラベル ショウジョ ～ ミライ ノ サキ ～",
-    "ruby": [
-     [
-      "タイムトラベル",
-      null
-     ],
-     [
-      "少女",
-      "しょうじょ"
-     ],
-     [
-      " ～ミライのサキ～",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Taimutoraberu Shōjo ~ Mirai no Saki ~",
-     "double": "Taimutoraberu Shoujo ~ Mirai no Saki ~",
-     "plain": "Taimutoraberu Shojo ~ Mirai no Saki ~"
-    },
-    "en": "Time Travel Girl: Saki from the Future",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Time Travel Girl: Saki from the Future"
-    },
-    "reading_basis": "researched"
-   },
-   "author_en": {
-    "reading": "パペットキャスト！",
-    "romaji": {
-     "macron": "Papettokyasuto!",
-     "double": "Papettokyasuto!",
-     "plain": "Papettokyasuto!"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "surface",
-    "id": "c02277"
-   }
-  },
-  {
-   "id": "manga-park:https://manga-park.com/title/98459:第6話①",
-   "work": "私のブルーガーネット",
-   "ep": "第6話①",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-30",
-   "seen": "2026-12-13",
-   "basis": "heuristic",
-   "conf": "low",
-   "why": "date matched as a pattern in the page, not stated by the platform",
-   "moved": "",
-   "url": "https://manga-park.com/title/98459",
-   "author": "秋山はる",
-   "author_basis": "carried from another record of the same work",
-   "plat": "manga-park-com",
-   "plat_name": "マンガPark",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [],
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 6",
-   "kind_inferred": true,
-   "preferred": "マンガPark",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-30",
-   "wid": "w00360",
-   "work_en": {
-    "reading": "ワタシ ノ ブルーガーネット",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "のブルーガーネット",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Burūgānetto",
-     "double": "Watashi no Buruugaanetto",
-     "plain": "Watashi no Buruganetto"
-    },
-    "en": "My Blue Garnet",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "My Blue Garnet"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "reading": "アキヤマ ハル",
-    "ruby": [
-     [
-      "秋山",
-      "あきやま"
-     ],
-     [
-      "はる",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Akiyama Haru",
-     "double": "Akiyama Haru",
-     "plain": "Akiyama Haru"
-    },
-    "en": "Haru Akiyama",
-    "basis": "romaji",
-    "reading_basis": "stated",
-    "reading_cite": {
-     "source": "openBD",
-     "kind": "publisher-jp",
-     "reviewed": "2026-08-06",
-     "isbn": "9784063106329"
-    },
-    "id": "c00483"
-   }
   }
  ],
  "window_days": 14,
- "from": "2026-11-30",
- "to": "2026-12-13",
- "generated": "2026-12-13"
+ "from": "2026-12-01",
+ "to": "2026-12-14",
+ "generated": "2026-12-14"
 }
