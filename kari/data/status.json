@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-15T02:44:54+00:00",
+ "generated": "2026-12-15T07:48:43+00:00",
  "since_last": {
-  "at": "2026-12-14T19:47:17+00:00",
-  "statistics": {}
+  "at": "2026-12-15T02:44:54+00:00",
+  "statistics": {
+   "chapters": 13
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -25,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-15",
-  "releases": 1207,
+  "releases": 1216,
   "works": 2779,
   "platforms": 19,
   "series_rows": 3375,
   "assembled": 3381,
   "awaiting_identifier": 6,
   "identification": {
-   "discovery-candidate": 873,
+   "discovery-candidate": 880,
    "known-work-match": 40,
-   "platform-genre": 294
+   "platform-genre": 296
   },
   "collapsed": {
-   "duplicate_chapters": 320,
-   "resolver": 171,
+   "duplicate_chapters": 324,
+   "resolver": 174,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -544,8 +546,8 @@
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 91,
-    "value": 91,
+    "budget": 80,
+    "value": 80,
     "measure": "arrival"
    },
    {
@@ -982,7 +984,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 129,
+    "consecutive": 130,
     "failing_since": "2026-10-16",
     "days": 60,
     "last_ok": null,
@@ -992,7 +994,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 129,
+    "consecutive": 130,
     "failing_since": "2026-10-16",
     "days": 60,
     "last_ok": null,
@@ -1002,7 +1004,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 129,
+    "consecutive": 130,
     "failing_since": "2026-10-16",
     "days": 60,
     "last_ok": null,
@@ -1012,7 +1014,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 77,
+    "consecutive": 78,
     "failing_since": "2026-11-09",
     "days": 36,
     "last_ok": null,
@@ -1022,7 +1024,7 @@
    {
     "source": "stale:stage-a:gigaviewer-platform-feeds",
     "stage": "freshness",
-    "consecutive": 5,
+    "consecutive": 6,
     "failing_since": "2026-12-13",
     "days": 2,
     "last_ok": "2026-12-12",
@@ -1153,14 +1155,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1891,
-   "rows": 18143,
+   "works": 1894,
+   "rows": 18152,
    "retrieved": "2026-12-15",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17571,
-   "well_formed": 17571,
+   "checked_rows": 17577,
+   "well_formed": 17577,
    "malformed": 0,
    "drop": null
   },
@@ -1168,13 +1170,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1050,
-   "rows": 8061,
+   "rows": 8063,
    "retrieved": "2026-12-15",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7347,
-   "well_formed": 7033,
+   "checked_rows": 7349,
+   "well_formed": 7035,
    "malformed": 314,
    "drop": null
   },
@@ -1182,14 +1184,14 @@
    "source": "nicovideo",
    "files": 3,
    "works": 1351,
-   "rows": 11605,
+   "rows": 11604,
    "retrieved": "2026-12-15",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10753,
+   "checked_rows": 10752,
    "well_formed": 0,
-   "malformed": 10753,
+   "malformed": 10752,
    "drop": null
   },
   {
@@ -1210,13 +1212,13 @@
    "source": "webpages",
    "files": 52,
    "works": 731,
-   "rows": 10901,
+   "rows": 10907,
    "retrieved": "2026-12-15",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10844,
-   "well_formed": 10842,
+   "checked_rows": 10850,
+   "well_formed": 10848,
    "malformed": 2,
    "drop": null
   }
@@ -1283,7 +1285,7 @@
     "publisher readings nobody has settled": 24,
     "renderings with nothing to show": 0,
     "kana names with no stated division": 256,
-    "kana titles with no stated division": 91,
+    "kana titles with no stated division": 80,
     "claims whose evidence their basis does not admit": 102,
     "author readings no source states": 567,
     "credits the corpus files as a venue": 16,
@@ -1354,9 +1356,9 @@
    "print": 1786,
    "oneshot": 533,
    "completed": 512,
-   "active": 271,
+   "active": 272,
    "dormant": 149,
-   "slow": 77,
+   "slow": 76,
    "unknown": 46,
    "hiatus": 1
   },
@@ -1370,7 +1372,7 @@
   "print_only": 1786,
   "volumes": 6646,
   "with_identifier": 3375,
-  "chapters": 32002,
+  "chapters": 32015,
   "delivery_dated": 1111
  }
 }

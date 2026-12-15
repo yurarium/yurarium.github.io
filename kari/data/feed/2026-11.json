@@ -27327,11 +27327,11 @@
    "ident": "discovery-candidate",
    "free_from": "2026-12-15",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 23",
    "kind_inferred": true,
@@ -27593,10 +27593,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "work has an earlier release here",
    "kind_inferred": true,
@@ -27775,10 +27775,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 4",
    "kind_inferred": true,
@@ -27863,172 +27863,6 @@
     "reading_basis": "analyser",
     "basis": "romaji",
     "unverified": true
-   }
-  },
-  {
-   "id": "pixivcomic:https://comic.pixiv.net/works/5364:第７１話 前編",
-   "work": "ふたりべや",
-   "ep": "第７１話 前編",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-17",
-   "seen": "2026-12-15",
-   "basis": "rendered",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://comic.pixiv.net/works/5364",
-   "author": "雪子",
-   "plat": "pixivcomic",
-   "plat_name": "pixivコミック",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "numbered 71, but this is the only chapter we hold: the work was already running when we first saw it",
-   "kind_inferred": true,
-   "preferred": "pixivコミック",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-17",
-   "wid": "w00132",
-   "work_en": {
-    "reading": "フタリ ベヤ",
-    "romaji": {
-     "macron": "Futari Beya",
-     "double": "Futari Beya",
-     "plain": "Futari Beya"
-    },
-    "en": "Futaribeya: A Room for Two",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Futaribeya: A Room for Two"
-    },
-    "reading_basis": "surface"
-   },
-   "author_en": {
-    "reading": "ユキコ",
-    "ruby": [
-     [
-      "雪子",
-      "ゆきこ"
-     ]
-    ],
-    "romaji": {
-     "macron": "Yukiko",
-     "double": "Yukiko",
-     "plain": "Yukiko"
-    },
-    "undivided": true,
-    "en": "Yukiko",
-    "basis": "romaji",
-    "reading_basis": "community-printed",
-    "reading_cite": {
-     "source": "wikidata",
-     "url": "http://www.wikidata.org/entity/Q98399901",
-     "kind": "community-db"
-    },
-    "unverified": true,
-    "id": "c00222"
-   }
-  },
-  {
-   "id": "yanmaga:https://yanmaga.jp/comics/%E4%B9%99%E5%A5%B3%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A/2f21736e2d92651692e08d02f8916fce",
-   "work": "乙女のおかず",
-   "ep": "第５１話　はじめてのお見舞い　後編",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-17",
-   "seen": "2026-12-15",
-   "basis": "bootstrap",
-   "conf": "reported",
-   "why": "",
-   "moved": "",
-   "url": "https://yanmaga.jp/comics/%E4%B9%99%E5%A5%B3%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A/2f21736e2d92651692e08d02f8916fce",
-   "author": "藤川よつ葉/かかとぶし",
-   "author_basis": "carried from another record of the same work",
-   "plat": "yanmaga",
-   "plat_name": "ヤンマガWeb",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "discovered_on": null,
-   "late_discovered": false,
-   "access_modes": [
-    "purchase"
-   ],
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 51",
-   "kind_inferred": true,
-   "preferred": "ヤンマガWeb",
-   "also_on": [],
-   "is_preferred": true,
-   "feed_date": "2026-11-17",
-   "wid": "w00004",
-   "work_en": {
-    "reading": "オトメ ノ オカズ",
-    "ruby": [
-     [
-      "乙女",
-      "おとめ"
-     ],
-     [
-      "のおかず",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Otome no Okazu",
-     "double": "Otome no Okazu",
-     "plain": "Otome no Okazu"
-    },
-    "en": "Otome's Side Dish",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Otome's Side Dish"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "reading": "フジカワ ヨツバ / カカトブシ",
-    "ruby": [
-     [
-      "藤川",
-      "ふじかわ"
-     ],
-     [
-      "よつ",
-      null
-     ],
-     [
-      "葉",
-      "ば"
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "かかとぶし",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Fujikawa Yotsuba / Kakatobushi",
-     "double": "Fujikawa Yotsuba / Kakatobushi",
-     "plain": "Fujikawa Yotsuba / Kakatobushi"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
    }
   },
   {
@@ -28331,6 +28165,259 @@
    }
   },
   {
+   "id": "nicovideo:72636:2026-11-17",
+   "work": "夢路あかりと魔法の本",
+   "ep": "第17話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-17",
+   "seen": "2026-12-15",
+   "basis": "observed",
+   "conf": "reported",
+   "why": "work-level update date stated by the platform; chapter not identified",
+   "moved": "",
+   "url": "https://manga.nicovideo.jp/watch/mg1171615",
+   "author": "2222楠",
+   "plat": "nicovideo",
+   "plat_name": "ニコニコ漫画",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "numbered 17, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_inferred": true,
+   "preferred": "ニコニコ漫画",
+   "also_on": [],
+   "is_preferred": true,
+   "episode_count": 10,
+   "free_episodes": 10,
+   "started": "2025-07-15",
+   "work_level": true,
+   "channel": null,
+   "feed_date": "2026-11-17",
+   "wid": "w03553",
+   "work_en": {
+    "reading": "ユメジ アカリ ト マホウ ノ ホン",
+    "ruby": [
+     [
+      "夢路",
+      "ゆめじ"
+     ],
+     [
+      "あかりと",
+      null
+     ],
+     [
+      "魔法",
+      "まほう"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "本",
+      "ほん"
+     ]
+    ],
+    "romaji": {
+     "macron": "Yumeji Akari to Mahō no Hon",
+     "double": "Yumeji Akari to Mahou no Hon",
+     "plain": "Yumeji Akari to Maho no Hon"
+    },
+    "en": "Akari Yumeji and the Magic Book",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Akari Yumeji and the Magic Book"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "2222クスノキ",
+    "romaji": {
+     "macron": "2222Kusunoki",
+     "double": "2222Kusunoki",
+     "plain": "2222Kusunoki"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "analyser",
+    "unverified": true,
+    "id": "c02479"
+   }
+  },
+  {
+   "id": "pixivcomic:https://comic.pixiv.net/works/5364:第７１話 前編",
+   "work": "ふたりべや",
+   "ep": "第７１話 前編",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-17",
+   "seen": "2026-12-15",
+   "basis": "rendered",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic.pixiv.net/works/5364",
+   "author": "雪子",
+   "plat": "pixivcomic",
+   "plat_name": "pixivコミック",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "numbered 71, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_inferred": true,
+   "preferred": "pixivコミック",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-11-17",
+   "wid": "w00132",
+   "work_en": {
+    "reading": "フタリ ベヤ",
+    "romaji": {
+     "macron": "Futari Beya",
+     "double": "Futari Beya",
+     "plain": "Futari Beya"
+    },
+    "en": "Futaribeya: A Room for Two",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Futaribeya: A Room for Two"
+    },
+    "reading_basis": "surface"
+   },
+   "author_en": {
+    "reading": "ユキコ",
+    "ruby": [
+     [
+      "雪子",
+      "ゆきこ"
+     ]
+    ],
+    "romaji": {
+     "macron": "Yukiko",
+     "double": "Yukiko",
+     "plain": "Yukiko"
+    },
+    "undivided": true,
+    "en": "Yukiko",
+    "basis": "romaji",
+    "reading_basis": "community-printed",
+    "reading_cite": {
+     "source": "wikidata",
+     "url": "http://www.wikidata.org/entity/Q98399901",
+     "kind": "community-db"
+    },
+    "unverified": true,
+    "id": "c00222"
+   }
+  },
+  {
+   "id": "yanmaga:https://yanmaga.jp/comics/%E4%B9%99%E5%A5%B3%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A/2f21736e2d92651692e08d02f8916fce",
+   "work": "乙女のおかず",
+   "ep": "第５１話　はじめてのお見舞い　後編",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-17",
+   "seen": "2026-12-15",
+   "basis": "bootstrap",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://yanmaga.jp/comics/%E4%B9%99%E5%A5%B3%E3%81%AE%E3%81%8A%E3%81%8B%E3%81%9A/2f21736e2d92651692e08d02f8916fce",
+   "author": "藤川よつ葉/かかとぶし",
+   "author_basis": "carried from another record of the same work",
+   "plat": "yanmaga",
+   "plat_name": "ヤンマガWeb",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "purchase"
+   ],
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 51",
+   "kind_inferred": true,
+   "preferred": "ヤンマガWeb",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2026-11-17",
+   "wid": "w00004",
+   "work_en": {
+    "reading": "オトメ ノ オカズ",
+    "ruby": [
+     [
+      "乙女",
+      "おとめ"
+     ],
+     [
+      "のおかず",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Otome no Okazu",
+     "double": "Otome no Okazu",
+     "plain": "Otome no Okazu"
+    },
+    "en": "Otome's Side Dish",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Otome's Side Dish"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "フジカワ ヨツバ / カカトブシ",
+    "ruby": [
+     [
+      "藤川",
+      "ふじかわ"
+     ],
+     [
+      "よつ",
+      null
+     ],
+     [
+      "葉",
+      "ば"
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "かかとぶし",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Fujikawa Yotsuba / Kakatobushi",
+     "double": "Fujikawa Yotsuba / Kakatobushi",
+     "plain": "Fujikawa Yotsuba / Kakatobushi"
+    },
+    "reading_basis": "stated",
+    "basis": "romaji"
+   }
+  },
+  {
    "id": "nicovideo:70757:2026-11-17",
    "work": "ラブかライクか分からない！",
    "ep": "第22話",
@@ -28483,93 +28570,6 @@
     "basis": "romaji",
     "reading_basis": "surface",
     "id": "c00258"
-   }
-  },
-  {
-   "id": "nicovideo:72636:2026-11-17",
-   "work": "夢路あかりと魔法の本",
-   "ep": "第17話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-17",
-   "seen": "2026-12-15",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "work-level update date stated by the platform; chapter not identified",
-   "moved": "",
-   "url": "https://manga.nicovideo.jp/watch/mg1171615",
-   "author": "2222楠",
-   "plat": "nicovideo",
-   "plat_name": "ニコニコ漫画",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "numbered 17, but this is the only chapter we hold: the work was already running when we first saw it",
-   "kind_inferred": true,
-   "preferred": "ニコニコ漫画",
-   "also_on": [],
-   "is_preferred": true,
-   "episode_count": 10,
-   "free_episodes": 10,
-   "started": "2025-07-15",
-   "work_level": true,
-   "channel": null,
-   "feed_date": "2026-11-17",
-   "wid": "w03553",
-   "work_en": {
-    "reading": "ユメジ アカリ ト マホウ ノ ホン",
-    "ruby": [
-     [
-      "夢路",
-      "ゆめじ"
-     ],
-     [
-      "あかりと",
-      null
-     ],
-     [
-      "魔法",
-      "まほう"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "本",
-      "ほん"
-     ]
-    ],
-    "romaji": {
-     "macron": "Yumeji Akari to Mahō no Hon",
-     "double": "Yumeji Akari to Mahou no Hon",
-     "plain": "Yumeji Akari to Maho no Hon"
-    },
-    "en": "Akari Yumeji and the Magic Book",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Akari Yumeji and the Magic Book"
-    },
-    "reading_basis": "analyser"
-   },
-   "author_en": {
-    "reading": "2222クスノキ",
-    "romaji": {
-     "macron": "2222Kusunoki",
-     "double": "2222Kusunoki",
-     "plain": "2222Kusunoki"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "analyser",
-    "unverified": true,
-    "id": "c02479"
    }
   },
   {
