@@ -1,11 +1,11 @@
 {
- "generated": "2026-12-16T18:47:13+00:00",
+ "generated": "2026-12-17T06:46:11+00:00",
  "since_last": {
-  "at": "2026-12-16T17:36:34+00:00",
+  "at": "2026-12-16T18:47:13+00:00",
   "statistics": {
    "works": 1,
    "with_identifier": 1,
-   "chapters": 10
+   "chapters": 18
   }
  },
  "means": {
@@ -29,20 +29,20 @@
  },
  "last_run": {
   "at": "2026-12-17",
-  "releases": 1214,
+  "releases": 1233,
   "works": 2779,
   "platforms": 19,
-  "series_rows": 3376,
-  "assembled": 3382,
+  "series_rows": 3377,
+  "assembled": 3383,
   "awaiting_identifier": 6,
   "identification": {
-   "discovery-candidate": 880,
+   "discovery-candidate": 881,
    "known-work-match": 40,
-   "platform-genre": 294
+   "platform-genre": 312
   },
   "collapsed": {
    "duplicate_chapters": 301,
-   "resolver": 164,
+   "resolver": 188,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -604,8 +604,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 16,
-    "value": 16,
+    "budget": 15,
+    "value": 15,
     "measure": "arrival"
    },
    {
@@ -986,7 +986,7 @@
    {
     "source": "cmoa-shelf",
     "stage": "stage-print",
-    "consecutive": 133,
+    "consecutive": 134,
     "failing_since": "2026-10-16",
     "days": 62,
     "last_ok": null,
@@ -996,7 +996,7 @@
    {
     "source": "stale:stage-print:cmoa-shelf",
     "stage": "freshness",
-    "consecutive": 133,
+    "consecutive": 134,
     "failing_since": "2026-10-16",
     "days": 62,
     "last_ok": null,
@@ -1006,7 +1006,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 133,
+    "consecutive": 134,
     "failing_since": "2026-10-16",
     "days": 62,
     "last_ok": null,
@@ -1016,25 +1016,15 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 81,
+    "consecutive": 82,
     "failing_since": "2026-11-09",
     "days": 38,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
-   },
-   {
-    "source": "stale:stage-a:gigaviewer-platform-feeds",
-    "stage": "freshness",
-    "consecutive": 9,
-    "failing_since": "2026-12-13",
-    "days": 4,
-    "last_ok": "2026-12-12",
-    "error": "2 file(s) past their age, e.g. data/source/gigaviewer/ourfeel-series.yaml dated 2026-12-09",
-    "issue": true
    }
   ],
-  "healthy": 170,
+  "healthy": 171,
   "threshold": 3
  },
  "standing": {
@@ -1157,8 +1147,8 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1907,
-   "rows": 18174,
+   "works": 1926,
+   "rows": 18193,
    "retrieved": "2026-12-17",
    "age_days": 0,
    "in_scope": true,
@@ -1213,14 +1203,14 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 733,
-   "rows": 10929,
+   "works": 740,
+   "rows": 11104,
    "retrieved": "2026-12-17",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10872,
-   "well_formed": 10871,
+   "checked_rows": 11047,
+   "well_formed": 11046,
    "malformed": 1,
    "drop": null
   }
@@ -1295,7 +1285,7 @@
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 16,
+    "credit fields an identifier does not cover": 15,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1353,19 +1343,19 @@
   }
  ],
  "statistics": {
-  "works": 3376,
+  "works": 3377,
   "states": {
    "print": 1786,
    "oneshot": 533,
    "completed": 512,
-   "active": 273,
+   "active": 277,
    "dormant": 149,
-   "slow": 74,
+   "slow": 71,
    "unknown": 48,
    "hiatus": 1
   },
   "english_basis": {
-   "translated": 2809,
+   "translated": 2810,
    "official-jp": 447,
    "licensed": 93,
    "romaji": 27
@@ -1373,8 +1363,8 @@
   "print_works": 2655,
   "print_only": 1786,
   "volumes": 6646,
-  "with_identifier": 3376,
-  "chapters": 32031,
+  "with_identifier": 3377,
+  "chapters": 32049,
   "delivery_dated": 1111
  }
 }
