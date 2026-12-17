@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17",
+ "generated": "2026-12-18",
  "note": "English renderings and readings, keyed by NFKC-folded title/author. Joined onto feed rows at render time so archived months — which are never rewritten — still show current names.",
  "titles": {
   "#うちらが最強~陰キャ除霊師とギャルJK~": {
@@ -118237,6 +118237,31 @@
    "reading_basis": "analyser",
    "unverified": true
   },
+  "部活動百合アンソロジー": {
+   "reading": "ブカツドウ ユリ アンソロジー",
+   "ruby": [
+    [
+     "部活動",
+     "ぶかつどう"
+    ],
+    [
+     "百合",
+     "ゆり"
+    ],
+    [
+     "アンソロジー",
+     null
+    ]
+   ],
+   "romaji": {
+    "macron": "Bukatsudō Yuri Ansorojī",
+    "double": "Bukatsudou Yuri Ansorojii",
+    "plain": "Bukatsudo Yuri Ansoroji"
+   },
+   "basis": "romaji",
+   "reading_basis": "analyser",
+   "unverified": true
+  },
   "Idol×idolstory!": {
    "en": "IDOLxIDOL Story!",
    "basis": "official-jp",
@@ -163393,6 +163418,40 @@
    "en": "rioka",
    "basis": "stated",
    "id": "c01871"
+  },
+  "メレ": {
+   "reading": "メレ",
+   "romaji": {
+    "macron": "Mere",
+    "double": "Mere",
+    "plain": "Mere"
+   },
+   "undivided": true,
+   "basis": "romaji",
+   "reading_basis": "surface"
+  },
+  "徒歩10分": {
+   "reading": "トホ10プン",
+   "romaji": {
+    "macron": "Toho10pun",
+    "double": "Toho10pun",
+    "plain": "Toho10pun"
+   },
+   "undivided": true,
+   "basis": "romaji",
+   "reading_basis": "analyser",
+   "unverified": true
+  },
+  "霧島たまぽ": {
+   "reading": "キリシマ タマポ",
+   "romaji": {
+    "macron": "Kirishima Tamapo",
+    "double": "Kirishima Tamapo",
+    "plain": "Kirishima Tamapo"
+   },
+   "basis": "romaji",
+   "reading_basis": "analyser",
+   "unverified": true
   }
  },
  "publishers": {
@@ -166147,7 +166206,7 @@
   }
  },
  "imprints": {
-  "Yuri-hime comics": {
+  "Yurihime comics": {
    "id": "yurihime-comics",
    "name": "百合姫コミックス",
    "parent": "IDコミックス",
@@ -166163,7 +166222,30 @@
     "一迅社"
    ]
   },
-  "Yurihime comics": {
+  "IDコミックス. Yurihime comics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.yurihimecomics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "マンガワンコミックス": {
+   "id": "manga-one-comics",
+   "name": "マンガワンコミックス",
+   "publishers": [
+    "小学館"
+   ]
+  },
+  "Yuri-hime comics": {
    "id": "yurihime-comics",
    "name": "百合姫コミックス",
    "parent": "IDコミックス",
@@ -166208,6 +166290,84 @@
    ]
   },
   "idコミックス/yurihimecomics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "モーニングKC": {
+   "id": "morning-kc",
+   "name": "モーニングKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "モーニングkc": {
+   "id": "morning-kc",
+   "name": "モーニングKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "IDコミックス. YH comics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.yhcomics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "YH comics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "yhcomics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "IDコミックス. Yurihime comics = コミック百合姫": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.yurihimecomics=コミック百合姫": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "IDコミックス. コミック百合姫": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.コミック百合姫": {
    "id": "yurihime-comics",
    "name": "百合姫コミックス",
    "parent": "IDコミックス",
@@ -166772,38 +166932,6 @@
     "一迅社"
    ]
   },
-  "IDコミックス. コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "IDコミックス. Yurihime comics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.yurihimecomics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
   "ヒーローズコミックス ふらっと": {
    "id": "heros-comics-furatto",
    "name": "ヒーローズコミックスふらっと",
@@ -166874,13 +167002,6 @@
     "KADOKAWA"
    ]
   },
-  "マンガワンコミックス": {
-   "id": "manga-one-comics",
-   "name": "マンガワンコミックス",
-   "publishers": [
-    "小学館"
-   ]
-  },
   "Manga time comics": {
    "id": "manga-time-comics",
    "name": "まんがタイムコミックス",
@@ -166901,20 +167022,6 @@
    "parent": "ガンガンコミックス",
    "publishers": [
     "スクウェア・エニックス"
-   ]
-  },
-  "モーニングKC": {
-   "id": "morning-kc",
-   "name": "モーニングKC",
-   "publishers": [
-    "講談社"
-   ]
-  },
-  "モーニングkc": {
-   "id": "morning-kc",
-   "name": "モーニングKC",
-   "publishers": [
-    "講談社"
    ]
   },
   "ＦＵＺコミックス": {
@@ -166971,22 +167078,6 @@
    "name": "ハルタコミックス",
    "publishers": [
     "KADOKAWA"
-   ]
-  },
-  "IDコミックス. Yurihime comics = コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.yurihimecomics=コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
    ]
   },
   "マーガレットコミックス": {
@@ -167094,38 +167185,6 @@
    "name": "ライドコミックス",
    "publishers": [
     "マイクロマガジン社"
-   ]
-  },
-  "IDコミックス. YH comics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.yhcomics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "YH comics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "yhcomics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
    ]
   },
   "KITORA": {
@@ -169133,6 +169192,45 @@
   }
  },
  "credit_parts": {
+  "竹嶋えく": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "竹嶋えく",
+     "r": "著"
+    }
+   ]
+  },
+  "くわばらたもつ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "くわばらたもつ",
+     "r": "著"
+    }
+   ]
+  },
+  "南文夏": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "南文夏"
+    }
+   ]
+  },
+  "森柾みどり/アロマ講師松岡真衣": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "森柾みどり",
+     "r": "漫画"
+    },
+    {
+     "n": "アロマ講師 松岡真衣",
+     "r": "監修"
+    }
+   ]
+  },
   "なもり": {
    "j": ", ",
    "p": [
@@ -169158,11 +169256,159 @@
     }
    ]
   },
+  "未幡": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "未幡",
+     "r": "著"
+    }
+   ]
+  },
+  "青乃下/いのり。/花ヶ田": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "青乃下"
+    },
+    {
+     "n": "いのり。"
+    },
+    {
+     "n": "花ヶ田"
+    }
+   ]
+  },
+  "破賀ミチル": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "破賀ミチル"
+    }
+   ]
+  },
+  "ひあるろん,達磨": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ひあるろん"
+    },
+    {
+     "n": "達磨"
+    }
+   ]
+  },
+  "伊月クロ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "伊月クロ"
+    }
+   ]
+  },
+  "FLOWERCHILD": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ＦＬＯＷＥＲＣＨＩＬＤ"
+    }
+   ]
+  },
+  "樫風": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "樫風"
+    }
+   ]
+  },
+  "玉崎たま": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "玉崎たま"
+    }
+   ]
+  },
   "閉伊川広輔": {
    "j": ", ",
    "p": [
     {
      "n": "閉伊川広輔"
+    }
+   ]
+  },
+  "紬めめ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "紬めめ"
+    }
+   ]
+  },
+  "いくたはな": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "いくたはな",
+     "r": "著"
+    }
+   ]
+  },
+  "ゆあま": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ゆあま",
+     "r": "著"
+    }
+   ]
+  },
+  "うさみみき": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "うさみみき"
+    }
+   ]
+  },
+  "椋木ななつ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "椋木ななつ"
+    }
+   ]
+  },
+  "葵季むつみ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "葵季むつみ"
+    }
+   ]
+  },
+  "meji": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "meji"
+    }
+   ]
+  },
+  "まにお": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "まにお"
+    }
+   ]
+  },
+  "こるせ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "こるせ"
     }
    ]
   },
@@ -169317,15 +169563,6 @@
    "p": [
     {
      "n": "ひさまくまこ"
-    }
-   ]
-  },
-  "竹嶋えく": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "竹嶋えく",
-     "r": "著"
     }
    ]
   },
@@ -170205,42 +170442,11 @@
     }
    ]
   },
-  "椋木ななつ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "椋木ななつ"
-    }
-   ]
-  },
   "柊ゆたか": {
    "j": ", ",
    "p": [
     {
      "n": "柊ゆたか"
-    }
-   ]
-  },
-  "未幡": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "未幡",
-     "r": "著"
-    }
-   ]
-  },
-  "青乃下/いのり。/花ヶ田": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "青乃下"
-    },
-    {
-     "n": "いのり。"
-    },
-    {
-     "n": "花ヶ田"
     }
    ]
   },
@@ -170279,14 +170485,6 @@
    "p": [
     {
      "n": "しぼりかすこ"
-    }
-   ]
-  },
-  "玉崎たま": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "玉崎たま"
     }
    ]
   },
@@ -170556,14 +170754,6 @@
     }
    ]
   },
-  "南文夏": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "南文夏"
-    }
-   ]
-  },
   "砂泉文": {
    "j": ", ",
    "p": [
@@ -170607,19 +170797,6 @@
     }
    ]
   },
-  "森柾みどり/アロマ講師松岡真衣": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "森柾みどり",
-     "r": "漫画"
-    },
-    {
-     "n": "アロマ講師 松岡真衣",
-     "r": "監修"
-    }
-   ]
-  },
   "たけの野々": {
    "j": ", ",
    "p": [
@@ -170636,14 +170813,6 @@
     },
     {
      "n": "zinbei"
-    }
-   ]
-  },
-  "破賀ミチル": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "破賀ミチル"
     }
    ]
   },
@@ -170929,14 +171098,6 @@
     }
    ]
   },
-  "紬めめ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "紬めめ"
-    }
-   ]
-  },
   "ウオズミアミ": {
    "j": ", ",
    "p": [
@@ -171043,15 +171204,6 @@
    "p": [
     {
      "n": "織田樹"
-    }
-   ]
-  },
-  "いくたはな": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "いくたはな",
-     "r": "著"
     }
    ]
   },
@@ -171536,33 +171688,6 @@
     }
    ]
   },
-  "ひあるろん,達磨": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ひあるろん"
-    },
-    {
-     "n": "達磨"
-    }
-   ]
-  },
-  "伊月クロ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "伊月クロ"
-    }
-   ]
-  },
-  "樫風": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "樫風"
-    }
-   ]
-  },
   "アシダカヲズ": {
    "j": ", ",
    "p": [
@@ -171579,15 +171704,6 @@
     }
    ]
   },
-  "ゆあま": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ゆあま",
-     "r": "著"
-    }
-   ]
-  },
   "あげはる": {
    "j": ", ",
    "p": [
@@ -171596,35 +171712,11 @@
     }
    ]
   },
-  "うさみみき": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "うさみみき"
-    }
-   ]
-  },
   "散葉ちんみ": {
    "j": ", ",
    "p": [
     {
      "n": "散葉ちんみ"
-    }
-   ]
-  },
-  "葵季むつみ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "葵季むつみ"
-    }
-   ]
-  },
-  "meji": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "meji"
     }
    ]
   },
@@ -171650,15 +171742,6 @@
     {
      "n": "泉朝樹",
      "r": "著者"
-    }
-   ]
-  },
-  "くわばらたもつ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "くわばらたもつ",
-     "r": "著"
     }
    ]
   },
@@ -172178,14 +172261,6 @@
     }
    ]
   },
-  "FLOWERCHILD": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ＦＬＯＷＥＲＣＨＩＬＤ"
-    }
-   ]
-  },
   "ぷらぱ/アサクラネル/さわやか鮫肌": {
    "j": " / ",
    "p": [
@@ -172213,14 +172288,6 @@
    "p": [
     {
      "n": "ヨン"
-    }
-   ]
-  },
-  "まにお": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "まにお"
     }
    ]
   },
@@ -174639,14 +174706,6 @@
    "p": [
     {
      "n": "サクタロー"
-    }
-   ]
-  },
-  "こるせ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "こるせ"
     }
    ]
   },
@@ -203208,6 +203267,38 @@
      "n": "ｒｉｏｋａ"
     }
    ]
+  },
+  "メレ/遠野めざ/くわばらたもつ/大倉ナタ/FLOWERCHILD/薬師寺うつつ/霧島たまぽ/徒歩10分/瑠夏子": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "メレ"
+    },
+    {
+     "n": "遠野めざ"
+    },
+    {
+     "n": "くわばら たもつ"
+    },
+    {
+     "n": "大倉ナタ"
+    },
+    {
+     "n": "FLOWERCHILD"
+    },
+    {
+     "n": "薬師寺　うつつ"
+    },
+    {
+     "n": "霧島　たまぽ"
+    },
+    {
+     "n": "徒歩10分"
+    },
+    {
+     "n": "瑠夏子"
+    }
+   ]
   }
  },
  "floor": {
@@ -204343,8 +204434,8 @@
    "double": "4Jihan,Koinrandoriinite",
    "plain": "4Jihan,Koinrandorinite"
   },
-  "4滴目-1優しくなれた香り": "4Shizukume-1 Yasashiku Nareta Kaori",
   "4滴目-2優しくなれた香り": "4Shizukume-2 Yasashiku Nareta Kaori",
+  "4滴目-3優しくなれた香り": "4Shizukume-3 Yasashiku Nareta Kaori",
   "4話「シネコンハシゴメシ!」": "4Hanashi “Shinekon Hashigomeshi!”",
   "4話2<完>": "4Hanashi2<Kan>",
   "5~理央と真白とときどき真優": "5 ~Rio To Masshiro To Tokidoki Mahiro",
@@ -205523,6 +205614,11 @@
    "macron": "[Omake21]Shunrai Takkyū",
    "double": "[Omake21]Shunrai Takkyuu",
    "plain": "[Omake21]Shunrai Takkyu"
+  },
+  "[おまけ22]春雷卓球": {
+   "macron": "[Omake22]Shunrai Takkyū",
+   "double": "[Omake22]Shunrai Takkyuu",
+   "plain": "[Omake22]Shunrai Takkyu"
   },
   "[ほか著]はるかわ陽": "[Hoka Cho]Haruka Wa Hi",
   "[キャラクターデザイン]きさらぎゆり/[原作]鴉ぴえろ/[漫画]南高春告": {
@@ -207648,7 +207744,7 @@
    "plain": "[Dai32Kai Kadokawa Manga Shinjin Taisho]Kasaku"
   },
   "【第32話(1)】": "[Dai32Hanashi(1)]",
-  "【第34話】嘘(1)": "[Dai34Hanashi]Uso(1)",
+  "【第35話】錆びた檻の中で(3)": "[Dai35Hanashi]Sabita Ori No Naka De(3)",
   "【第3話】": "[Dai3Hanashi]",
   "【第41話】「仲戯」(1)": "[Dai41Hanashi]“Nakagi”(1)",
   "【第42話】将来的に死んでくれ": {
@@ -213236,6 +213332,11 @@
    "macron": "Shōtokēki To Kasesan.",
    "double": "Shootokeeki To Kasesan.",
    "plain": "Shotokeki To Kasesan."
+  },
+  "ショートショートあの頃と変わらない": {
+   "macron": "Shōtoshōto Ano Koro To Kawaranai",
+   "double": "Shootoshooto Ano Koro To Kawaranai",
+   "plain": "Shotoshoto Ano Koro To Kawaranai"
   },
   "ショートショートこれが彼女らの戦車道": {
    "macron": "Shōtoshōto Kore Ga Kanojora No Senshadō",
@@ -219263,6 +219364,11 @@
    "double": "Oomuroka No139",
    "plain": "Omuroka No139"
   },
+  "大室家の140": {
+   "macron": "Ōmuroka No140",
+   "double": "Oomuroka No140",
+   "plain": "Omuroka No140"
+  },
   "大宮宮美": {
    "macron": "Ōmiya Kumi",
    "double": "Oomiya Kumi",
@@ -223812,7 +223918,6 @@
   },
   "熊": "Kuma",
   "熊倉献": "Kumakurakon",
-  "熟成27": "Jukusei27",
   "熟成28": "Jukusei28",
   "熟成29": "Jukusei29",
   "熟成30": "Jukusei30",
@@ -226228,6 +226333,16 @@
   "第66話お風呂と、本音と、その先と。(3)": "Dai66Hanashi O Furo To,Honne To,Sono Saki To.(3)",
   "第66話お風呂と、本音と、その先と。(4)": "Dai66Hanashi O Furo To,Honne To,Sono Saki To.(4)",
   "第67話": "Dai67Hanashi",
+  "第67話躊躇と、不安と、相談と。(1)": {
+   "macron": "Dai67Hanashi Chūcho To,Fuan To,Sōdan To.(1)",
+   "double": "Dai67Hanashi Chuucho To,Fuan To,Soudan To.(1)",
+   "plain": "Dai67Hanashi Chucho To,Fuan To,Sodan To.(1)"
+  },
+  "第67話躊躇と、不安と、相談と。(2)": {
+   "macron": "Dai67Hanashi Chūcho To,Fuan To,Sōdan To.(2)",
+   "double": "Dai67Hanashi Chuucho To,Fuan To,Soudan To.(2)",
+   "plain": "Dai67Hanashi Chucho To,Fuan To,Sodan To.(2)"
+  },
   "第67話:捨てる": "Dai67Hanashi:Suteru",
   "第68話": "Dai68Hanashi",
   "第6巻": "Dai6Maki",
@@ -229873,7 +229988,6 @@
    "double": "18Hanashi Atashi Ga Koi Ni Ochiru Ni Wa Juubunna Jikandatta(3)",
    "plain": "18Hanashi Atashi Ga Koi Ni Ochiru Ni Wa Jubunna Jikandatta(3)"
   },
-  "2巻第19話": "2Maki Dai19Hanashi",
   "2巻第20話": "2Maki Dai20Hanashi",
   "2巻第21話": "2Maki Dai21Hanashi",
   "2巻第22話": "2Maki Dai22Hanashi",
@@ -229885,7 +229999,6 @@
   "3巻第11話": "3Maki Dai11Hanashi",
   "3巻第12話": "3Maki Dai12Hanashi",
   "3巻第13話": "3Maki Dai13Hanashi",
-  "3巻第3話": "3Maki Dai3Hanashi",
   "3巻第39話": "3Maki Dai39Hanashi",
   "3巻第4話": "3Maki Dai4Hanashi",
   "3巻第40話": "3Maki Dai40Hanashi",
@@ -229976,7 +230089,34 @@
    "macron": "majoccoid / Yotsuba Yūto / nyanya",
    "double": "majoccoid / Yotsuba Yuuto / nyanya",
    "plain": "majoccoid / Yotsuba Yuto / nyanya"
-  }
+  },
+  "たまぽ": "Tamapo",
+  "メレ": "Mere",
+  "メレ/遠野めざ/くわばらたもつ/大倉ナタ/FLOWERCHILD/薬師寺うつつ/霧島たまぽ/徒歩10分/瑠夏子": {
+   "macron": "Mere / Tōnomeza / Kuwabara Tamotsu / Ōkura Nata / FLOWERCHILD / Yakushiji Utsutsu / Kirishima Tamapo / Toho10Bun / Rukako",
+   "double": "Mere / Toonomeza / Kuwabara Tamotsu / Ookura Nata / FLOWERCHILD / Yakushiji Utsutsu / Kirishima Tamapo / Toho10Bun / Rukako",
+   "plain": "Mere / Tonomeza / Kuwabara Tamotsu / Okura Nata / FLOWERCHILD / Yakushiji Utsutsu / Kirishima Tamapo / Toho10Bun / Rukako"
+  },
+  "分": "Bun",
+  "徒歩": "Toho",
+  "徒歩10分": "Toho10Bun",
+  "第35話錆びた檻の中で(1)": "Dai35Hanashi Sabita Ori No Naka De(1)",
+  "第35話錆びた檻の中で(2)": "Dai35Hanashi Sabita Ori No Naka De(2)",
+  "第35話錆びた檻の中で(3)": "Dai35Hanashi Sabita Ori No Naka De(3)",
+  "第67話紡いだ糸(1)": "Dai67Hanashi Tsumuida Ito(1)",
+  "第67話紡いだ糸(2)": "Dai67Hanashi Tsumuida Ito(2)",
+  "第67話紡いだ糸(3)": "Dai67Hanashi Tsumuida Ito(3)",
+  "運動部編": {
+   "macron": "Undōbu Hen",
+   "double": "Undoubu Hen",
+   "plain": "Undobu Hen"
+  },
+  "部活動百合アンソロジー": {
+   "macron": "Bukatsudō Yuri Ansorojī",
+   "double": "Bukatsudou Yuri Ansorojii",
+   "plain": "Bukatsudo Yuri Ansoroji"
+  },
+  "霧島たまぽ": "Kirishima Tamapo"
  },
  "phrases": {
   "#0051": "Ch. 005-1",
@@ -230520,6 +230660,7 @@
   "4服目": "4-fukume",
   "4滴目-1優しくなれた香り": "4-tekime - 1 Yasashiku Nareta Kaori",
   "4滴目-2優しくなれた香り": "4-tekime - 2 Yasashiku Nareta Kaori",
+  "4滴目-3優しくなれた香り": "4-tekime - 3 Yasashiku Nareta Kaori",
   "4皿目": "4-sarame",
   "4話「シネコンハシゴメシ!」": "Ch. 4 “Shinekon Hashigomeshi!”",
   "4話2<完>": "Ch. 4-2 < Kan >",
@@ -231009,6 +231150,7 @@
   "[おまけ19]春雷卓球": "Bonus 19 Shunrai Takkyū",
   "[おまけ20]春雷卓球": "Bonus 20 Shunrai Takkyū",
   "[おまけ21]春雷卓球": "Bonus 21 Shunrai Takkyū",
+  "[おまけ22]春雷卓球": "Bonus 22 Shunrai Takkyū",
   "[おまけ8]春雷卓球": "Bonus 8 Shunrai Takkyū",
   "[おまけ9]春雷卓球": "Bonus 9 Shunrai Takkyū",
   "[テーマ読切:○○な女]最低な君が好き": "[Tēma Yomikiri: ○ ○Na Onna] Saiteina Kimi ga Suki",
@@ -231435,6 +231577,9 @@
   "【第32話】ほどいて(1)": "Ch. 32 Hodoite (1)",
   "【第33話】朱くて空っぽ(1)": "Ch. 33 Akakute Karappo (1)",
   "【第34話】嘘(1)": "Ch. 34 Uso (1)",
+  "【第35話】錆びた檻の中で(1)": "Ch. 35 Sabita Ori no Naka de (1)",
+  "【第35話】錆びた檻の中で(2)": "Ch. 35 Sabita Ori no Naka de (2)",
+  "【第35話】錆びた檻の中で(3)": "Ch. 35 Sabita Ori no Naka de (3)",
   "【第38話】「汚搦」": "Ch. 38 “O Karami”",
   "【第39話】「空同」(1)": "Ch. 39 “Sora Dō” (1)",
   "【第3話】": "Ch. 3",
@@ -233464,6 +233609,7 @@
   "ショートケーキと加瀬さん": "Shōtokēki to Kasesan",
   "ショートケーキと加瀬さん。": "Shōtokēki to Kasesan.",
   "ショートショートあなたにとって可愛いとは?": "Shōtoshōto Anata ni Totte Kawaii to wa?",
+  "ショートショートあの頃と変わらない": "Shōtoshōto Ano Koro to Kawaranai",
   "ショートショートこれが彼女らの戦車道": "Shōtoshōto Kore ga Kanojora no Senshadō",
   "ショートショートこれも大事な宝物": "Shōtoshōto Kore mo Daijina Takaramono",
   "ショートショートキメラ重機": "Shōtoshōto Kimera Jūki",
@@ -235079,6 +235225,7 @@
   "大室家の137": "Ōmuroka no 137",
   "大室家の138": "Ōmuroka no 138",
   "大室家の139": "Ōmuroka no 139",
+  "大室家の140": "Ōmuroka no 140",
   "大宮宮美": "Ōmiya Miyami",
   "大島永遠": "Ōshima Towa",
   "大崎さんと小森さん": "Ōsakisan to Komorisan",
@@ -238155,6 +238302,8 @@
   "第66話集う者たち(3)": "Ch. 66 Tsudō Monotachi (3)",
   "第66話:期待外れだったぜ": "Ch. 66 Kitaihazuredatta Ze",
   "第67話": "Ch. 67",
+  "第67話躊躇と、不安と、相談と。(1)": "Ch. 67 Chūcho to, Fuan to, Sōdan to. (1)",
+  "第67話躊躇と、不安と、相談と。(2)": "Ch. 67 Chūcho to, Fuan to, Sōdan to. (2)",
   "第67話:捨てる": "Ch. 67 Suteru",
   "第68話": "Ch. 68",
   "第69話": "Ch. 69",
@@ -239890,7 +240039,15 @@
   "majoccoid": "majoccoid",
   "nonco": "nonco",
   "sono.N": "sono.N",
-  "{2話}告白": "{2-wa} Kokuhaku"
+  "{2話}告白": "{2-wa} Kokuhaku",
+  "第35話錆びた檻の中で(1)": "Ch. 35 Sabita Ori no Naka de (1)",
+  "第35話錆びた檻の中で(2)": "Ch. 35 Sabita Ori no Naka de (2)",
+  "第35話錆びた檻の中で(3)": "Ch. 35 Sabita Ori no Naka de (3)",
+  "第67話紡いだ糸(1)": "Ch. 67 Tsumuida Ito (1)",
+  "第67話紡いだ糸(2)": "Ch. 67 Tsumuida Ito (2)",
+  "第67話紡いだ糸(3)": "Ch. 67 Tsumuida Ito (3)",
+  "運動部編": "Undōbu Hen",
+  "部活動百合アンソロジー": "Bukatsudō Yuri Ansorojī"
  },
  "platforms": {
   "BOOK☆WALKER": "BOOK☆WALKER",

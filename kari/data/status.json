@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-17T13:47:37+00:00",
+ "generated": "2026-12-17T16:48:22+00:00",
  "since_last": {
-  "at": "2026-12-17T06:46:11+00:00",
+  "at": "2026-12-17T13:47:37+00:00",
   "statistics": {}
  },
  "means": {
@@ -24,21 +24,21 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-17",
-  "releases": 1233,
-  "works": 2779,
+  "at": "2026-12-18",
+  "releases": 1238,
+  "works": 2780,
   "platforms": 19,
   "series_rows": 3377,
-  "assembled": 3383,
-  "awaiting_identifier": 6,
+  "assembled": 3384,
+  "awaiting_identifier": 7,
   "identification": {
-   "discovery-candidate": 881,
-   "known-work-match": 40,
-   "platform-genre": 312
+   "discovery-candidate": 885,
+   "known-work-match": 43,
+   "platform-genre": 310
   },
   "collapsed": {
-   "duplicate_chapters": 301,
-   "resolver": 188,
+   "duplicate_chapters": 300,
+   "resolver": 192,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -502,8 +502,8 @@
    {
     "name": "author names romanised as one word",
     "means": "people whose Latin name a reader is shown closed up, because the reading behind it states no word break: 太陽まりい is filed タイヨウマリイ and reads Taiyōmarii where the person is 太陽 まりい. It falls when a source states a division and cannot fall any other way, since the only alternative is guessing where somebody's name divides. Some of the residue is names that genuinely have one element.",
-    "budget": 1235,
-    "value": 1235,
+    "budget": 1216,
+    "value": 1237,
     "measure": "arrival"
    },
    {
@@ -523,7 +523,7 @@
    {
     "name": "publisher readings nobody has settled",
     "means": "publisher and imprint keys shipped as a romanisation of ours over a reading no source states, which is what the mark beside them says. A coverage deficit and the other half of the budget above it: that one reached zero by romanising, and a romanisation is the reading spelt out. It falls as readings get sourced, and it is measured on the shipped map so that hiding the mark would show as a fall nobody earned.",
-    "budget": 24,
+    "budget": 23,
     "value": 24,
     "measure": "arrival"
    },
@@ -537,14 +537,14 @@
    {
     "name": "kana names with no stated division",
     "means": "author names written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because the surface states no boundary and the reading is the surface. A coverage deficit and not a fault count: こかむも is printed Kokamumo by its own publisher and belongs in this number as much as Igarashiyumiko did. It falls only when a source states a division, which `a division cites its source` is what enforces, and it never reaches zero.",
-    "budget": 256,
+    "budget": 252,
     "value": 256,
     "measure": "arrival"
    },
    {
     "name": "kana titles with no stated division",
     "means": "titles written entirely in kana whose romanisation ships as one unbroken word of eight letters or more, because pass 1 takes the kana as the reading and states no word in it. Falls as the media-arts catalogue's yomi or another source states the words; a coinage stays in it.",
-    "budget": 57,
+    "budget": null,
     "value": 57,
     "measure": "arrival"
    },
@@ -558,8 +558,8 @@
    {
     "name": "author readings no source states",
     "means": "author names a reader meets as a romanisation carrying the unverified mark, because the reading behind the romanisation is a morphological analyser's and nobody else's. A coverage deficit and not a fault count, and the number a naming round is against. It falls when a name is sourced or a reviewer weighs a reading, since those are the two bases `build.py` clears the mark for. A fall with no new citation behind it means the mark stopped rendering, which is the failure this counts to prevent.",
-    "budget": 568,
-    "value": 568,
+    "budget": 538,
+    "value": 570,
     "measure": "arrival"
    },
    {
@@ -600,7 +600,7 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 15,
+    "budget": 17,
     "value": 15,
     "measure": "arrival"
    },
@@ -649,21 +649,21 @@
    {
     "name": "readings an analyser no longer installed produced",
     "means": "analyser readings stamped with a version other than the one this run holds. requirements.txt pins the analyser so an upgrade is a decision rather than whatever pip resolved that morning, and this is the other half of that: the day the pin moves, every reading made under the old version still says what that analyser thought. It falls as those are re-made or overridden and it rises when the pin does, which is the only time it should. On 2026-09-24 an unpinned upgrade took 40 titles out of `ordinary` and put the mark on 36, and no measure was asking whether the analyser under the rule had changed.",
-    "budget": 181,
+    "budget": 187,
     "value": 181,
     "measure": "report"
    },
    {
     "name": "titles read by a machine, unmarked",
     "means": "titles a reader is shown spelled from an analyser's reading with no mark on it. Created by the 2026-08-10 ruling that ordinary vocabulary in a title needs no mark; falls when a title gets a stated or researched reading. A rise means new works, or a widened rule letting through something the analyser was guessing at.",
-    "budget": 1247,
+    "budget": 1238,
     "value": 1247,
     "measure": "arrival"
    },
    {
     "name": "uncertain readings",
     "means": "readings assembled character by character because no analyser could read the word. A rise means new works whose kanji nothing can read, or a regression in the analyser passes.",
-    "budget": 64,
+    "budget": 63,
     "value": 64,
     "measure": "arrival"
    },
@@ -684,7 +684,7 @@
    {
     "name": "works showing a romanisation",
     "means": "works with no English name, showing a romanisation instead. Distinct from the budget above, which a romanisation satisfies: this is the one that answers 'can a reader tell what this is'. Never reaches zero, because romanising is right for a coinage.",
-    "budget": 27,
+    "budget": 28,
     "value": 27,
     "measure": "arrival"
    },
@@ -719,7 +719,7 @@
    {
     "name": "one work under two names in a list",
     "means": "pairs of rows in one list whose titles fold equal and whose credits share a person, which is one work offered twice under two names. Measured on the shipped rows and never on the identity registry, so it reports the pairs the registry has not joined. A queue rather than a fault count: each pair needs deciding, and the number falls by deciding them.",
-    "budget": 3,
+    "budget": 4,
     "value": 3,
     "measure": "regression"
    },
@@ -727,48 +727,51 @@
     "name": "facts with more than one home",
     "means": "a vocabulary, a shape or a rule typed into a second file",
     "budget": 12,
-    "value": 12,
-    "measure": "source"
+    "value": null,
+    "measure": "source",
+    "not_measured": "source-quality budget; measured at check-in"
    },
    {
     "name": "impossibilities asserted without evidence",
     "means": "a comment saying something cannot happen, naming nothing that proves it",
     "budget": 0,
-    "value": 0,
-    "measure": "source"
+    "value": null,
+    "measure": "source",
+    "not_measured": "source-quality budget; measured at check-in"
    },
    {
     "name": "invented markup in tests",
     "means": "page-shaped string literals of 200 characters or more in test files, which is markup somebody wrote from memory standing in for a page. Falls as tests move to data/fixtures/; does not reach zero, because some platforms have no cached page to cut. A rise means a test went back to inventing one.",
     "budget": 77,
-    "value": 77,
-    "measure": "source"
+    "value": null,
+    "measure": "source",
+    "not_measured": "source-quality budget; measured at check-in"
    },
    {
     "name": "nicovideo works with no rights",
     "means": "ニコニコ works captured with no copyright line read off their page, which is the only field the platform gives that names a publisher. Falls when the capture re-runs against the widened pattern; does not reach zero, because a work its own author posted carries no copyright element at all.",
-    "budget": 78,
+    "budget": 80,
     "value": 78,
     "measure": "arrival"
    },
    {
     "name": "modules reading a corpus file",
     "means": "modules that open one of the compiled JSON files by path instead of asking the store; §13 made the store the compiled form and `adapters/population.py` the one reader",
-    "budget": 14,
+    "budget": 15,
     "value": 14,
     "measure": "regression"
    },
    {
     "name": "adapters fetching without net.py",
     "means": "modules that call urlopen themselves instead of going through adapters/net.py, and so have no per-host pause, no retry for a 503, no status code to tell an absent work from a refused request, and no sight of a redirect. Falls as each one is migrated. Its floor is not zero: adapters/editions/capture.py sends one route an extra header and keeps everything else net.py has, and a route that must not be fetched at all should not be made convenient.",
-    "budget": 30,
+    "budget": 31,
     "value": 30,
     "measure": "regression"
    },
    {
     "name": "captures with no floor",
     "means": "adapters that fetch from a host, write into data/source, and have nothing to refuse on. A host serving nonsense replaces the last good capture and reports success. adapters/ledger.py reports the damage afterwards; a floor prevents it.",
-    "budget": 7,
+    "budget": 8,
     "value": 7,
     "measure": "regression"
    },
@@ -783,7 +786,7 @@
     "name": "bookwalker series unread",
     "means": "BOOK☆WALKER rows whose series listing has not been read to the end, so their volume list and the first publication drawn from it rest on whichever volumes were fetched. The shelf linked one volume for 1,175 of them and this module read only page one of a paginated listing for a few more. Falls as adapters/recon/bookwalker_volumes.py --follow-series works through them, and reaches zero, because every row counted here names a series to fetch.",
     "budget": 0,
-    "value": 0,
+    "value": 1,
     "measure": "regression"
    },
    {
@@ -804,7 +807,7 @@
     "name": "undated cmoa candidates",
     "means": "the same count for the コミックシーモア half of the queue, falling as adapters/cmoa_volumes.py works through it. Its floor is high and known: cmoa states an ISBN or an 出版年月 only where a volume was printed, and 754 of the 1,844 rows come from two digital distributors whose pages carry neither.",
     "budget": 11,
-    "value": 11,
+    "value": 17,
     "measure": "arrival"
    },
    {
@@ -831,14 +834,14 @@
    {
     "name": "works holding fewer volumes than the shop states",
     "means": "works コミックシーモア sells more volumes of than the corpus holds, which is a capture that has fallen behind. The shop is Tier C and this asserts only that two parties disagree about a countable thing. A rise is ordinary, and is what a series publishing ahead of the next capture looks like.",
-    "budget": 56,
-    "value": 56,
+    "budget": 58,
+    "value": 57,
     "measure": "arrival"
    },
    {
     "name": "works holding more volumes than the shop states",
     "means": "the other direction, counted apart so a fixed over-count cannot hide a new under-count. Mostly products counted as volumes: BOOK☆WALKER lists free sample editions among a series' items and the ingest numbers every item, which is how MURCIÉLAGO came to have 32 volumes where the shop and the bibliography both say 29. Should fall to near nothing once a volume number is read from the product title; what is left is a work the shop has delisted from.",
-    "budget": 49,
+    "budget": 41,
     "value": 49,
     "measure": "report"
    },
@@ -853,8 +856,9 @@
     "name": "scraped counters in chapter names",
     "means": "chapter names ending in the view or like counts printed next to them on the source page. A rise means an extractor has gone back to flattening a chapter block into one run of text instead of reading the element the page names as the title.",
     "budget": 0,
-    "value": 0,
-    "measure": "source"
+    "value": null,
+    "measure": "source",
+    "not_measured": "source-quality budget; measured at check-in"
    },
    {
     "name": "announced works the corpus does not hold",
@@ -866,14 +870,14 @@
    {
     "name": "updates naming a work we do not hold",
     "means": "release rows whose work has no record, so the row links to the platform and nowhere else and the work cannot be browsed, searched or classified. Coverage stated as a deficit, because there is no floor to hold it up: it falls as the works are judged against DEFINITIONS §2 and given records, and it reaches zero, since every row counted here names a work to decide about. A rise means a discovery pass has started reporting updates for works no capture covers. Rulings already made are in data/queue/unheld-works.yaml and reduce nothing.",
-    "budget": 7,
+    "budget": 2,
     "value": 7,
     "measure": "arrival"
    },
    {
     "name": "works whose first publication country is unattested",
     "means": "works whose `first_publication.country` is empty, which is DEFINITIONS §6's inclusion test not having run. It read 0 until now because build.py wrote the literal \"JP\" on every record, so the field asserted the answer and no check on it could fail. Every source here catalogues the Japanese EDITION and none states where the work first appeared, so this falls one work at a time as a serialisation venue is read off a publisher's page and recorded in data/scope.yaml. A rise means the corpus grew, which is expected, and the number to watch is the share rather than the count.",
-    "budget": 2776,
+    "budget": 2765,
     "value": 2776,
     "measure": "report"
    },
@@ -901,7 +905,7 @@
    {
     "name": "rows with a moving address",
     "means": "rows anchored on a chapter address whose identifier holds no work-level address on the same host. A chapter address moves when the work publishes, so a rise means a work has arrived whose address nobody has read yet and which would be minted a second identifier the next time it updates. Run adapters/gigaviewer/workaddress.py and apply what it writes with identity.py --attachments.",
-    "budget": 8,
+    "budget": 9,
     "value": 8,
     "measure": "arrival"
    },
@@ -936,7 +940,7 @@
    {
     "name": "attested rows with no access state",
     "means": "attested releases that state no access on a platform whose other rows do, nearly always because the route that read them reads none. `rows with no access state, by route` lists them. A number to work down by route, not a tripwire: `adapters/fieldaudit.py` is the one for a platform going silent.",
-    "budget": 3,
+    "budget": 0,
     "value": 3,
     "measure": "report"
    },
@@ -950,14 +954,14 @@
    {
     "name": "volume rows with no publication date",
     "means": "volumes on a work's print run that state no printing date, which is what the dating passes work through",
-    "budget": 2677,
+    "budget": 2651,
     "value": 2677,
     "measure": "arrival"
    },
    {
     "name": "predicted updates already behind the run",
     "means": "works whose stated rhythm names a date the run has already passed, so the updates tab reports them overdue. Either the series has gone quiet or the date was worked out for a slot the month's chapter had already filled",
-    "budget": 2,
+    "budget": 0,
     "value": 2,
     "measure": "report"
    },
@@ -980,31 +984,11 @@
  "source_health": {
   "failing": [
    {
-    "source": "cmoa-shelf",
-    "stage": "stage-print",
-    "consecutive": 134,
-    "failing_since": "2026-10-16",
-    "days": 62,
-    "last_ok": null,
-    "error": "net.Refused: www.cmoa.jp refused https://www.cmoa.jp/search/result/?genre_id=0000037&sort=14&page=1: HTTP 503 after 5 attempt(s)",
-    "issue": true
-   },
-   {
-    "source": "stale:stage-print:cmoa-shelf",
-    "stage": "freshness",
-    "consecutive": 134,
-    "failing_since": "2026-10-16",
-    "days": 62,
-    "last_ok": null,
-    "error": "1 file(s) past their age, e.g. data/queue/cmoa-yuri.yaml dated 2026-08-04",
-    "issue": true
-   },
-   {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 134,
+    "consecutive": 135,
     "failing_since": "2026-10-16",
-    "days": 62,
+    "days": 63,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -1012,15 +996,15 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 82,
+    "consecutive": 83,
     "failing_since": "2026-11-09",
-    "days": 38,
+    "days": 39,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
    }
   ],
-  "healthy": 171,
+  "healthy": 173,
   "threshold": 3
  },
  "standing": {
@@ -1034,7 +1018,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 137,
+   "age_days": 138,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1048,7 +1032,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 131,
+   "age_days": 132,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1062,7 +1046,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-11-21",
-   "age_days": 26,
+   "age_days": 27,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1076,7 +1060,7 @@
    "works": 991,
    "rows": 2607,
    "retrieved": "2026-11-21",
-   "age_days": 26,
+   "age_days": 27,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1086,11 +1070,11 @@
   },
   {
    "source": "bookwalker",
-   "files": 1801,
-   "works": 1801,
-   "rows": 4320,
+   "files": 1802,
+   "works": 1802,
+   "rows": 4321,
    "retrieved": "2026-11-26",
-   "age_days": 21,
+   "age_days": 22,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1104,7 +1088,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-12",
-   "age_days": 5,
+   "age_days": 6,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1117,7 +1101,7 @@
    "files": 2,
    "works": 130,
    "rows": 6387,
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1131,7 +1115,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1143,14 +1127,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1926,
-   "rows": 18193,
-   "retrieved": "2026-12-17",
+   "works": 1949,
+   "rows": 18217,
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17586,
-   "well_formed": 17586,
+   "checked_rows": 17588,
+   "well_formed": 17588,
    "malformed": 0,
    "drop": null
   },
@@ -1159,7 +1143,7 @@
    "files": 5,
    "works": 1050,
    "rows": 8066,
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1173,7 +1157,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11606,
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1187,7 +1171,7 @@
    "files": 889,
    "works": 889,
    "rows": 2328,
-   "retrieved": "2026-12-17",
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1199,21 +1183,21 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 740,
-   "rows": 11104,
-   "retrieved": "2026-12-17",
+   "works": 741,
+   "rows": 11309,
+   "retrieved": "2026-12-18",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11047,
-   "well_formed": 11046,
+   "checked_rows": 11252,
+   "well_formed": 11251,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
-  "runs_held": 0,
-  "previous_at": null,
+  "runs_held": 40,
+  "previous_at": "2026-12-17T06:34:38+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1235,7 +1219,7 @@
   {
    "kind": "candidate",
    "key": "shelf_rows",
-   "count": 2671,
+   "count": 4662,
    "what": "Decide which captured retailer shelf rows this database admits"
   },
   {
@@ -1247,7 +1231,7 @@
   {
    "kind": "debt",
    "key": "data_debts",
-   "count": 49,
+   "count": 46,
    "what": "Bring down counts that may only ratchet downward",
    "rows": {
     "citations withheld from readers": 36,
@@ -1267,45 +1251,44 @@
     "credit phrases spelling a person otherwise": 3,
     "names rendered two ways": 0,
     "one work named two ways across its rows": 0,
-    "author names romanised as one word": 1235,
+    "author names romanised as one word": 1216,
     "divisions read back from a romanisation": 3,
     "divisions resting on a community database": 68,
-    "publisher readings nobody has settled": 24,
+    "publisher readings nobody has settled": 23,
     "renderings with nothing to show": 0,
-    "kana names with no stated division": 256,
-    "kana titles with no stated division": 57,
+    "kana names with no stated division": 252,
     "claims whose evidence their basis does not admit": 102,
-    "author readings no source states": 568,
+    "author readings no source states": 538,
     "credits the corpus files as a venue": 16,
     "interpunct credits nobody has ruled on": 0,
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 15,
+    "credit fields an identifier does not cover": 17,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
     "credits sharing a reading nobody has ruled on": 0,
     "ruby asserting a reading per character": 213,
     "implausible ruby spans": 0,
-    "readings an analyser no longer installed produced": 181,
-    "titles read by a machine, unmarked": 1247,
-    "uncertain readings": 64,
+    "readings an analyser no longer installed produced": 187,
+    "titles read by a machine, unmarked": 1238,
+    "uncertain readings": 63,
     "data reaching the site around the store": 0,
     "titles showing a romanisation nobody has ruled on": 0,
-    "works showing a romanisation": 27,
+    "works showing a romanisation": 28,
     "works carried forward": 0,
     "works shown under an outranked spelling": 0,
     "titles carrying cataloguing punctuation": 0,
     "works offered twice in a list": 0,
-    "one work under two names in a list": 3,
+    "one work under two names in a list": 4,
     "facts with more than one home": 12,
     "impossibilities asserted without evidence": 0,
     "invented markup in tests": 77,
-    "nicovideo works with no rights": 78,
-    "modules reading a corpus file": 14,
-    "adapters fetching without net.py": 30,
-    "captures with no floor": 7,
+    "nicovideo works with no rights": 80,
+    "modules reading a corpus file": 15,
+    "adapters fetching without net.py": 31,
+    "captures with no floor": 8,
     "unreadable bookwalker rows": 15,
     "bookwalker series unread": 0,
     "bookwalker listings unconfirmed": 0,
@@ -1314,25 +1297,25 @@
     "macron boundaries nobody has ruled on": 0,
     "works whose records number one volume twice": 8,
     "volume numbers a page draws twice": 11,
-    "works holding fewer volumes than the shop states": 56,
-    "works holding more volumes than the shop states": 49,
+    "works holding fewer volumes than the shop states": 58,
+    "works holding more volumes than the shop states": 41,
     "shelf admissions a reader cannot follow": 5,
     "scraped counters in chapter names": 0,
     "announced works the corpus does not hold": 0,
-    "updates naming a work we do not hold": 7,
-    "works whose first publication country is unattested": 2776,
+    "updates naming a work we do not hold": 2,
+    "works whose first publication country is unattested": 2765,
     "scope questions left open": 2,
     "targets a capture wrote no row for": 7,
     "producers not yet scheduled": 8,
-    "rows with a moving address": 8,
+    "rows with a moving address": 9,
     "listing series with no feed of their own": 0,
     "series names holding a page title": 0,
     "ruby spans that do not spell their own name": 11,
     "incomplete attested rows": 0,
-    "attested rows with no access state": 3,
+    "attested rows with no access state": 0,
     "works without English": 0,
-    "volume rows with no publication date": 2677,
-    "predicted updates already behind the run": 2,
+    "volume rows with no publication date": 2651,
+    "predicted updates already behind the run": 0,
     "volume rows a page counts but cannot list": 0,
     "works named by a truncation": 0
    }
@@ -1346,8 +1329,8 @@
    "completed": 512,
    "active": 277,
    "dormant": 149,
-   "slow": 71,
-   "unknown": 48,
+   "slow": 72,
+   "unknown": 47,
    "hiatus": 1
   },
   "english_basis": {
