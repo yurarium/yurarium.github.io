@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-18",
+ "generated": "2026-12-19",
  "note": "One record per credit, with the works it is named on and the role on each edge. Addresses are opaque and minted: a credit read three ways in a day would have broken a name-shaped one twice. Fetched only when a credit page is opened.",
- "count": 2500,
+ "count": 2502,
  "credits": {
   "c00001": {
    "credit": "クール教信者",
@@ -887,6 +887,9 @@
     },
     {
      "id": "w02001"
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -1035,7 +1038,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00016"
+     "id": "w00016",
+     "roles": [
+      "著"
+     ]
     },
     {
      "id": "w00091"
@@ -1768,6 +1774,9 @@
      "roles": [
       "原作"
      ]
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -1903,6 +1912,9 @@
     },
     {
      "id": "w03499"
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -6110,6 +6122,9 @@
     },
     {
      "id": "w01477"
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -13286,6 +13301,9 @@
    "works": [
     {
      "id": "w00691"
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -14693,6 +14711,9 @@
     },
     {
      "id": "w02653"
+    },
+    {
+     "id": "w03589"
     }
    ],
    "spellings": [
@@ -30994,6 +31015,9 @@
     },
     {
      "id": "w02341"
+    },
+    {
+     "id": "w03588"
     }
    ],
    "spellings": [
@@ -38597,6 +38621,30 @@
    ],
    "spellings": [
     "丸井きのみ"
+   ]
+  },
+  "c02509": {
+   "credit": "メレ",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03588"
+    }
+   ],
+   "spellings": [
+    "メレ"
+   ]
+  },
+  "c02510": {
+   "credit": "徒歩10分",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03588"
+    }
+   ],
+   "spellings": [
+    "徒歩10分"
    ]
   }
  },
