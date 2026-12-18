@@ -2337,9 +2337,7 @@
    "kind_basis": "episode numbered 11",
    "kind_inferred": true,
    "preferred": "カドコミ",
-   "also_on": [
-    "ニコニコ漫画"
-   ],
+   "also_on": [],
    "is_preferred": true,
    "feed_date": "2026-11-28",
    "wid": "w00222",
@@ -5020,10 +5018,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "１５巻 第９０球 「示すしかなかろ」（１）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 88",
    "kind_inferred": true,
@@ -16850,9 +16848,9 @@
    "provenance": "attested",
    "free": true,
    "ahead_n": 5,
-   "ahead_ep": "第24話(2)",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "第23話(1)",
+   "ahead_ep": "第24.5話",
+   "ahead_next_free": "2027-01-01",
+   "ahead_next_ep": "第23話(2)",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 22",
    "kind_inferred": true,
@@ -16949,10 +16947,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "１５巻 第９０球 「示すしかなかろ」（１）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -18087,12 +18085,12 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
-   "kind_basis": "numbered 13, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_basis": "episode numbered 13",
    "kind_inferred": true,
    "preferred": "Gコミ",
    "also_on": [],
@@ -18159,10 +18157,10 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 22",
    "kind_inferred": true,
@@ -19556,7 +19554,7 @@
    "provenance": "attested",
    "free": true,
    "kind": "other",
-   "kind_basis": "reads as a volume, artwork or notice, and only 15 of 153 chapters in this series do (10%) — not how this series names its instalments",
+   "kind_basis": "reads as a volume, artwork or notice, and only 15 of 156 chapters in this series do (10%) — not how this series names its instalments",
    "kind_inferred": true,
    "preferred": "コミックDAYS",
    "also_on": [],
@@ -20587,6 +20585,87 @@
    }
   },
   {
+   "id": "nicovideo:65870:2026-11-19",
+   "work": "魔法少女201",
+   "ep": "第59話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-19",
+   "seen": "2026-12-18",
+   "basis": "observed",
+   "conf": "reported",
+   "why": "work-level update date stated by the platform; chapter not identified",
+   "moved": "",
+   "url": "https://manga.nicovideo.jp/watch/mg1177250",
+   "author": "むちゃ",
+   "plat": "nicovideo",
+   "plat_name": "ニコニコ漫画",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "numbered 59, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_inferred": true,
+   "preferred": "ニコニコ漫画",
+   "also_on": [],
+   "is_preferred": true,
+   "episode_count": 9,
+   "free_episodes": 9,
+   "started": "2023-10-19",
+   "work_level": true,
+   "syndicated": true,
+   "origin_note": "carried on ニコニコ漫画; originates on 少年ジャンプ+, which is where it should be read",
+   "channel": null,
+   "feed_date": "2026-11-19",
+   "wid": "w00716",
+   "work_en": {
+    "reading": "マホウ ショウジョ 201",
+    "ruby": [
+     [
+      "魔法",
+      "まほう"
+     ],
+     [
+      "少女",
+      "しょうじょ"
+     ],
+     [
+      "201",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Mahō Shōjo 201",
+     "double": "Mahou Shoujo 201",
+     "plain": "Maho Shojo 201"
+    },
+    "en": "Magical Girl 201",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "Magical Girl 201"
+    },
+    "reading_basis": "analyser",
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "ムチャ",
+    "romaji": {
+     "macron": "Mucha",
+     "double": "Mucha",
+     "plain": "Mucha"
+    },
+    "undivided": true,
+    "basis": "romaji",
+    "reading_basis": "surface",
+    "id": "c00828"
+   }
+  },
+  {
    "id": "nicovideo:63674:2026-11-19",
    "work": "好都合セミフレンド",
    "ep": "第45話",
@@ -20858,87 +20937,6 @@
      "reviewed": "2026-08-04"
     },
     "id": "c00683"
-   }
-  },
-  {
-   "id": "nicovideo:65870:2026-11-19",
-   "work": "魔法少女201",
-   "ep": "第59話",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-19",
-   "seen": "2026-12-18",
-   "basis": "observed",
-   "conf": "reported",
-   "why": "work-level update date stated by the platform; chapter not identified",
-   "moved": "",
-   "url": "https://manga.nicovideo.jp/watch/mg1177250",
-   "author": "むちゃ",
-   "plat": "nicovideo",
-   "plat_name": "ニコニコ漫画",
-   "ident": "discovery-candidate",
-   "free_from": null,
-   "access_modes": [
-    "free"
-   ],
-   "provenance": "attested",
-   "free": true,
-   "kind": "new-chapter",
-   "kind_basis": "numbered 59, but this is the only chapter we hold: the work was already running when we first saw it",
-   "kind_inferred": true,
-   "preferred": "ニコニコ漫画",
-   "also_on": [],
-   "is_preferred": true,
-   "episode_count": 9,
-   "free_episodes": 9,
-   "started": "2023-10-19",
-   "work_level": true,
-   "syndicated": true,
-   "origin_note": "carried on ニコニコ漫画; originates on 少年ジャンプ+, which is where it should be read",
-   "channel": null,
-   "feed_date": "2026-11-19",
-   "wid": "w00716",
-   "work_en": {
-    "reading": "マホウ ショウジョ 201",
-    "ruby": [
-     [
-      "魔法",
-      "まほう"
-     ],
-     [
-      "少女",
-      "しょうじょ"
-     ],
-     [
-      "201",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Mahō Shōjo 201",
-     "double": "Mahou Shoujo 201",
-     "plain": "Maho Shojo 201"
-    },
-    "en": "Magical Girl 201",
-    "basis": "translated",
-    "en_forms": {
-     "translated": "Magical Girl 201"
-    },
-    "reading_basis": "analyser",
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "ムチャ",
-    "romaji": {
-     "macron": "Mucha",
-     "double": "Mucha",
-     "plain": "Mucha"
-    },
-    "undivided": true,
-    "basis": "romaji",
-    "reading_basis": "surface",
-    "id": "c00828"
    }
   },
   {
@@ -22110,6 +22108,393 @@
    }
   },
   {
+   "id": "comicdays:episode:12207421984421587347",
+   "work": "私の推しは悪役令嬢。",
+   "ep": "第66話 集う者たち(3)",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-18",
+   "seen": "2026-11-18",
+   "basis": "observed",
+   "conf": "low",
+   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
+   "moved": "",
+   "url": "https://comic-days.com/episode/12207421984421587347",
+   "author": "青乃下/いのり。/花ヶ田",
+   "plat": "comic-days",
+   "plat_name": "コミックDAYS",
+   "ident": "known-work-match",
+   "free_from": null,
+   "access_modes": [
+    "purchase"
+   ],
+   "access_basis": "the platform's own episode list",
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 66",
+   "kind_inferred": true,
+   "preferred": "コミックDAYS",
+   "also_on": [
+    "一迅プラス"
+   ],
+   "is_preferred": true,
+   "feed_date": "2026-11-18",
+   "wid": "w00165",
+   "work_en": {
+    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "推",
+      "お"
+     ],
+     [
+      "しは",
+      null
+     ],
+     [
+      "悪役",
+      "あくやく"
+     ],
+     [
+      "令嬢",
+      "れいじょう"
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
+     "double": "Watashi no Oshi wa Akuyaku Reijou.",
+     "plain": "Watashi no Oshi wa Akuyaku Reijo."
+    },
+    "en": "I'm in Love with the Villainess",
+    "basis": "official-jp",
+    "en_forms": {
+     "official-jp": "I'm in Love with the Villainess",
+     "licensed": "I'm in Love with the Villainess",
+     "translated": "My Favourite Is the Villainess."
+    },
+    "reading_basis": "analyser",
+    "en_cite": {
+     "source": "series-art",
+     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
+     "kind": "platform",
+     "reviewed": "2026-08-08"
+    },
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "アオノ シモ / イノリ。 / ハナガタ",
+    "ruby": [
+     [
+      "青乃下",
+      "あおのしも"
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "いのり。",
+      null
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "花",
+      "はな"
+     ],
+     [
+      "ヶ",
+      null
+     ],
+     [
+      "田",
+      "た"
+     ]
+    ],
+    "romaji": {
+     "macron": "Aono Shimo / Inori. / Hanagata",
+     "double": "Aono Shimo / Inori. / Hanagata",
+     "plain": "Aono Shimo / Inori. / Hanagata"
+    },
+    "reading_basis": "stated",
+    "basis": "romaji"
+   }
+  },
+  {
+   "id": "comicdays:episode:12207421984421587339",
+   "work": "私の推しは悪役令嬢。",
+   "ep": "第66話 集う者たち(2)",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-18",
+   "seen": "2026-11-18",
+   "basis": "observed",
+   "conf": "low",
+   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
+   "moved": "",
+   "url": "https://comic-days.com/episode/12207421984421587339",
+   "author": "青乃下/いのり。/花ヶ田",
+   "plat": "comic-days",
+   "plat_name": "コミックDAYS",
+   "ident": "known-work-match",
+   "free_from": null,
+   "access_modes": [
+    "purchase"
+   ],
+   "access_basis": "the platform's own episode list",
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 66",
+   "kind_inferred": true,
+   "preferred": "コミックDAYS",
+   "also_on": [
+    "一迅プラス"
+   ],
+   "is_preferred": true,
+   "feed_date": "2026-11-18",
+   "wid": "w00165",
+   "work_en": {
+    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "推",
+      "お"
+     ],
+     [
+      "しは",
+      null
+     ],
+     [
+      "悪役",
+      "あくやく"
+     ],
+     [
+      "令嬢",
+      "れいじょう"
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
+     "double": "Watashi no Oshi wa Akuyaku Reijou.",
+     "plain": "Watashi no Oshi wa Akuyaku Reijo."
+    },
+    "en": "I'm in Love with the Villainess",
+    "basis": "official-jp",
+    "en_forms": {
+     "official-jp": "I'm in Love with the Villainess",
+     "licensed": "I'm in Love with the Villainess",
+     "translated": "My Favourite Is the Villainess."
+    },
+    "reading_basis": "analyser",
+    "en_cite": {
+     "source": "series-art",
+     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
+     "kind": "platform",
+     "reviewed": "2026-08-08"
+    },
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "アオノ シモ / イノリ。 / ハナガタ",
+    "ruby": [
+     [
+      "青乃下",
+      "あおのしも"
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "いのり。",
+      null
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "花",
+      "はな"
+     ],
+     [
+      "ヶ",
+      null
+     ],
+     [
+      "田",
+      "た"
+     ]
+    ],
+    "romaji": {
+     "macron": "Aono Shimo / Inori. / Hanagata",
+     "double": "Aono Shimo / Inori. / Hanagata",
+     "plain": "Aono Shimo / Inori. / Hanagata"
+    },
+    "reading_basis": "stated",
+    "basis": "romaji"
+   }
+  },
+  {
+   "id": "comicdays:episode:12207421984421587335",
+   "work": "私の推しは悪役令嬢。",
+   "ep": "第66話 集う者たち(1)",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2026-11-18",
+   "seen": "2026-11-18",
+   "basis": "observed",
+   "conf": "low",
+   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
+   "moved": "",
+   "url": "https://comic-days.com/episode/12207421984421587335",
+   "author": "青乃下/いのり。/花ヶ田",
+   "plat": "comic-days",
+   "plat_name": "コミックDAYS",
+   "ident": "known-work-match",
+   "free_from": null,
+   "access_modes": [
+    "purchase"
+   ],
+   "access_basis": "the platform's own episode list",
+   "provenance": "attested",
+   "free": false,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 66",
+   "kind_inferred": true,
+   "preferred": "コミックDAYS",
+   "also_on": [
+    "一迅プラス"
+   ],
+   "is_preferred": true,
+   "feed_date": "2026-11-18",
+   "wid": "w00165",
+   "work_en": {
+    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
+    "ruby": [
+     [
+      "私",
+      "わたし"
+     ],
+     [
+      "の",
+      null
+     ],
+     [
+      "推",
+      "お"
+     ],
+     [
+      "しは",
+      null
+     ],
+     [
+      "悪役",
+      "あくやく"
+     ],
+     [
+      "令嬢",
+      "れいじょう"
+     ],
+     [
+      "。",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
+     "double": "Watashi no Oshi wa Akuyaku Reijou.",
+     "plain": "Watashi no Oshi wa Akuyaku Reijo."
+    },
+    "en": "I'm in Love with the Villainess",
+    "basis": "official-jp",
+    "en_forms": {
+     "official-jp": "I'm in Love with the Villainess",
+     "licensed": "I'm in Love with the Villainess",
+     "translated": "My Favourite Is the Villainess."
+    },
+    "reading_basis": "analyser",
+    "en_cite": {
+     "source": "series-art",
+     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
+     "kind": "platform",
+     "reviewed": "2026-08-08"
+    },
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "アオノ シモ / イノリ。 / ハナガタ",
+    "ruby": [
+     [
+      "青乃下",
+      "あおのしも"
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "いのり。",
+      null
+     ],
+     [
+      "/",
+      null
+     ],
+     [
+      "花",
+      "はな"
+     ],
+     [
+      "ヶ",
+      null
+     ],
+     [
+      "田",
+      "た"
+     ]
+    ],
+    "romaji": {
+     "macron": "Aono Shimo / Inori. / Hanagata",
+     "double": "Aono Shimo / Inori. / Hanagata",
+     "plain": "Aono Shimo / Inori. / Hanagata"
+    },
+    "reading_basis": "stated",
+    "basis": "romaji"
+   }
+  },
+  {
    "id": "ichijinsha:episode:12207421984514053340",
    "work": "彩純ちゃんはレズ風俗に興味があります！",
    "ep": "第36話",
@@ -22127,7 +22512,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2027-01-14",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -22237,7 +22622,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2027-01-07",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -22442,7 +22827,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2027-01-07",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -22591,7 +22976,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2027-01-07",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -22870,7 +23255,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2026-12-24",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -23142,7 +23527,7 @@
    "plat": "ichicomi",
    "plat_name": "一迅プラス",
    "ident": "platform-genre",
-   "free_from": "2026-12-24",
+   "free_from": null,
    "access_modes": [
     "purchase"
    ],
@@ -23239,11 +23624,11 @@
    "ident": "platform-genre",
    "free_from": "2026-12-17",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 6",
    "kind_inferred": true,
@@ -23332,11 +23717,11 @@
    "ident": "platform-genre",
    "free_from": "2026-12-17",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 5",
    "kind_inferred": true,
@@ -23419,11 +23804,11 @@
    "ident": "platform-genre",
    "free_from": "2026-12-17",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 5",
    "kind_inferred": true,
@@ -23528,11 +23913,11 @@
    "ident": "platform-genre",
    "free_from": "2026-12-17",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 4",
    "kind_inferred": true,
@@ -23615,11 +24000,11 @@
    "ident": "platform-genre",
    "free_from": "2026-12-17",
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
    "kind_basis": "episode numbered 3",
    "kind_inferred": true,
@@ -26011,393 +26396,6 @@
      "reviewed": "2026-08-04"
     },
     "id": "c00117"
-   }
-  },
-  {
-   "id": "comicdays:episode:12207421984421587347",
-   "work": "私の推しは悪役令嬢。",
-   "ep": "第66話 集う者たち(3)",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-18",
-   "seen": "2026-11-18",
-   "basis": "observed",
-   "conf": "low",
-   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
-   "moved": "",
-   "url": "https://comic-days.com/episode/12207421984421587347",
-   "author": "青乃下/いのり。/花ヶ田",
-   "plat": "comic-days",
-   "plat_name": "コミックDAYS",
-   "ident": "known-work-match",
-   "free_from": null,
-   "access_modes": [
-    "purchase"
-   ],
-   "access_basis": "the platform's own episode list",
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 66",
-   "kind_inferred": true,
-   "preferred": "コミックDAYS",
-   "also_on": [
-    "一迅プラス"
-   ],
-   "is_preferred": true,
-   "feed_date": "2026-11-18",
-   "wid": "w00165",
-   "work_en": {
-    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "推",
-      "お"
-     ],
-     [
-      "しは",
-      null
-     ],
-     [
-      "悪役",
-      "あくやく"
-     ],
-     [
-      "令嬢",
-      "れいじょう"
-     ],
-     [
-      "。",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
-     "double": "Watashi no Oshi wa Akuyaku Reijou.",
-     "plain": "Watashi no Oshi wa Akuyaku Reijo."
-    },
-    "en": "I'm in Love with the Villainess",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "I'm in Love with the Villainess",
-     "licensed": "I'm in Love with the Villainess",
-     "translated": "My Favourite Is the Villainess."
-    },
-    "reading_basis": "analyser",
-    "en_cite": {
-     "source": "series-art",
-     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
-     "kind": "platform",
-     "reviewed": "2026-08-08"
-    },
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "アオノ シモ / イノリ。 / ハナガタ",
-    "ruby": [
-     [
-      "青乃下",
-      "あおのしも"
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "いのり。",
-      null
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "花",
-      "はな"
-     ],
-     [
-      "ヶ",
-      null
-     ],
-     [
-      "田",
-      "た"
-     ]
-    ],
-    "romaji": {
-     "macron": "Aono Shimo / Inori. / Hanagata",
-     "double": "Aono Shimo / Inori. / Hanagata",
-     "plain": "Aono Shimo / Inori. / Hanagata"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
-   }
-  },
-  {
-   "id": "comicdays:episode:12207421984421587339",
-   "work": "私の推しは悪役令嬢。",
-   "ep": "第66話 集う者たち(2)",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-18",
-   "seen": "2026-11-18",
-   "basis": "observed",
-   "conf": "low",
-   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
-   "moved": "",
-   "url": "https://comic-days.com/episode/12207421984421587339",
-   "author": "青乃下/いのり。/花ヶ田",
-   "plat": "comic-days",
-   "plat_name": "コミックDAYS",
-   "ident": "known-work-match",
-   "free_from": null,
-   "access_modes": [
-    "purchase"
-   ],
-   "access_basis": "the platform's own episode list",
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 66",
-   "kind_inferred": true,
-   "preferred": "コミックDAYS",
-   "also_on": [
-    "一迅プラス"
-   ],
-   "is_preferred": true,
-   "feed_date": "2026-11-18",
-   "wid": "w00165",
-   "work_en": {
-    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "推",
-      "お"
-     ],
-     [
-      "しは",
-      null
-     ],
-     [
-      "悪役",
-      "あくやく"
-     ],
-     [
-      "令嬢",
-      "れいじょう"
-     ],
-     [
-      "。",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
-     "double": "Watashi no Oshi wa Akuyaku Reijou.",
-     "plain": "Watashi no Oshi wa Akuyaku Reijo."
-    },
-    "en": "I'm in Love with the Villainess",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "I'm in Love with the Villainess",
-     "licensed": "I'm in Love with the Villainess",
-     "translated": "My Favourite Is the Villainess."
-    },
-    "reading_basis": "analyser",
-    "en_cite": {
-     "source": "series-art",
-     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
-     "kind": "platform",
-     "reviewed": "2026-08-08"
-    },
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "アオノ シモ / イノリ。 / ハナガタ",
-    "ruby": [
-     [
-      "青乃下",
-      "あおのしも"
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "いのり。",
-      null
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "花",
-      "はな"
-     ],
-     [
-      "ヶ",
-      null
-     ],
-     [
-      "田",
-      "た"
-     ]
-    ],
-    "romaji": {
-     "macron": "Aono Shimo / Inori. / Hanagata",
-     "double": "Aono Shimo / Inori. / Hanagata",
-     "plain": "Aono Shimo / Inori. / Hanagata"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
-   }
-  },
-  {
-   "id": "comicdays:episode:12207421984421587335",
-   "work": "私の推しは悪役令嬢。",
-   "ep": "第66話 集う者たち(1)",
-   "type": "chapter",
-   "adv": true,
-   "web": "serialised",
-   "pub": "2026-11-18",
-   "seen": "2026-11-18",
-   "basis": "observed",
-   "conf": "low",
-   "why": "3 releases of this work share this timestamp — consistent with a metadata refresh or a series import, not same-day publication",
-   "moved": "",
-   "url": "https://comic-days.com/episode/12207421984421587335",
-   "author": "青乃下/いのり。/花ヶ田",
-   "plat": "comic-days",
-   "plat_name": "コミックDAYS",
-   "ident": "known-work-match",
-   "free_from": null,
-   "access_modes": [
-    "purchase"
-   ],
-   "access_basis": "the platform's own episode list",
-   "provenance": "attested",
-   "free": false,
-   "kind": "new-chapter",
-   "kind_basis": "episode numbered 66",
-   "kind_inferred": true,
-   "preferred": "コミックDAYS",
-   "also_on": [
-    "一迅プラス"
-   ],
-   "is_preferred": true,
-   "feed_date": "2026-11-18",
-   "wid": "w00165",
-   "work_en": {
-    "reading": "ワタシ ノ オシ ワ アクヤク レイジョウ。",
-    "ruby": [
-     [
-      "私",
-      "わたし"
-     ],
-     [
-      "の",
-      null
-     ],
-     [
-      "推",
-      "お"
-     ],
-     [
-      "しは",
-      null
-     ],
-     [
-      "悪役",
-      "あくやく"
-     ],
-     [
-      "令嬢",
-      "れいじょう"
-     ],
-     [
-      "。",
-      null
-     ]
-    ],
-    "romaji": {
-     "macron": "Watashi no Oshi wa Akuyaku Reijō.",
-     "double": "Watashi no Oshi wa Akuyaku Reijou.",
-     "plain": "Watashi no Oshi wa Akuyaku Reijo."
-    },
-    "en": "I'm in Love with the Villainess",
-    "basis": "official-jp",
-    "en_forms": {
-     "official-jp": "I'm in Love with the Villainess",
-     "licensed": "I'm in Love with the Villainess",
-     "translated": "My Favourite Is the Villainess."
-    },
-    "reading_basis": "analyser",
-    "en_cite": {
-     "source": "series-art",
-     "url": "https://cdn-img.ichicomi.com/public/series-thumbnail/2550912965923183996-6f30e7f54ac600a3b5a3e455dbcc27eb?1752730099",
-     "kind": "platform",
-     "reviewed": "2026-08-08"
-    },
-    "unverified": true
-   },
-   "author_en": {
-    "reading": "アオノ シモ / イノリ。 / ハナガタ",
-    "ruby": [
-     [
-      "青乃下",
-      "あおのしも"
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "いのり。",
-      null
-     ],
-     [
-      "/",
-      null
-     ],
-     [
-      "花",
-      "はな"
-     ],
-     [
-      "ヶ",
-      null
-     ],
-     [
-      "田",
-      "た"
-     ]
-    ],
-    "romaji": {
-     "macron": "Aono Shimo / Inori. / Hanagata",
-     "double": "Aono Shimo / Inori. / Hanagata",
-     "plain": "Aono Shimo / Inori. / Hanagata"
-    },
-    "reading_basis": "stated",
-    "basis": "romaji"
    }
   },
   {
@@ -32757,10 +32755,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "１５巻 第９０球 「示すしかなかろ」（１）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 87",
    "kind_inferred": true,
@@ -34212,7 +34210,7 @@
    "discovered_on": null,
    "late_discovered": false,
    "access_modes": [
-    "free"
+    "free-timed"
    ],
    "provenance": "attested",
    "free": true,
@@ -46120,9 +46118,9 @@
    "provenance": "attested",
    "free": true,
    "ahead_n": 5,
-   "ahead_ep": "第24話(2)",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "第23話(1)",
+   "ahead_ep": "第24.5話",
+   "ahead_next_free": "2027-01-01",
+   "ahead_next_ep": "第23話(2)",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 22",
    "kind_inferred": true,
@@ -46219,10 +46217,10 @@
    "date_means": "free-from",
    "provenance": "attested",
    "free": true,
-   "ahead_n": 3,
+   "ahead_n": 2,
    "ahead_ep": "１５巻 第９０球 「示すしかなかろ」（２）",
-   "ahead_next_free": "2026-12-18",
-   "ahead_next_ep": "１５巻 第８９球 「言うことが聞けんと？」（２）",
+   "ahead_next_free": "2026-12-25",
+   "ahead_next_ep": "１５巻 第９０球 「示すしかなかろ」（１）",
    "kind": "new-chapter",
    "kind_basis": "episode numbered 86",
    "kind_inferred": true,
@@ -48717,12 +48715,12 @@
    "discovered_on": "2026-11-05",
    "late_discovered": true,
    "access_modes": [
-    "purchase"
+    "free"
    ],
    "provenance": "attested",
-   "free": false,
+   "free": true,
    "kind": "new-chapter",
-   "kind_basis": "numbered 20, but this is the only chapter we hold: the work was already running when we first saw it",
+   "kind_basis": "episode numbered 20",
    "kind_inferred": true,
    "preferred": "竹コミ",
    "also_on": [],
@@ -50366,13 +50364,13 @@
    "plat": "comic-days",
    "plat_name": "コミックDAYS",
    "ident": "discovery-candidate",
-   "free_from": "2026-11-19",
+   "free_from": null,
    "access_modes": [
-    "free"
+    "purchase"
    ],
    "access_basis": "the platform's own episode list",
    "provenance": "attested",
-   "free": true,
+   "free": false,
    "kind": "new-chapter",
    "kind_basis": "work has an earlier release here",
    "kind_inferred": true,

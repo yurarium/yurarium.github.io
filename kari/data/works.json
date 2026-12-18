@@ -1,5 +1,5 @@
 {
- "count": 2776,
+ "count": 2777,
  "works": [
   {
    "work_id": "C256130",
@@ -200354,6 +200354,56 @@
     "url": null,
     "retrieved": "2026-11-21",
     "note": "Identified by asking a licensed retailer what it stocks for a work this database already held. A shop's stock is not publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-bc115f65-ed0d-4802-822a-594935f9ad47",
+   "title": {
+    "ja": "部活動百合アンソロジー"
+   },
+   "creator": "メレ / 遠野めざ / くわばら たもつ / 大倉ナタ / FLOWERCHILD / 薬師寺　うつつ / 霧島　たまぽ / 徒歩10分 / 瑠夏子",
+   "publisher": "KADOKAWA",
+   "imprint": "カドコミ",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/debc115f65-ed0d-4802-822a-594935f9ad47/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-08-05",
+     "url": "https://bookwalker.jp/debc115f65-ed0d-4802-822a-594935f9ad47/"
+    }
+   ],
+   "volumes": [
+    {
+     "designation": "運動部編",
+     "subtitle": "運動部編",
+     "published": "2026-12-07",
+     "delivered": "2026-12-07",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-07",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "KADOKAWA",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "yuri",
+   "marketing_label_basis": {
+    "source": "kadokomi",
+    "url": "https://comic-walker.com/detail/KC_021781_S",
+    "retrieved": "2026-12-13",
+    "note": "The publisher applies its 百合 tag to this work on カドコミ, its own platform. The volumes and their dates are BOOK☆WALKER's, which sells the publisher's edition."
    },
    "explicit_content": false
   }
