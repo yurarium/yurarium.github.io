@@ -166249,6 +166249,14 @@
   }
  },
  "imprints": {
+  "ちゃおプラスコミックス": {
+   "id": "ciao-plus-comics",
+   "name": "ちゃおプラスコミックス",
+   "parent": "ちゃおコミックス",
+   "publishers": [
+    "小学館"
+   ]
+  },
   "IDコミックス　／　Yuri-hime comics": {
    "id": "yurihime-comics",
    "name": "百合姫コミックス",
@@ -167019,14 +167027,6 @@
    "parent": "MFC",
    "publishers": [
     "KADOKAWA"
-   ]
-  },
-  "ちゃおプラスコミックス": {
-   "id": "ciao-plus-comics",
-   "name": "ちゃおプラスコミックス",
-   "parent": "ちゃおコミックス",
-   "publishers": [
-    "小学館"
    ]
   },
   "MFコミックス. フラッパーシリーズ": {
@@ -169235,6 +169235,14 @@
   }
  },
  "credit_parts": {
+  "やぶうち優": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "やぶうち優"
+    }
+   ]
+  },
   "清水幸": {
    "j": ", ",
    "p": [
@@ -170113,19 +170121,20 @@
    "j": ", ",
    "p": [
     {
-     "n": "くずしろ",
-     "r": "著"
+     "n": "くずしろ"
     }
    ]
   },
-  "冬眠結/橙々": {
-   "j": " / ",
+  "冬眠結,橙々": {
+   "j": ", ",
    "p": [
     {
-     "n": "冬眠　結"
+     "n": "冬眠結",
+     "r": "漫画"
     },
     {
-     "n": "橙々"
+     "n": "橙々",
+     "r": "原作"
     }
    ]
   },
@@ -170168,7 +170177,8 @@
    "j": ", ",
    "p": [
     {
-     "n": "中嶋ちずな"
+     "n": "中嶋ちずな",
+     "r": "著者"
     }
    ]
   },
@@ -170851,7 +170861,8 @@
    "j": ", ",
    "p": [
     {
-     "n": "太陽まりい"
+     "n": "太陽まりい",
+     "r": "著者"
     }
    ]
   },
@@ -170863,14 +170874,6 @@
     },
     {
      "n": "Spider Lily"
-    }
-   ]
-  },
-  "やぶうち優": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "やぶうち優"
     }
    ]
   },
@@ -198131,6 +198134,14 @@
     }
    ]
   },
+  "メレ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "メレ"
+    }
+   ]
+  },
   "モユ": {
    "j": ", ",
    "p": [
@@ -198950,6 +198961,17 @@
     }
    ]
   },
+  "冬眠結/橙々": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "冬眠　結"
+    },
+    {
+     "n": "橙々"
+    }
+   ]
+  },
   "冬眠結": {
    "j": ", ",
    "p": [
@@ -198968,17 +198990,6 @@
     {
      "n": "橙々",
      "r": "原作"
-    }
-   ]
-  },
-  "冬眠結,橙々": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "冬眠結"
-    },
-    {
-     "n": "橙々"
     }
    ]
   },
@@ -200130,6 +200141,14 @@
    "p": [
     {
      "n": "後谷戸隆"
+    }
+   ]
+  },
+  "徒歩10分": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "徒歩10分"
     }
    ]
   },
@@ -203327,22 +203346,6 @@
    "p": [
     {
      "n": "ｒｉｏｋａ"
-    }
-   ]
-  },
-  "メレ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "メレ"
-    }
-   ]
-  },
-  "徒歩10分": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "徒歩10分"
     }
    ]
   }
@@ -207802,11 +207805,6 @@
   "【第4話】": "[Dai4Hanashi]",
   "【第4話】怨天様": "[Dai4Hanashi]Ontensama",
   "【第4話】言いなり": "[Dai4Hanashi]Iinari",
-  "【第53話(2)】放課後": {
-   "macron": "[Dai53Hanashi(2)]Hōkago",
-   "double": "[Dai53Hanashi(2)]Houkago",
-   "plain": "[Dai53Hanashi(2)]Hokago"
-  },
   "【第5話(1)】ふれっしゅ初陣!これが私のステージデビュー!?": {
    "macron": "[Dai5Hanashi(1)]Furesshu Uijin!Kore Ga Watashi No Sutēji Debyū!?",
    "double": "[Dai5Hanashi(1)]Furesshu Uijin!Kore Ga Watashi No Suteeji Debyuu!?",
@@ -226240,7 +226238,6 @@
   "第3話【完結】": "Dai3Hanashi[Kanketsu]",
   "第3話(1)": "Dai3Hanashi(1)",
   "第3話(2)": "Dai3Hanashi(2)",
-  "第4-2話地獄の特訓!たえFlyHigh!": "Dai4-2Hanashi Jigoku No Tokkun!TaeFly High!",
   "第40話": "Dai40Hanashi",
   "第41話": "Dai41Hanashi",
   "第41話うそつき(1)": "Dai41Hanashi Usotsuki(1)",
@@ -226825,6 +226822,11 @@
    "macron": "Dai53−1Hanashi Hōkago",
    "double": "Dai53−1Hanashi Houkago",
    "plain": "Dai53−1Hanashi Hokago"
+  },
+  "第53−2話放課後": {
+   "macron": "Dai53−2Hanashi Hōkago",
+   "double": "Dai53−2Hanashi Houkago",
+   "plain": "Dai53−2Hanashi Hokago"
   },
   "第53話高貴なるバブ": {
    "macron": "Dai53Hanashi Kōkinaru Babu",
@@ -238837,6 +238839,7 @@
   "第52−3話相愛": "Ch. 52-3 Sōai",
   "第52話囚われの乙女": "Ch. 52 Toraware no Otome",
   "第53−1話放課後": "Ch. 53-1 Hōkago",
+  "第53−2話放課後": "Ch. 53-2 Hōkago",
   "第53話高貴なるバブ": "Ch. 53 Kōkinaru Babu",
   "第54話ムレムレの授業参観": "Ch. 54 Muremure no Jugyō Sankan",
   "第6回困ったときは...": "Ch. 6 Komatta Toki wa...",

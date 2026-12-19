@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-18T16:24:06+00:00",
+ "generated": "2026-12-19T05:57:17+00:00",
  "since_last": {
-  "at": "2026-12-18T13:23:40+00:00",
+  "at": "2026-12-18T16:24:06+00:00",
   "statistics": {
-   "print_only": 1,
-   "chapters": -126
+   "print_only": -1,
+   "chapters": 136
   }
  },
  "means": {
@@ -28,14 +28,14 @@
  },
  "last_run": {
   "at": "2026-12-19",
-  "releases": 1237,
+  "releases": 1236,
   "works": 2780,
   "platforms": 19,
   "series_rows": 3379,
-  "assembled": 3386,
-  "awaiting_identifier": 7,
+  "assembled": 3385,
+  "awaiting_identifier": 6,
   "identification": {
-   "discovery-candidate": 874,
+   "discovery-candidate": 873,
    "known-work-match": 46,
    "platform-genre": 317
   },
@@ -43,7 +43,7 @@
    "duplicate_chapters": 330,
    "resolver": 193,
    "samples": 0,
-   "thin_sitemap": 18
+   "thin_sitemap": 17
   }
  },
  "gate": {
@@ -989,7 +989,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 137,
+    "consecutive": 138,
     "failing_since": "2026-10-16",
     "days": 64,
     "last_ok": null,
@@ -999,7 +999,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 85,
+    "consecutive": 86,
     "failing_since": "2026-11-09",
     "days": 40,
     "last_ok": null,
@@ -1130,8 +1130,8 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1955,
-   "rows": 18315,
+   "works": 1956,
+   "rows": 18316,
    "retrieved": "2026-12-19",
    "age_days": 0,
    "in_scope": true,
@@ -1159,14 +1159,14 @@
    "source": "nicovideo",
    "files": 3,
    "works": 1351,
-   "rows": 11606,
+   "rows": 11618,
    "retrieved": "2026-12-19",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10754,
+   "checked_rows": 10766,
    "well_formed": 0,
-   "malformed": 10754,
+   "malformed": 10766,
    "drop": null
   },
   {
@@ -1187,20 +1187,20 @@
    "source": "webpages",
    "files": 52,
    "works": 741,
-   "rows": 11315,
+   "rows": 11314,
    "retrieved": "2026-12-19",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11258,
-   "well_formed": 11256,
+   "checked_rows": 11257,
+   "well_formed": 11255,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-18T06:32:04+00:00",
+  "previous_at": "2026-12-18T16:20:17+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1327,10 +1327,10 @@
  "statistics": {
   "works": 3379,
   "states": {
-   "print": 1788,
+   "print": 1787,
    "oneshot": 533,
    "completed": 512,
-   "active": 276,
+   "active": 277,
    "dormant": 149,
    "slow": 72,
    "unknown": 48,
@@ -1343,10 +1343,10 @@
    "romaji": 27
   },
   "print_works": 2656,
-  "print_only": 1788,
+  "print_only": 1787,
   "volumes": 6647,
   "with_identifier": 3379,
-  "chapters": 31940,
+  "chapters": 32076,
   "delivery_dated": 1111
  }
 }
