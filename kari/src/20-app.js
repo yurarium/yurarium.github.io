@@ -1453,10 +1453,11 @@ const ABOUT_US = /in what we hold|we hold|nothing here says|this capture|we coul
 // has not already said.
 const SAYS_NOTHING = /for 0 days/i;
 
-// Local, not UTC: a reader in Japan asking whether a chapter is still to come means their today.
-// THE ONE PRODUCER OF TODAY. `predictedRows` kept its own, from `toISOString()`, which is UTC, so
-// between midnight and 09:00 in Japan an announced date was past on the work page and still to come
-// on the coming-soon tab. `now` is for the tests; the page always passes nothing.
+// THE READER'S TODAY, on their own clock and not UTC. It answers two questions only: whether a
+// Japanese day is ahead of the reader (`aheadOfReader`), and what to show as their today. Whether a
+// Japanese date has come is asked of `japanDayISO` below, since every date here is Japan's.
+// `predictedRows` once read UTC from `toISOString()` and then the reader's date, and both left an
+// announced chapter still to come after its day had ended in Japan. `now` is for the tests.
 function localDayISO(d) {
   return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 }
@@ -1801,7 +1802,7 @@ function renderWorkPage() {
   // what it waits on.
   const nextWho = nx && (r.sources || []).length > 1
     ? `<span class="wf-sub">${esc(platName(r.stated_next.platform))}</span>` : '';
-  const nextLine = nx && nx > String(r.latest || '') && nx >= todayISO()
+  const nextLine = nx && nx > String(r.latest || '') && nx >= japanDayISO()
     ? `<p class="wp-next">${esc(T('次回更新：', 'Next chapter: '))}${
         esc(fmtDate(nx, { year: true }))}${jstSpan(nx)}${nextWho}</p>`
     : '';
@@ -2600,7 +2601,9 @@ async function renderReleases() {
   /* NOT BEFORE A SHOP SELLS IT. A shop states 配信開始日 ahead for a pre-order, 27 volumes on
      2026-11-08, 落差 76 to 78 a week apart among them, and this tab leaves forthcoming releases out,
      as it always has. */
-  const today = todayISO();
+  // A SHOP'S DAY IS JAPAN'S, so a volume on sale in Japan today is listed whatever the reader's
+  // clock says.
+  const today = japanDayISO();
   const rows = [];
   (WORKS.works || []).forEach(w => (w.volumes || []).forEach(v => {
     const d = v.published || (String(v.delivered || '') <= today ? v.delivered : null);
@@ -2932,11 +2935,14 @@ function predictedRows(now) {
   // for late yesterday round to zero and appear under tomorrow's heading, and `new Date('2026-01-01')`
   // is UTC midnight while setHours(0,0,0,0) is local, so the two were being mixed. Strings have
   // neither problem and are what the rows are keyed by anyway.
-  // TODAY AND THE HORIZON ARE THE READER'S, from the producer the work page uses. Only the
-  // averaged date below is UTC arithmetic, because it is worked out from two date-only strings,
-  // which `new Date` reads as UTC midnight.
+  // WHETHER A DATE HAS PASSED IS ASKED OF JAPAN'S DAY, because every date here is a Japanese
+  // one. On the reader's clock, a reader in Europe on Sunday evening saw Sunday's announced
+  // chapters as still to come when Sunday had ended in Japan with nothing, and a reader in New
+  // Zealand saw a Japanese day as overdue before it had ended. The horizon is the reader's, a
+  // month either way. Only the averaged date below is UTC arithmetic, because it is worked out
+  // from two date-only strings, which `new Date` reads as UTC midnight.
   const iso = d => d.toISOString().slice(0, 10);
-  const today = todayISO(now);
+  const today = japanDayISO(now);
   const horizonISO = daysAheadISO(SOON_HORIZON_DAYS, now);
   const out = [];
   for (const r of SERIES.series) {

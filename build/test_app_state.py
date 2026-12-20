@@ -7,7 +7,9 @@ THE FAULTS THIS IS FOR. Each was a fact the interface derived twice, with the co
 
 `predictedRows` kept its own today from `toISOString()`, which is UTC, while the work page used the
 reader's local date. Between midnight and 09:00 in Japan an announced chapter date was past on the
-work page and not yet overdue on the coming-soon tab.
+work page and not yet overdue on the coming-soon tab. Both then asked the reader's own date, which
+is still the wrong day for a Japanese one: a reader in Europe on Sunday evening, when it was Monday
+in Japan, saw Sunday's announced chapters as still to come.
 
 'Clear preferences' removed a hand-typed list of keys that left out the name order and the date
 format, and the '…' button lit from a second hand-typed list with the same gap.
@@ -143,7 +145,7 @@ def tab_bar(s, app):
 
 
 def today(s):
-    """The reader's today, from one producer, on the work page and on the coming-soon tab."""
+    """The reader's today is their own date; whether a Japanese date has come is Japan's."""
     s.eq(values([("todayISO", JST_EARLY)])[0], "2026-12-02",
          "today is the reader's local date, not the UTC one")
     s.eq(values([("daysAheadISO", 31, JST_EARLY)])[0], "2027-01-02",
@@ -158,14 +160,46 @@ def today(s):
     rows = values([("predictedRows", JST_EARLY)], SERIES=series)[0]
     by = {r["wid"]: r for r in rows}
     s.eq(by.get("w1", {}).get("overdue"), True,
-         "an announced date before the reader's today is overdue on the coming-soon tab")
+         "an announced date before Japan's today is overdue on the coming-soon tab")
     s.eq(by.get("w2", {}).get("overdue"), False,
-         "and the reader's own today is still announced, not overdue")
+         "and Japan's today is still announced, not overdue")
+    # THE READER'S CLOCK ON EITHER SIDE OF JAPAN'S. 01:30 on 2 December in Tokyo is still
+    # 1 December in London, where 1 December has ended in Japan. 22:30 on 1 December in Tokyo is
+    # already 2 December in Auckland, where 1 December has not ended in Japan.
+    for tz, at, want, why in (
+            ("Europe/London", "2026-12-01T16:30:00Z", [True, False],
+             "a reader behind Japan sees a day that has ended in Japan as overdue"),
+            ("Pacific/Auckland", "2026-12-01T13:30:00Z", [False, False],
+             "and a reader ahead of Japan does not see Japan's today as overdue")):
+        os.environ["TZ"] = tz
+        try:
+            by = {r["wid"]: r for r in values([("predictedRows", at)], SERIES=series)[0]}
+            s.eq([by.get("w1", {}).get("overdue"), by.get("w2", {}).get("overdue")], want, why)
+        finally:
+            os.environ["TZ"] = "Asia/Tokyo"
     # NO SECOND PRODUCER. Any `toISOString()` deciding what today is would be the fault again.
     body = re.search(r"^function predictedRows\(.*?^}", pathlib.Path(interface.APP_JS)
                      .read_text(encoding="utf-8"), re.S | re.M).group(0)
-    s.check("todayISO(" in body and "new Date()" not in body,
-            "predictedRows asks todayISO for today rather than reading the clock itself")
+    s.check("japanDayISO(" in body and "new Date()" not in body,
+            "predictedRows asks japanDayISO whether a date has passed rather than reading the clock")
+    # THE READER'S DATE ONLY WHERE THE READER'S DAY IS MEANT: whether a Japanese day is ahead of
+    # theirs, and the date button's tooltip naming their today (painted in applyRomajiVisibility). Whether a Japanese date has come,
+    # on the work page's next chapter or a shop's on-sale date, is Japan's day.
+    # NOR THE READER'S DATE BY ANOTHER ROUTE: `localDayISO` of a fresh clock is todayISO unnamed.
+    s.eq(len(re.findall(r"localDayISO\(\s*new Date\(\s*\)\s*\)", "\n".join(
+            pathlib.Path(interface.APP_JS).read_text(encoding="utf-8").splitlines()))), 0,
+         "nothing reads the reader's date except through todayISO")
+    # Each call is named by the top-level function it sits in.
+    lines = pathlib.Path(interface.APP_JS).read_text(encoding="utf-8").splitlines()
+    callers, inside = set(), None
+    for line in lines:
+        m = re.match(r"(?:async )?function (\w+)\(", line)
+        inside = m.group(1) if m else inside
+        if "todayISO(" in line and not line.startswith("function todayISO("):
+            callers.add(inside)
+    callers = sorted(callers)
+    s.eq(callers, ["aheadOfReader", "applyRomajiVisibility"],
+         "the reader's date is asked only whether a day is ahead of theirs and to name their today")
 
 
 def japan_time(s):
