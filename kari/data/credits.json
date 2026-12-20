@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-20",
+ "generated": "2026-12-21",
  "note": "One record per credit, with the works it is named on and the role on each edge. Addresses are opaque and minted: a credit read three ways in a day would have broken a name-shaped one twice. Fetched only when a credit page is opened.",
- "count": 2502,
+ "count": 2505,
  "credits": {
   "c00001": {
    "credit": "クール教信者",
@@ -5938,6 +5938,9 @@
     },
     {
      "id": "w03265"
+    },
+    {
+     "id": "w03593"
     }
    ],
    "spellings": [
@@ -38648,6 +38651,42 @@
    ],
    "spellings": [
     "徒歩10分"
+   ]
+  },
+  "c02511": {
+   "credit": "髙野陽介",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03592"
+    }
+   ],
+   "spellings": [
+    "髙野陽介"
+   ]
+  },
+  "c02512": {
+   "credit": "怜悧",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03591"
+    }
+   ],
+   "spellings": [
+    "怜悧"
+   ]
+  },
+  "c02513": {
+   "credit": "石川扇",
+   "shape": "person",
+   "works": [
+    {
+     "id": "w03591"
+    }
+   ],
+   "spellings": [
+    "石川扇"
    ]
   }
  },
