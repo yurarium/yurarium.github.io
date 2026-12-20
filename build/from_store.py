@@ -149,8 +149,11 @@ def corrections(path=None):
 #: `db7a3abe349a0f24` adds `offer.standing` and `offer.standing_since` (PERSISTENCE-PLAN steps 4
 #: and 5): a source the platform withdrew is drawn on the work page as "No longer on …", and the
 #: platforms refusing us are listed on the status page. A store without them draws neither.
+#: `b51e53f539a8198e` adds `release.first_seen_at`, the minute a chapter was first seen, which the
+#: pipeline's feed emitter sorts each day on so a day's latest additions come first. Nothing here
+#: reads it; a store carrying it is otherwise the same shape.
 KNOWN_SCHEMAS = ("5eaea5c57b33455d", "0bf35cb71a9c480c", "e695e91aab5e9372", "d38fd8cce4898a71",
-                 "2c8a7964d8528cb5", "db7a3abe349a0f24")
+                 "2c8a7964d8528cb5", "db7a3abe349a0f24", "b51e53f539a8198e")
 
 
 def open_store(path):
