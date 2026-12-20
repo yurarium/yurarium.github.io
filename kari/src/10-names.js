@@ -454,7 +454,6 @@ function enHtml(rec, cls, isPerson) {
   // says the reading IS attested and only the spelling is ours, where "not confirmed" would be
   // false. A translation is a third thing again: nothing about it is a pronunciation claim.
   const thing = isPerson ? 'name' : 'title';
-  const who = isPerson ? 'person' : 'work';
   // SAID ONCE. Where the [?] stands beside the name it already says the reading is unconfirmed,
   // and the name's own tooltip said the same thing in other words a few pixels away. The [?] is
   // the mark FEATURES-INTERFACE §5 keeps, so it speaks and the name says nothing on this point.
@@ -493,11 +492,11 @@ function enHtml(rec, cls, isPerson) {
     : (e.unverified && !said)
     ? `The pronunciation of this ${thing} has not been confirmed.`
     : (isPerson && e.basis === 'romaji' && rec.undivided)
-      ? 'No source states where this name divides, so it is romanised as one word.'
+      ? 'Where this name divides is unconfirmed.'
       : (isPerson && e.basis === 'romaji' && rec.division_basis === 'community-printed')
         ? 'Where this name divides comes from a community-edited database, and no publisher or library confirms it.'
         : (e.ours && e.basis !== 'romaji')
-          ? `Translated by us. The ${who} publishes no English ${thing}.`
+          ? 'Our translation.'
           : '';
   // A NOTE ON EVERYTHING IS A NOTE ON NOTHING. Every name carried one, including the ones whose
   // note said only that the name is the one the work or person uses, which a reader can assume.
