@@ -168,6 +168,17 @@ def main(s):
           json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]],
          ["late", "x", "y"],
          "a carried month is ordered by the date each row is filed under, not by `pub`")
+    # AND WITHIN ITS DAY, as the build runs it: the published file put `top` first on 07-25, and
+    # appended and sorted by day it fell below `mid` and `low`.
+    month = [{"id": "top", "feed_date": "2026-07-25"}, {"id": "mid", "feed_date": "2026-07-25"},
+             {"id": "low", "feed_date": "2026-07-25"}, {"id": "y", "feed_date": "2026-07-10"}]
+    (site / "data" / "feed" / "2026-07.json").write_text(
+        json.dumps({"releases": month}, ensure_ascii=False), encoding="utf-8")
+    produced["feed/2026-07.json"] = json.dumps({"releases": month[1:]}, ensure_ascii=False)
+    run()
+    s.eq([r["id"] for r in
+          json.loads((site / "data" / "feed" / "2026-07.json").read_text())["releases"]],
+         ["top", "mid", "low", "y"], "a carried row keeps its place within its day in the build")
     (site / "data" / "feed" / "2026-07.json").write_text(_dated(published), encoding="utf-8")
     produced["feed/2026-07.json"] = _dated([("a", "2026-07-30"), ("c", "2026-07-10")])
     run()
@@ -408,7 +419,68 @@ def main(s):
             "and it is not handed the other page's script")
 
     merges(s)
+    carried_in_place(s)
 
+
+def carried_in_place(s):
+    """A row the store stopped producing goes back where the published file had it in its day."""
+    def r(i, day):
+        return {"id": i, "feed_date": day}
+    # Published newest first: on the 19th, `late` (seen 23:40) above `noon` above `early`, and
+    # `bare` from before minutes were kept at the foot.
+    published = ["a20", "late", "noon", "early", "bare", "a18"]
+    store = [r("a20", "2026-12-20"), r("noon", "2026-12-19"), r("early", "2026-12-19"),
+             r("bare", "2026-12-19"), r("a18", "2026-12-18")]
+    ids = lambda rows: [x["id"] for x in rows]                              # noqa: E731
+    s.eq(ids(from_store.placed(store, [r("late", "2026-12-19")], published)),
+         ["a20", "late", "noon", "early", "bare", "a18"],
+         "a row that topped its day is carried back to the top of it, not under the minute-less")
+    s.eq(ids(from_store.placed([x for x in store if x["id"] != "early"],
+                               [r("early", "2026-12-19")], published)),
+         ["a20", "noon", "early", "bare", "a18"],
+         "a row carried from the middle of its day returns after the row that preceded it")
+    s.eq(ids(from_store.placed([r("a", "2026-12-19"), r("b", "2026-12-19")],
+                               [r("c", "2026-12-19")], ["a", "b", "c"])),
+         ["a", "b", "c"], "after the NEAREST row that preceded it, not the first")
+    s.eq(ids(from_store.placed([r("b", "2026-12-19")], [r("a", "2026-12-19")], ["a", "b"])),
+         ["a", "b"], "and a row the file opened with opens it again")
+    s.eq(ids(from_store.placed([r("A", "2026-12-20"), r("N", "2026-12-19"), r("B", "2026-12-19")],
+                               [r("C", "2026-12-19")], ["A", "C", "B"])),
+         ["A", "N", "C", "B"],
+         "a row the store added to the day since publishing is newer, and stays above it")
+    s.eq(ids(sorted(from_store.placed([r("p", "2026-12-09"), r("n", "2026-12-03")],
+                                      [r("C", "2026-12-05")], ["p", "C"]),
+                    key=from_store._day, reverse=True)),
+         ["p", "C", "n"], "a row alone in its day is put in its day by the sort that follows")
+    def settled(rows, carried, published):
+        return ids(sorted(from_store.placed(rows, carried, published),
+                          key=from_store._day, reverse=True))
+    s.eq(settled([r("B", "2026-12-20"), r("N", "2026-12-19")], [r("X", "2026-12-19")], ["X", "B"]),
+         ["B", "N", "X"], "a row that followed it on its day and has since moved day is no anchor")
+    s.eq(settled([r("N", "2026-12-19"), r("B", "2026-12-18")], [r("X", "2026-12-19")], ["X", "B"]),
+         ["N", "X", "B"], "and with none still listed beside it, it goes below rows added since")
+    s.eq(ids(from_store.placed([r("P", "2026-12-19"), r("M", "2026-12-19")], [r("C", "2026-12-19")],
+                               ["P", "C"])),
+         ["P", "C", "M"], "a row that preceded it on its day keeps it above rows added since")
+    s.eq(ids(from_store.placed([r("P", "2026-12-19"), r("N", "2026-12-19"), r("B", "2026-12-19")],
+                               [r("C", "2026-12-19")], ["P", "C", "B"])),
+         ["P", "C", "N", "B"], "the row that preceded it decides before the row that followed it")
+    s.eq(ids(from_store.placed([r("P", "2026-12-19")], [r("U1", "2026-12-19"), r("U0", "2026-12-19")],
+                               ["P"])),
+         ["P", "U1", "U0"], "rows the published file never held keep the order they arrive in")
+    s.eq(ids(from_store.placed([r("B", "2026-12-19")], [r("Y", "2026-12-19"), r("X", "2026-12-19")],
+                               ["X", "Y", "B"])),
+         ["X", "Y", "B"], "and the order the carried rows arrive in changes nothing")
+    s.eq(ids(from_store.placed(
+        [x for x in store if x["id"] not in ("noon", "early")],
+        [r("early", "2026-12-19"), r("noon", "2026-12-19")], published)),
+         ["a20", "noon", "early", "bare", "a18"],
+         "two carried rows keep their published order, whichever the store dropped first")
+    s.eq(ids(from_store.placed(store, [r("kept", "2026-12-19")], published)),
+         ["a20", "noon", "early", "bare", "a18", "kept"],
+         "a row the published file never held has no place to return to and goes last")
+    s.eq(ids(from_store.placed([r("a20", "2026-12-20")], [r("late", "2026-12-19")], published)),
+         ["a20", "late"], "and a day the store no longer has at all is kept for the sort to place")
 
 
 def merges(s):

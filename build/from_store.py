@@ -53,6 +53,50 @@ MERGED = "feed/merged.json"
 RECLASSIFIABLE = ("kind", "kind_basis", "type")
 
 
+def _day(r):
+    return str(r.get("feed_date") or r.get("pub") or "")[:10]
+
+
+def placed(rows, carried, published):
+    """`rows` with each carried row back where the published file had it within its day.
+
+    A CARRIED ROW WENT TO THE FOOT OF ITS DAY. From 2026-12-20 the store orders a day by the
+    minute each row was first seen, latest first, and a month file holds only the day: so a row the
+    store stopped producing, appended and re-sorted by day, fell below every row of its day, rows
+    with no minute included, though the file a reader had seen put it at the top.
+
+    It goes after the nearest row of its day that preceded it in the published file and is still
+    listed, which comes first: what a reader saw above it stays above it, whatever the store has
+    put between them since. Where none did, before the nearest row of its day that followed it, so a row the store
+    added to that day since, which is newer, stays above it. Where no row of its day in the store's
+    month was beside it in the published file, it goes last, as does a row the published file never
+    held (a merge kept by this site), and the sort by day that follows puts each at the foot of its
+    day: below any row the store added to that day since, which is newer. `published` is the
+    file's ids in its own order. Where a carried row was in the published file, its place does not
+    depend on the order `carried` arrives in; the rest keep the order they arrive in.
+    """
+    out = list(rows)
+    at = {r.get("id"): r for r in out}
+    order = {i: n for n, i in enumerate(published)}
+
+    def index(i):
+        return next(n for n, r in enumerate(out) if r is at[i])
+
+    for c in (r for r in carried if r.get("id") in order):
+        day, pos = _day(c), order[c["id"]]
+        before = [i for i in published[:pos] if i in at and _day(at[i]) == day]
+        after = [i for i in published[pos + 1:] if i in at and _day(at[i]) == day]
+        if before:
+            k = index(before[-1]) + 1
+        elif after:
+            k = index(after[0])
+        else:
+            k = len(out)
+        out.insert(k, c)
+        at[c.get("id")] = c
+    return out + [r for r in carried if r.get("id") not in order]
+
+
 def superseded(gone, rows):
     """`(kept, merged)`: the published rows still to carry, and `(row, the row it merged into)`.
 
@@ -382,9 +426,8 @@ def main(argv=None):
         # under its discovery date, and the day went with it: on 2026-10-03 the September archive
         # held five rows above a newer day and August six, and neither file was out of order by
         # `pub`, which is why reading the dates in the file never showed it.
-        doc["releases"] = sorted((doc.get("releases") or []) + gone,
-                                 key=lambda r: str(r.get("feed_date") or r.get("pub") or "")[:10],
-                                 reverse=True)
+        doc["releases"] = sorted(placed(doc.get("releases") or [], gone, list(held)),
+                                 key=_day, reverse=True)
         # A row carried from a file published before titles were cased is cased with the rest.
         written[name] = _emit.as_text(titlecase.present_rows(doc))
         if gone:
