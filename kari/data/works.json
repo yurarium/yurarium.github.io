@@ -1,5 +1,5 @@
 {
- "count": 2777,
+ "count": 2778,
  "works": [
   {
    "work_id": "C256130",
@@ -3368,7 +3368,7 @@
      "number": "29",
      "isbn": "9784301008811",
      "published": "2026-11-07",
-     "openbd": "absent",
+     "openbd": "present",
      "number_n": 29
     }
    ],
@@ -172857,7 +172857,7 @@
      "number": "3",
      "isbn": "9784046605580",
      "published": "2026-10-23",
-     "openbd": "absent",
+     "openbd": "present",
      "number_n": 3
     }
    ],
@@ -173670,7 +173670,7 @@
      "number": "6",
      "isbn": "9784065451366",
      "published": "2026-11-23",
-     "openbd": "absent",
+     "openbd": "present",
      "number_n": 6
     }
    ],
@@ -183382,7 +183382,7 @@
      "number": "3",
      "isbn": "9784065454626",
      "published": "2026-11-23",
-     "openbd": "absent",
+     "openbd": "present",
      "number_n": 3
     }
    ],
@@ -195952,7 +195952,7 @@
      "number": "6",
      "isbn": "9784799222362",
      "published": "2026-11-23",
-     "openbd": "absent",
+     "openbd": "present",
      "number_n": 6
     }
    ],
@@ -200453,6 +200453,73 @@
     "retrieved": "2026-12-19",
     "note": "Identified by asking a licensed retailer what it stocks for a work this database already held. A shop's stock is not publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
    },
+   "explicit_content": false
+  },
+  {
+   "work_id": "madb-t-f9335f816899",
+   "title": {
+    "ja": "私の怪談師はポンコツ可愛い : 怪談収集はデートに含まれますか",
+    "yomi": "ワタシ ノ カイダンシ ワ ポンコツ カワイイ : カイダン シュウシュウ ワ デート ニ フクマレマスカ ?"
+   },
+   "creator": "怜悧 / 石川扇",
+   "publisher": "スクウェア・エニックス",
+   "imprint": "ガンガンコミックスup!",
+   "volume_count": 1,
+   "grouping": "title-only",
+   "sources": [
+    "madb",
+    "openbd"
+   ],
+   "records": [
+    {
+     "source": "madb",
+     "retrieved": "2026-12-19",
+     "url": null
+    },
+    {
+     "source": "openbd",
+     "retrieved": "2026-12-20",
+     "url": null
+    }
+   ],
+   "volumes": [
+    {
+     "madb_id": "M1120274",
+     "number": "1",
+     "isbn": "9784301006985",
+     "published": "2026-08-07",
+     "openbd": "present",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2026-08-07",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "ガンガンコミックスup!",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "madb",
+    "url": null,
+    "retrieved": "2026-12-19",
+    "note": "Admitted under DEFINITIONS §2 on a licensed retailer's yuri shelf and identified by ISBN. A shop's genre shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "cmoa.jp",
+     "shelf": "genre 37 (百合・GL)",
+     "retrieved": "2026-12-19",
+     "shop_url": "https://www.cmoa.jp/title/370320/",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://www.cmoa.jp/search/genre/37/"
+    }
+   ],
    "explicit_content": false
   }
  ]

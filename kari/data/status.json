@@ -1,12 +1,14 @@
 {
- "generated": "2026-12-19T18:26:23+00:00",
+ "generated": "2026-12-20T05:56:58+00:00",
  "since_last": {
-  "at": "2026-12-19T12:47:05+00:00",
+  "at": "2026-12-19T18:26:23+00:00",
   "statistics": {
-   "works": 1,
-   "volumes": 6,
-   "with_identifier": 1,
-   "chapters": 8
+   "works": 2,
+   "print_works": 1,
+   "print_only": 1,
+   "volumes": 1,
+   "with_identifier": 2,
+   "chapters": 1
   }
  },
  "means": {
@@ -30,19 +32,19 @@
  },
  "last_run": {
   "at": "2026-12-20",
-  "releases": 1248,
+  "releases": 1249,
   "works": 2781,
   "platforms": 19,
-  "series_rows": 3380,
-  "assembled": 3387,
-  "awaiting_identifier": 7,
+  "series_rows": 3382,
+  "assembled": 3388,
+  "awaiting_identifier": 6,
   "identification": {
-   "discovery-candidate": 884,
+   "discovery-candidate": 885,
    "known-work-match": 46,
    "platform-genre": 318
   },
   "collapsed": {
-   "duplicate_chapters": 331,
+   "duplicate_chapters": 332,
    "resolver": 191,
    "samples": 0,
    "thin_sitemap": 17
@@ -507,8 +509,8 @@
    {
     "name": "author names romanised as one word",
     "means": "people whose Latin name a reader is shown closed up, because the reading behind it states no word break: 太陽まりい is filed タイヨウマリイ and reads Taiyōmarii where the person is 太陽 まりい. It falls when a source states a division and cannot fall any other way, since the only alternative is guessing where somebody's name divides. Some of the residue is names that genuinely have one element.",
-    "budget": 1239,
-    "value": 1239,
+    "budget": 1240,
+    "value": 1240,
     "measure": "arrival"
    },
    {
@@ -563,8 +565,8 @@
    {
     "name": "author readings no source states",
     "means": "author names a reader meets as a romanisation carrying the unverified mark, because the reading behind the romanisation is a morphological analyser's and nobody else's. A coverage deficit and not a fault count, and the number a naming round is against. It falls when a name is sourced or a reviewer weighs a reading, since those are the two bases `build.py` clears the mark for. A fall with no new citation behind it means the mark stopped rendering, which is the failure this counts to prevent.",
-    "budget": 572,
-    "value": 572,
+    "budget": 573,
+    "value": 573,
     "measure": "arrival"
    },
    {
@@ -605,8 +607,8 @@
    {
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
-    "budget": 16,
-    "value": 16,
+    "budget": 19,
+    "value": 19,
     "measure": "arrival"
    },
    {
@@ -661,15 +663,15 @@
    {
     "name": "titles read by a machine, unmarked",
     "means": "titles a reader is shown spelled from an analyser's reading with no mark on it. Created by the 2026-08-10 ruling that ordinary vocabulary in a title needs no mark; falls when a title gets a stated or researched reading. A rise means new works, or a widened rule letting through something the analyser was guessing at.",
-    "budget": 1248,
-    "value": 1248,
+    "budget": 1249,
+    "value": 1249,
     "measure": "arrival"
    },
    {
     "name": "uncertain readings",
     "means": "readings assembled character by character because no analyser could read the word. A rise means new works whose kanji nothing can read, or a regression in the analyser passes.",
-    "budget": 64,
-    "value": 64,
+    "budget": 65,
+    "value": 65,
     "measure": "arrival"
    },
    {
@@ -878,8 +880,8 @@
    {
     "name": "works whose first publication country is unattested",
     "means": "works whose `first_publication.country` is empty, which is DEFINITIONS §6's inclusion test not having run. It read 0 until now because build.py wrote the literal \"JP\" on every record, so the field asserted the answer and no check on it could fail. Every source here catalogues the Japanese EDITION and none states where the work first appeared, so this falls one work at a time as a serialisation venue is read off a publisher's page and recorded in data/scope.yaml. A rise means the corpus grew, which is expected, and the number to watch is the share rather than the count.",
-    "budget": 2777,
-    "value": 2777,
+    "budget": 2778,
+    "value": 2778,
     "measure": "report"
    },
    {
@@ -987,7 +989,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 139,
+    "consecutive": 140,
     "failing_since": "2026-10-16",
     "days": 65,
     "last_ok": null,
@@ -997,7 +999,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 87,
+    "consecutive": 88,
     "failing_since": "2026-11-09",
     "days": 41,
     "last_ok": null,
@@ -1128,14 +1130,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1956,
-   "rows": 18320,
+   "works": 1958,
+   "rows": 18322,
    "retrieved": "2026-12-20",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17686,
-   "well_formed": 17686,
+   "checked_rows": 17687,
+   "well_formed": 17687,
    "malformed": 0,
    "drop": null
   },
@@ -1169,9 +1171,9 @@
   },
   {
    "source": "openbd",
-   "files": 889,
-   "works": 889,
-   "rows": 2328,
+   "files": 890,
+   "works": 890,
+   "rows": 2334,
    "retrieved": "2026-12-20",
    "age_days": 0,
    "in_scope": true,
@@ -1252,7 +1254,7 @@
     "credit phrases spelling a person otherwise": 3,
     "names rendered two ways": 0,
     "one work named two ways across its rows": 0,
-    "author names romanised as one word": 1239,
+    "author names romanised as one word": 1240,
     "divisions read back from a romanisation": 3,
     "divisions resting on a community database": 68,
     "publisher readings nobody has settled": 24,
@@ -1260,13 +1262,13 @@
     "kana names with no stated division": 256,
     "kana titles with no stated division": 57,
     "claims whose evidence their basis does not admit": 102,
-    "author readings no source states": 572,
+    "author readings no source states": 573,
     "credits the corpus files as a venue": 16,
     "interpunct credits nobody has ruled on": 0,
     "credits carrying their own cataloguing": 38,
     "credits that restate a name": 0,
     "credits matching a chapter": 0,
-    "credit fields an identifier does not cover": 16,
+    "credit fields an identifier does not cover": 19,
     "credit pages listing a work that does not name them": 13,
     "publisher pages listing a work from another house": 0,
     "credit identifiers naming nobody": 29,
@@ -1274,8 +1276,8 @@
     "ruby asserting a reading per character": 214,
     "implausible ruby spans": 0,
     "readings an analyser no longer installed produced": 181,
-    "titles read by a machine, unmarked": 1248,
-    "uncertain readings": 64,
+    "titles read by a machine, unmarked": 1249,
+    "uncertain readings": 65,
     "data reaching the site around the store": 0,
     "titles showing a romanisation nobody has ruled on": 0,
     "works showing a romanisation": 27,
@@ -1305,7 +1307,7 @@
     "scraped counters in chapter names": 0,
     "announced works the corpus does not hold": 0,
     "updates naming a work we do not hold": 7,
-    "works whose first publication country is unattested": 2777,
+    "works whose first publication country is unattested": 2778,
     "scope questions left open": 2,
     "targets a capture wrote no row for": 7,
     "producers not yet scheduled": 8,
@@ -1324,10 +1326,10 @@
   }
  ],
  "statistics": {
-  "works": 3380,
+  "works": 3382,
   "states": {
-   "print": 1787,
-   "oneshot": 534,
+   "print": 1788,
+   "oneshot": 535,
    "completed": 513,
    "active": 277,
    "dormant": 149,
@@ -1336,16 +1338,16 @@
    "hiatus": 1
   },
   "english_basis": {
-   "translated": 2813,
+   "translated": 2815,
    "official-jp": 447,
    "licensed": 93,
    "romaji": 27
   },
-  "print_works": 2656,
-  "print_only": 1787,
-  "volumes": 6653,
-  "with_identifier": 3380,
-  "chapters": 32084,
+  "print_works": 2657,
+  "print_only": 1788,
+  "volumes": 6654,
+  "with_identifier": 3382,
+  "chapters": 32085,
   "delivery_dated": 1111
  }
 }
