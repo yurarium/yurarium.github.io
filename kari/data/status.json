@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-21T16:15:09+00:00",
+ "generated": "2026-12-21T16:52:57+00:00",
  "since_last": {
-  "at": "2026-12-21T06:16:15+00:00",
-  "statistics": {}
+  "at": "2026-12-21T16:15:09+00:00",
+  "statistics": {
+   "chapters": 5
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -24,21 +26,21 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-21",
-  "releases": 1251,
+  "at": "2026-12-22",
+  "releases": 1245,
   "works": 2781,
   "platforms": 19,
   "series_rows": 3383,
   "assembled": 3383,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 885,
+   "discovery-candidate": 882,
    "known-work-match": 46,
-   "platform-genre": 320
+   "platform-genre": 317
   },
   "collapsed": {
-   "duplicate_chapters": 334,
-   "resolver": 187,
+   "duplicate_chapters": 333,
+   "resolver": 186,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -989,9 +991,9 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 142,
+    "consecutive": 143,
     "failing_since": "2026-10-16",
-    "days": 66,
+    "days": 67,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -999,9 +1001,9 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 90,
+    "consecutive": 91,
     "failing_since": "2026-11-09",
-    "days": 42,
+    "days": 43,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
@@ -1021,7 +1023,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 141,
+   "age_days": 142,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1035,7 +1037,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 135,
+   "age_days": 136,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1049,7 +1051,7 @@
    "works": 1802,
    "rows": 4321,
    "retrieved": "2026-11-26",
-   "age_days": 25,
+   "age_days": 26,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1063,7 +1065,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 2,
+   "age_days": 3,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1077,7 +1079,7 @@
    "works": 992,
    "rows": 2614,
    "retrieved": "2026-12-19",
-   "age_days": 2,
+   "age_days": 3,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1091,7 +1093,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-19",
-   "age_days": 2,
+   "age_days": 3,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1104,7 +1106,7 @@
    "files": 2,
    "works": 130,
    "rows": 6389,
-   "retrieved": "2026-12-21",
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1118,7 +1120,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-21",
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1130,9 +1132,9 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1960,
-   "rows": 18324,
-   "retrieved": "2026-12-21",
+   "works": 1962,
+   "rows": 18326,
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1144,9 +1146,9 @@
   {
    "source": "kadokomi",
    "files": 5,
-   "works": 1052,
-   "rows": 8086,
-   "retrieved": "2026-12-21",
+   "works": 1053,
+   "rows": 8087,
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1159,14 +1161,14 @@
    "source": "nicovideo",
    "files": 3,
    "works": 1351,
-   "rows": 11618,
-   "retrieved": "2026-12-21",
+   "rows": 11638,
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 10766,
+   "checked_rows": 10786,
    "well_formed": 0,
-   "malformed": 10766,
+   "malformed": 10786,
    "drop": null
   },
   {
@@ -1174,7 +1176,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-21",
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1187,20 +1189,20 @@
    "source": "webpages",
    "files": 52,
    "works": 742,
-   "rows": 11324,
-   "retrieved": "2026-12-21",
+   "rows": 11325,
+   "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11267,
-   "well_formed": 11266,
+   "checked_rows": 11268,
+   "well_formed": 11267,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-20T18:32:16+00:00",
+  "previous_at": "2026-12-21T06:13:41+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1330,9 +1332,9 @@
    "print": 1786,
    "oneshot": 536,
    "completed": 515,
-   "active": 279,
+   "active": 277,
    "dormant": 149,
-   "slow": 70,
+   "slow": 72,
    "unknown": 47,
    "hiatus": 1
   },
@@ -1346,7 +1348,7 @@
   "print_only": 1786,
   "volumes": 6659,
   "with_identifier": 3383,
-  "chapters": 32106,
+  "chapters": 32111,
   "delivery_dated": 1110
  }
 }
