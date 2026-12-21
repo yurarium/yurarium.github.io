@@ -1,15 +1,9 @@
 {
- "generated": "2026-12-20T18:35:58+00:00",
+ "generated": "2026-12-21T06:16:15+00:00",
  "since_last": {
-  "at": "2026-12-20T12:52:58+00:00",
+  "at": "2026-12-20T18:35:58+00:00",
   "statistics": {
-   "works": 1,
-   "print_works": 3,
-   "print_only": -2,
-   "volumes": 5,
-   "with_identifier": 1,
-   "chapters": 20,
-   "delivery_dated": -1
+   "chapters": 1
   }
  },
  "means": {
@@ -33,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-21",
-  "releases": 1250,
+  "releases": 1251,
   "works": 2781,
   "platforms": 19,
   "series_rows": 3383,
   "assembled": 3383,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 884,
+   "discovery-candidate": 885,
    "known-work-match": 46,
    "platform-genre": 320
   },
   "collapsed": {
    "duplicate_chapters": 334,
-   "resolver": 186,
+   "resolver": 187,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -444,7 +438,7 @@
     "name": "attributed names their cited page does not show",
     "means": "licensed and official-jp names whose cited page answered without carrying the name. Some are pages assembled by script, which serve no title; the rest are names the page does not state. Falls as entries are corrected or pages confirmed by hand.",
     "budget": 0,
-    "value": 1,
+    "value": 0,
     "measure": "regression"
    },
    {
@@ -997,7 +991,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 141,
+    "consecutive": 142,
     "failing_since": "2026-10-16",
     "days": 66,
     "last_ok": null,
@@ -1007,7 +1001,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 89,
+    "consecutive": 90,
     "failing_since": "2026-11-09",
     "days": 42,
     "last_ok": null,
@@ -1138,8 +1132,8 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1959,
-   "rows": 18323,
+   "works": 1960,
+   "rows": 18324,
    "retrieved": "2026-12-21",
    "age_days": 0,
    "in_scope": true,
@@ -1195,20 +1189,20 @@
    "source": "webpages",
    "files": 52,
    "works": 742,
-   "rows": 11323,
+   "rows": 11324,
    "retrieved": "2026-12-21",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11266,
-   "well_formed": 11265,
+   "checked_rows": 11267,
+   "well_formed": 11266,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-20T05:45:51+00:00",
+  "previous_at": "2026-12-20T18:32:16+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1354,7 +1348,7 @@
   "print_only": 1786,
   "volumes": 6659,
   "with_identifier": 3383,
-  "chapters": 32105,
+  "chapters": 32106,
   "delivery_dated": 1110
  }
 }
