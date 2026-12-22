@@ -166188,22 +166188,22 @@
     "reviewed": "2026-08-07"
    }
   },
-  "FUZコミックス": {
-   "en": "FUZ Comics",
-   "basis": "romaji",
-   "reading_cite": {
-    "source": "ndlsearch.ndl.go.jp",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I8322f026e00000000000",
-    "kind": "national-library",
-    "reviewed": "2026-08-08"
-   }
-  },
   "MFC キューンシリーズ": {
    "en": "MFC Cune Series",
    "basis": "romaji",
    "reading_cite": {
     "source": "ndlsearch.ndl.go.jp",
     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034668568",
+    "kind": "national-library",
+    "reviewed": "2026-08-08"
+   }
+  },
+  "FUZコミックス": {
+   "en": "FUZ Comics",
+   "basis": "romaji",
+   "reading_cite": {
+    "source": "ndlsearch.ndl.go.jp",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I8322f026e00000000000",
     "kind": "national-library",
     "reviewed": "2026-08-08"
    }
@@ -166437,11 +166437,122 @@
   }
  },
  "imprints": {
-  "ヴァルキリーコミックス": {
-   "id": "valkyrie-comics",
-   "name": "ヴァルキリーコミックス",
+  "まんがタイムコミックス": {
+   "id": "manga-time-comics",
+   "name": "まんがタイムコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "角川コミックス・エース": {
+   "id": "kadokawa-comics-ace",
+   "name": "角川コミックス・エース",
+   "publishers": [
+    "KADOKAWA",
+    "角川書店"
+   ]
+  },
+  "角川コミックスエース": {
+   "id": "kadokawa-comics-ace",
+   "name": "角川コミックス・エース",
+   "publishers": [
+    "KADOKAWA",
+    "角川書店"
+   ]
+  },
+  "Manga time KR comics　／　Kirara menu": {
+   "id": "manga-time-kr-comics",
+   "name": "まんがタイムKRコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "mangatimekrcomics/kiraramenu": {
+   "id": "manga-time-kr-comics",
+   "name": "まんがタイムKRコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "電撃コミックスNEXT": {
+   "id": "dengeki-comics-next",
+   "name": "電撃コミックスNEXT",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "電撃コミックスnext": {
+   "id": "dengeki-comics-next",
+   "name": "電撃コミックスNEXT",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "Manga time KR comics. Kirara menu": {
+   "id": "manga-time-kr-comics",
+   "name": "まんがタイムKRコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "mangatimekrcomics.kiraramenu": {
+   "id": "manga-time-kr-comics",
+   "name": "まんがタイムKRコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "ヤンマガKC": {
+   "id": "yanmaga-kc",
+   "name": "ヤンマガKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "ヤンマガkc": {
+   "id": "yanmaga-kc",
+   "name": "ヤンマガKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "サンデーうぇぶり少年サンデーコミックス": {
+   "id": "sunday-webry-shonen-sunday-comics",
+   "name": "サンデーうぇぶり少年サンデーコミックス",
+   "parent": "少年サンデーコミックス",
+   "publishers": [
+    "小学館"
+   ]
+  },
+  "ブシロードコミックス": {
+   "id": "bushiroad-comics",
+   "name": "ブシロードコミックス",
+   "publishers": [
+    "ブシロードワークス",
+    "ブシロードメディア"
+   ]
+  },
+  "シャイニーコミックス": {
+   "id": "shiny-comics",
+   "name": "シャイニーコミックス",
    "publishers": [
     "キルタイムコミュニケーション"
+   ]
+  },
+  "IDコミックス. Yurihime comics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.yurihimecomics": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
    ]
   },
   "まんがタイムKRコミックス": {
@@ -166456,6 +166567,61 @@
    "name": "まんがタイムKRコミックス",
    "publishers": [
     "芳文社"
+   ]
+  },
+  "IDコミックス. Yurihime comics = コミック百合姫": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "idコミックス.yurihimecomics=コミック百合姫": {
+   "id": "yurihime-comics",
+   "name": "百合姫コミックス",
+   "parent": "IDコミックス",
+   "publishers": [
+    "一迅社"
+   ]
+  },
+  "MFCキューンシリーズ": {
+   "id": "mfc-kyun",
+   "name": "MFC キューンシリーズ",
+   "parent": "MFC",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "mfcキューンシリーズ": {
+   "id": "mfc-kyun",
+   "name": "MFC キューンシリーズ",
+   "parent": "MFC",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "ヴァルキリーコミックス": {
+   "id": "valkyrie-comics",
+   "name": "ヴァルキリーコミックス",
+   "publishers": [
+    "キルタイムコミュニケーション"
+   ]
+  },
+  "ヒーローズコミックス ふらっと": {
+   "id": "heros-comics-furatto",
+   "name": "ヒーローズコミックスふらっと",
+   "parent": "HCヒーローズコミックス",
+   "publishers": [
+    "ヒーローズ"
+   ]
+  },
+  "ヒーローズコミックスふらっと": {
+   "id": "heros-comics-furatto",
+   "name": "ヒーローズコミックスふらっと",
+   "parent": "HCヒーローズコミックス",
+   "publishers": [
+    "ヒーローズ"
    ]
   },
   "HC SPECIAL": {
@@ -166530,20 +166696,6 @@
     "双葉社"
    ]
   },
-  "Manga time KR comics. Kirara menu": {
-   "id": "manga-time-kr-comics",
-   "name": "まんがタイムKRコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
-  "mangatimekrcomics.kiraramenu": {
-   "id": "manga-time-kr-comics",
-   "name": "まんがタイムKRコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
   "AOKISHI COMICS": {
    "id": "aokishi-comics",
    "name": "青騎士コミックス",
@@ -166572,20 +166724,6 @@
     "マンガボックス"
    ]
   },
-  "ヤンマガKC": {
-   "id": "yanmaga-kc",
-   "name": "ヤンマガKC",
-   "publishers": [
-    "講談社"
-   ]
-  },
-  "ヤンマガkc": {
-   "id": "yanmaga-kc",
-   "name": "ヤンマガKC",
-   "publishers": [
-    "講談社"
-   ]
-  },
   "Kirara menu": {
    "id": "manga-time-kr-comics",
    "name": "まんがタイムKRコミックス",
@@ -166610,20 +166748,6 @@
   "mfコミックス": {
    "id": "mfc",
    "name": "MFC",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "電撃コミックスNEXT": {
-   "id": "dengeki-comics-next",
-   "name": "電撃コミックスNEXT",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "電撃コミックスnext": {
-   "id": "dengeki-comics-next",
-   "name": "電撃コミックスNEXT",
    "publishers": [
     "KADOKAWA"
    ]
@@ -166680,20 +166804,6 @@
     "竹書房"
    ]
   },
-  "Manga time KR comics　／　Kirara menu": {
-   "id": "manga-time-kr-comics",
-   "name": "まんがタイムKRコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
-  "mangatimekrcomics/kiraramenu": {
-   "id": "manga-time-kr-comics",
-   "name": "まんがタイムKRコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
   "ジャンプコミックス": {
    "id": "jump-comics",
    "name": "ジャンプコミックス",
@@ -166715,30 +166825,6 @@
    "parent": "IDコミックス",
    "publishers": [
     "一迅社"
-   ]
-  },
-  "IDコミックス. Yurihime comics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.yurihimecomics": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "サンデーうぇぶり少年サンデーコミックス": {
-   "id": "sunday-webry-shonen-sunday-comics",
-   "name": "サンデーうぇぶり少年サンデーコミックス",
-   "parent": "少年サンデーコミックス",
-   "publishers": [
-    "小学館"
    ]
   },
   "FUZ comics": {
@@ -166854,22 +166940,6 @@
     "一迅社"
    ]
   },
-  "IDコミックス. Yurihime comics = コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
-  "idコミックス.yurihimecomics=コミック百合姫": {
-   "id": "yurihime-comics",
-   "name": "百合姫コミックス",
-   "parent": "IDコミックス",
-   "publishers": [
-    "一迅社"
-   ]
-  },
   "IDコミックス. コミック百合姫": {
    "id": "yurihime-comics",
    "name": "百合姫コミックス",
@@ -166944,13 +167014,6 @@
     "秋田書店"
    ]
   },
-  "まんがタイムコミックス": {
-   "id": "manga-time-comics",
-   "name": "まんがタイムコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
   "百合コレ": {
    "id": "yuri-kore",
    "name": "百合コレ",
@@ -166963,21 +167026,6 @@
    "name": "バーズコミックス",
    "publishers": [
     "幻冬舎コミックス"
-   ]
-  },
-  "ブシロードコミックス": {
-   "id": "bushiroad-comics",
-   "name": "ブシロードコミックス",
-   "publishers": [
-    "ブシロードワークス",
-    "ブシロードメディア"
-   ]
-  },
-  "シャイニーコミックス": {
-   "id": "shiny-comics",
-   "name": "シャイニーコミックス",
-   "publishers": [
-    "キルタイムコミュニケーション"
    ]
   },
   "Bunkasha comics. Orsis": {
@@ -167002,22 +167050,6 @@
    "parent": "ガンガンコミックス",
    "publishers": [
     "スクウェア・エニックス"
-   ]
-  },
-  "MFCキューンシリーズ": {
-   "id": "mfc-kyun",
-   "name": "MFC キューンシリーズ",
-   "parent": "MFC",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "mfcキューンシリーズ": {
-   "id": "mfc-kyun",
-   "name": "MFC キューンシリーズ",
-   "parent": "MFC",
-   "publishers": [
-    "KADOKAWA"
    ]
   },
   "ガンガンコミックス": {
@@ -167061,22 +167093,6 @@
    "name": "サンデーGXコミックス",
    "publishers": [
     "小学館"
-   ]
-  },
-  "角川コミックス・エース": {
-   "id": "kadokawa-comics-ace",
-   "name": "角川コミックス・エース",
-   "publishers": [
-    "KADOKAWA",
-    "角川書店"
-   ]
-  },
-  "角川コミックスエース": {
-   "id": "kadokawa-comics-ace",
-   "name": "角川コミックス・エース",
-   "publishers": [
-    "KADOKAWA",
-    "角川書店"
    ]
   },
   "バンブーコミックス": {
@@ -167225,22 +167241,6 @@
    "parent": "IDコミックス",
    "publishers": [
     "一迅社"
-   ]
-  },
-  "ヒーローズコミックス ふらっと": {
-   "id": "heros-comics-furatto",
-   "name": "ヒーローズコミックスふらっと",
-   "parent": "HCヒーローズコミックス",
-   "publishers": [
-    "ヒーローズ"
-   ]
-  },
-  "ヒーローズコミックスふらっと": {
-   "id": "heros-comics-furatto",
-   "name": "ヒーローズコミックスふらっと",
-   "parent": "HCヒーローズコミックス",
-   "publishers": [
-    "ヒーローズ"
    ]
   },
   "コロコロコミックススペシャル": {
@@ -169423,6 +169423,149 @@
   }
  },
  "credit_parts": {
+  "クール教信者": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "クール教信者"
+    }
+   ]
+  },
+  "ビーノ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ビーノ"
+    }
+   ]
+  },
+  "マウンテンプクイチ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "マウンテンプクイチ"
+    }
+   ]
+  },
+  "柊ゆたか": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "柊ゆたか"
+    }
+   ]
+  },
+  "肉丸": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "肉丸"
+    }
+   ]
+  },
+  "藤川よつ葉/かかとぶし": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "藤川よつ葉"
+    },
+    {
+     "n": "かかとぶし"
+    }
+   ]
+  },
+  "白野アキヒロ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "白野アキヒロ"
+    }
+   ]
+  },
+  "イノウエ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "イノウエ"
+    }
+   ]
+  },
+  "猫にゃん": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "猫にゃん"
+    }
+   ]
+  },
+  "りんご水,林星悟,餡こたく": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "りんご水"
+    },
+    {
+     "n": "林星悟"
+    },
+    {
+     "n": "餡こたく"
+    }
+   ]
+  },
+  "玉崎たま": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "玉崎たま"
+    }
+   ]
+  },
+  "しぼりかすこ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "しぼりかすこ"
+    }
+   ]
+  },
+  "はうあゆ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "はうあゆ"
+    }
+   ]
+  },
+  "あらた伊里/アトハ/狐印": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "あらた伊里"
+    },
+    {
+     "n": "アトハ"
+    },
+    {
+     "n": "狐印"
+    }
+   ]
+  },
+  "鮎川あお": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "鮎川あお"
+    }
+   ]
+  },
+  "紬めめ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "紬めめ"
+    }
+   ]
+  },
   "保坂歩,藤津一,法螺貝こゐ": {
    "j": ", ",
    "p": [
@@ -169434,6 +169577,30 @@
     },
     {
      "n": "法螺貝こゐ"
+    }
+   ]
+  },
+  "蕗屋文字": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "蕗屋文字"
+    }
+   ]
+  },
+  "空くれない": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "空くれない"
+    }
+   ]
+  },
+  "吉村佳": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "吉村佳"
     }
    ]
   },
@@ -169451,11 +169618,27 @@
     }
    ]
   },
+  "三倉ゆめ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "三倉ゆめ"
+    }
+   ]
+  },
   "おみなえし": {
    "j": ", ",
    "p": [
     {
      "n": "おみなえし"
+    }
+   ]
+  },
+  "ヒジキ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ヒジキ"
     }
    ]
   },
@@ -169481,6 +169664,15 @@
    "p": [
     {
      "n": "夏草"
+    }
+   ]
+  },
+  "晴瀬ひろき": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "晴瀬ひろき",
+     "r": "著者"
     }
    ]
   },
@@ -169681,19 +169873,19 @@
     }
    ]
   },
-  "織日ちひろ虫原": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "織日ちひろ 虫原"
-    }
-   ]
-  },
   "Noise": {
    "j": ", ",
    "p": [
     {
      "n": "Noise"
+    }
+   ]
+  },
+  "織日ちひろ虫原": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "織日ちひろ 虫原"
     }
    ]
   },
@@ -169719,14 +169911,6 @@
    "p": [
     {
      "n": "小野中彰大"
-    }
-   ]
-  },
-  "マウンテンプクイチ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "マウンテンプクイチ"
     }
    ]
   },
@@ -170021,14 +170205,6 @@
     }
    ]
   },
-  "玉崎たま": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "玉崎たま"
-    }
-   ]
-  },
   "赤城ナツイチ": {
    "j": ", ",
    "p": [
@@ -170056,14 +170232,6 @@
    "p": [
     {
      "n": "閉伊川広輔"
-    }
-   ]
-  },
-  "紬めめ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "紬めめ"
     }
    ]
   },
@@ -170287,14 +170455,6 @@
     }
    ]
   },
-  "クール教信者": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "クール教信者"
-    }
-   ]
-  },
   "なをををををを": {
    "j": ", ",
    "p": [
@@ -170317,47 +170477,6 @@
     {
      "n": "雪子",
      "r": "他著"
-    }
-   ]
-  },
-  "藤川よつ葉/かかとぶし": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "藤川よつ葉"
-    },
-    {
-     "n": "かかとぶし"
-    }
-   ]
-  },
-  "イノウエ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "イノウエ"
-    }
-   ]
-  },
-  "猫にゃん": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "猫にゃん"
-    }
-   ]
-  },
-  "りんご水,林星悟,餡こたく": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "りんご水"
-    },
-    {
-     "n": "林星悟"
-    },
-    {
-     "n": "餡こたく"
     }
    ]
   },
@@ -170784,14 +170903,6 @@
     }
    ]
   },
-  "肉丸": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "肉丸"
-    }
-   ]
-  },
   "五十嵐純": {
    "j": ", ",
    "p": [
@@ -170994,30 +171105,6 @@
     }
    ]
   },
-  "ビーノ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ビーノ"
-    }
-   ]
-  },
-  "柊ゆたか": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "柊ゆたか"
-    }
-   ]
-  },
-  "白野アキヒロ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "白野アキヒロ"
-    }
-   ]
-  },
   "かしわぎつきこ": {
    "j": ", ",
    "p": [
@@ -171037,30 +171124,6 @@
     },
     {
      "n": "志田"
-    }
-   ]
-  },
-  "しぼりかすこ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "しぼりかすこ"
-    }
-   ]
-  },
-  "はうあゆ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "はうあゆ"
-    }
-   ]
-  },
-  "鮎川あお": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "鮎川あお"
     }
    ]
   },
@@ -171113,23 +171176,6 @@
    "p": [
     {
      "n": "ほかしざくら"
-    }
-   ]
-  },
-  "三倉ゆめ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "三倉ゆめ"
-    }
-   ]
-  },
-  "晴瀬ひろき": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "晴瀬ひろき",
-     "r": "著者"
     }
    ]
   },
@@ -171196,14 +171242,6 @@
    "p": [
     {
      "n": "錆々"
-    }
-   ]
-  },
-  "ヒジキ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ヒジキ"
     }
    ]
   },
@@ -171806,33 +171844,11 @@
     }
    ]
   },
-  "あおのなち": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "あおのなち"
-    }
-   ]
-  },
   "鰤尾みちる": {
    "j": ", ",
    "p": [
     {
      "n": "鰤尾みちる"
-    }
-   ]
-  },
-  "あらた伊里/アトハ/狐印": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "あらた伊里"
-    },
-    {
-     "n": "アトハ"
-    },
-    {
-     "n": "狐印"
     }
    ]
   },
@@ -171877,22 +171893,6 @@
    "p": [
     {
      "n": "あべまりな"
-    }
-   ]
-  },
-  "蕗屋文字": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "蕗屋文字"
-    }
-   ]
-  },
-  "空くれない": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "空くれない"
     }
    ]
   },
@@ -172503,14 +172503,6 @@
     }
    ]
   },
-  "吉村佳": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "吉村佳"
-    }
-   ]
-  },
   "天野しゅにんた": {
    "j": ", ",
    "p": [
@@ -172775,6 +172767,14 @@
    "p": [
     {
      "n": "南瓜かぷちー"
+    }
+   ]
+  },
+  "あおのなち": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "あおのなち"
     }
    ]
   },
@@ -204921,6 +204921,7 @@
   "EPISODE10「ゆあ」": "EPISODE 10“Yua”",
   "EPISODE.18特別な大好き": "EPISODE.18 Tokubetsuna Daisuki",
   "EPISODE.19大切な気持ち": "EPISODE.19 Taisetsuna Kimochi",
+  "EPISODE.20あなたのことを教えて": "EPISODE.20 Anata No Koto O Oshiete",
   "EXVS.企画": "EXVS.Kikaku",
   "EXVS.企画・運営チーム": {
    "macron": "EXVS.Kikaku · Un'ei Chīmu",
@@ -217840,11 +217841,6 @@
    "double": "Yuutousei Ga Adaruto Guzzu O Kai Ni Kita",
    "plain": "Yutosei Ga Adaruto Guzzu O Kai Ni Kita"
   },
-  "優谷さんも一緒にいたい": {
-   "macron": "Yūtanisan Mo Issho Ni Itai",
-   "double": "Yuutanisan Mo Issho Ni Itai",
-   "plain": "Yutanisan Mo Issho Ni Itai"
-  },
   "元アイドルと保育士さん。": "Moto Aidoru To Hoikushisan.",
   "元カノに幻想を抱くなバーカ": {
    "macron": "Motokano Ni Gensō O Idakuna Bāka",
@@ -225844,7 +225840,11 @@
    "double": "Dai11Hanashi Kouhen",
    "plain": "Dai11Hanashi Kohen"
   },
-  "第122球:無念を乗り越えて(前編)": "Dai122Tama:Munen O Norikoete(Zenpen)",
+  "第122球:無念を乗り越えて(後編)": {
+   "macron": "Dai122Tama:Munen O Norikoete(Kōhen)",
+   "double": "Dai122Tama:Munen O Norikoete(Kouhen)",
+   "plain": "Dai122Tama:Munen O Norikoete(Kohen)"
+  },
   "第124話": "Dai124Hanashi",
   "第125話": "Dai125Hanashi",
   "第12巻特典情報": {
@@ -225932,12 +225932,17 @@
    "double": "Dai14Hanashi(2) Koukai:",
    "plain": "Dai14Hanashi(2) Kokai:"
   },
-  "第150話前半": "Dai150Hanashi Zenhan",
+  "第150話後半": {
+   "macron": "Dai150Hanashi Kōhan",
+   "double": "Dai150Hanashi Kouhan",
+   "plain": "Dai150Hanashi Kohan"
+  },
   "第151話まほう": {
    "macron": "Dai151Hanashi Mahō",
    "double": "Dai151Hanashi Mahou",
    "plain": "Dai151Hanashi Maho"
   },
+  "第152話かぜ": "Dai152Hanashi Kaze",
   "第15話": "Dai15Hanashi",
   "第15話私の自慢のお姉ちゃん": {
    "macron": "Dai15Hanashi Watashi No Jiman No Onēchan",
@@ -225955,6 +225960,7 @@
   "第15話1": "Dai15Hanashi1",
   "第15話2": "Dai15Hanashi2",
   "第15話〈1〉": "Dai15Hanashi<1>",
+  "第15話「暗躍する者たち」(1)": "Dai15Hanashi“An'yaku Suru Monotachi”(1)",
   "第15話(2)": "Dai15Hanashi(2)",
   "第16.5話": "Dai16.5Hanashi",
   "第16話": "Dai16Hanashi",
@@ -226000,6 +226006,11 @@
    "macron": "Dai18Hanashi Suparizōto · Tokonatsu",
    "double": "Dai18Hanashi Suparizooto · Tokonatsu",
    "plain": "Dai18Hanashi Suparizoto · Tokonatsu"
+  },
+  "第18話瘴気の大元": {
+   "macron": "Dai18Hanashi Shōki No Ōmoto",
+   "double": "Dai18Hanashi Shouki No Oomoto",
+   "plain": "Dai18Hanashi Shoki No Omoto"
   },
   "第18話「心の準備」": "Dai18Hanashi“Kokoro No Junbi”",
   "第18話の5(完結)": "Dai18Hanashi No5(Kanketsu)",
@@ -226358,6 +226369,7 @@
   "第33話朱くて空っぽ(3)": "Dai33Hanashi Akakute Karappo(3)",
   "第33話-2": "Dai33Hanashi-2",
   "第34皿(1)": "Dai34Sara(1)",
+  "第34皿(2)": "Dai34Sara(2)",
   "第34話": "Dai34Hanashi",
   "第34話-1": "Dai34Hanashi-1",
   "第35話": "Dai35Hanashi",
@@ -226369,10 +226381,10 @@
   },
   "第36話": "Dai36Hanashi",
   "第37話": "Dai37Hanashi",
-  "第37話前編ルイくんの大晦日": {
-   "macron": "Dai37Hanashi Zenpen Ruikun No Ōmisoka",
-   "double": "Dai37Hanashi Zenpen Ruikun No Oomisoka",
-   "plain": "Dai37Hanashi Zenpen Ruikun No Omisoka"
+  "第37話後編-1ルイくんの大晦日": {
+   "macron": "Dai37Hanashi Kōhen-1 Ruikun No Ōmisoka",
+   "double": "Dai37Hanashi Kouhen-1 Ruikun No Oomisoka",
+   "plain": "Dai37Hanashi Kohen-1 Ruikun No Omisoka"
   },
   "第38話": "Dai38Hanashi",
   "第38話(1)": "Dai38Hanashi(1)",
@@ -226469,7 +226481,6 @@
   "第42話わたしの恋(1)": "Dai42Hanashi Watashi No Koi(1)",
   "第42話わたしの恋(2)": "Dai42Hanashi Watashi No Koi(2)",
   "第42話わたしの恋(3)": "Dai42Hanashi Watashi No Koi(3)",
-  "第42話わたしの恋": "Dai42Hanashi Watashi No Koi",
   "第43話": "Dai43Hanashi",
   "第44話": "Dai44Hanashi",
   "第44話1": "Dai44Hanashi1",
@@ -226483,11 +226494,7 @@
   "第47話1": "Dai47Hanashi1",
   "第47話2": "Dai47Hanashi2",
   "第48話": "Dai48Hanashi",
-  "第48話もし35歳魔法少女が美少女姿になってたら(後編)": {
-   "macron": "Dai48Hanashi Moshi35Toshi Mahō Shōjo Ga Bishōjo Sugata Ni Nattetara(Kōhen)",
-   "double": "Dai48Hanashi Moshi35Toshi Mahou Shoujo Ga Bishoujo Sugata Ni Nattetara(Kouhen)",
-   "plain": "Dai48Hanashi Moshi35Toshi Maho Shojo Ga Bishojo Sugata Ni Nattetara(Kohen)"
-  },
+  "第49話もし世界征服してでも守りたい約束があったら(前編)": "Dai49Hanashi Moshi Sekai Seifuku Shitede Mo Mamoritai Yakusoku Ga Attara(Zenpen)",
   "第4侵略ゆでコロル...": "Dai4Shinryaku Yudekororu...",
   "第4巻": "Dai4Maki",
   "第4話": "Dai4Hanashi",
@@ -226716,6 +226723,7 @@
   "第8-2話": "Dai8-2Hanashi",
   "第80話": "Dai80Hanashi",
   "第81話": "Dai81Hanashi",
+  "第81話1": "Dai81Hanashi1",
   "第82話": "Dai82Hanashi",
   "第87話(1)": "Dai87Hanashi(1)",
   "第87話(2)": "Dai87Hanashi(2)",
@@ -227045,7 +227053,6 @@
    "double": "Dai52−3Hanashi Souai",
    "plain": "Dai52−3Hanashi Soai"
   },
-  "第52話囚われの乙女": "Dai52Hanashi Toraware No Otome",
   "第53−1話放課後": {
    "macron": "Dai53−1Hanashi Hōkago",
    "double": "Dai53−1Hanashi Houkago",
@@ -227066,6 +227073,7 @@
    "double": "Dai54Hanashi Muremure No Jugyou Sankan",
    "plain": "Dai54Hanashi Muremure No Jugyo Sankan"
   },
+  "第55話ナイショのサンタさん前編": "Dai55Hanashi Naishonosantasan Zenpen",
   "第61話": "Dai61Hanashi",
   "第62話": "Dai62Hanashi",
   "第63話": "Dai63Hanashi",
@@ -227090,6 +227098,7 @@
   },
   "第8話Silence-サイレンス-": "Dai8Hanashi Silence -Sairensu-",
   "第9話★残念1": "Dai9Hanashi★Zannen1",
+  "第9話★残念2": "Dai9Hanashi★Zannen2",
   "笹": "Sasa",
   "笹塔五郎": {
    "macron": "Sasa Tō Gorō",
@@ -231197,6 +231206,7 @@
   "EPISODE.17み~んなだいすき!": "EPISODE.17 Mi ~ Nna Daisuki!",
   "EPISODE.18特別な大好き": "EPISODE.18 Tokubetsuna Daisuki",
   "EPISODE.19大切な気持ち": "EPISODE.19 Taisetsuna Kimochi",
+  "EPISODE.20あなたのことを教えて": "EPISODE.20 Anata no Koto o Oshiete",
   "Episode.3(1)": "Episode.3(1)",
   "Episode.3(2)": "Episode.3(2)",
   "Episode.4(1)": "Episode.4(1)",
@@ -231362,6 +231372,7 @@
   "Step.152": "Step.15 (2)",
   "Step.152光の向こうへ": "Step.15 (2) Hikari no Mukō e",
   "Step.161": "Step.16 (1)",
+  "Step.162": "Step.16 (2)",
   "StillLife(BLIC-GL)": "Still Life(BLIC-GL)",
   "Strategy(YURIHUB)": "Strategy(YURI HUB)",
   "T.Tラバーズ。": "T.T Rabāzu.",
@@ -237610,6 +237621,7 @@
   "第121話2日前UP": "Ch. 121 2-ka Mae UP",
   "第121話6日前UP": "Ch. 121 6-ka Mae UP",
   "第122球:無念を乗り越えて(前編)": "Ch. 122 Munen o Norikoete (Zenpen)",
+  "第122球:無念を乗り越えて(後編)": "Ch. 122 Munen o Norikoete (Kōhen)",
   "第122話": "Ch. 122",
   "第122話5日前UP": "Ch. 122 5-ka Mae UP",
   "第123話": "Ch. 123",
@@ -237754,7 +237766,9 @@
   "第14話:画面越しの世界": "Ch. 14 Gamengoshi no Sekai",
   "第150話じゅんばん": "Ch. 150 Junban",
   "第150話前半": "Ch. 150 Zenhan",
+  "第150話後半": "Ch. 150 Kōhan",
   "第151話まほう": "Ch. 151 Mahō",
+  "第152話かぜ": "Ch. 152 Kaze",
   "第15話": "Ch. 15",
   "第15話元教え子と距離が縮まる話2": "Ch. 15 Moto Oshiego to Kyori ga Chijimaru Hanashi - 2",
   "第15話残光": "Ch. 15 Zankō",
@@ -237777,6 +237791,7 @@
   "第15話〈1〉": "Ch. 15 <1>",
   "第15話「尊重」(前編)": "Ch. 15 “Sonchō” (Zenpen)",
   "第15話「尊重」(後編)": "Ch. 15 “Sonchō” (Kōhen)",
+  "第15話「暗躍する者たち」(1)": "Ch. 15 “An'yaku Suru Monotachi” (1)",
   "第15話「雨にも負けず」": "Ch. 15 “Ame ni mo Makezu”",
   "第15話の1": "Ch. 15 No 1",
   "第15話の2": "Ch. 15 No 2",
@@ -237868,6 +237883,7 @@
   "第18話3": "Ch. 18-3",
   "第18話ぎゃおと真夏の決戦": "Ch. 18 Gyao to Manatsu no Kessen",
   "第18話スパリゾート・トコナツ": "Ch. 18 Suparizōto Tokonatsu",
+  "第18話瘴気の大元": "Ch. 18 Shōki no Ōmoto",
   "第18話「ときめきのとき」(前編)": "Ch. 18 “Tokimeki no Toki” (Zenpen)",
   "第18話「ときめきのとき」(後編)": "Ch. 18 “Tokimeki no Toki” (Kōhen)",
   "第18話「心の準備」": "Ch. 18 “Kokoro no Junbi”",
@@ -238217,6 +238233,7 @@
   "第33話捕獲作戦": "Ch. 33 Hokaku Sakusen",
   "第33話後編": "Ch. 33 Kōhen",
   "第34皿(1)": "Ch. 34 (1)",
+  "第34皿(2)": "Ch. 34 (2)",
   "第34話": "Ch. 34",
   "第34話「乞楽」": "Ch. 34 “Kotsuraku”",
   "第34話嘘(1)": "Ch. 34 Uso (1)",
@@ -238258,6 +238275,7 @@
   "第37話アリデラの日記3": "Ch. 37 Aridera no Nikki - 3",
   "第37話中編": "Ch. 37 Chūhen",
   "第37話前編ルイくんの大晦日": "Ch. 37 Zenpen Ruikun no Ōmisoka",
+  "第37話後編-1ルイくんの大晦日": "Ch. 37 Kōhen - 1 Ruikun no Ōmisoka",
   "第37話後編1": "Ch. 37 Kōhen - 1",
   "第37話後編2": "Ch. 37 Kōhen - 2",
   "第38話": "Ch. 38",
@@ -238408,6 +238426,7 @@
   "第49話私たちはここにいる": "Ch. 49 Watashitachi wa Koko ni Iru",
   "第49話1": "Ch. 49-1",
   "第49話2": "Ch. 49-2",
+  "第49話もし世界征服してでも守りたい約束があったら(前編)": "Ch. 49 Moshi Sekai Seifuku Shitede mo Mamoritai Yakusoku ga Attara (Zenpen)",
   "第4侵略ゆでコロル...": "Ch. 4 Yude Kororu...",
   "第4回カラオケに行っても歌おうとしない片桐。相川が頼み込んだ末、片桐が選んだ曲は!?": "Ch. 4 Karaoke ni Itte mo Utaō to Shinai Katagiri. Aikawa ga Tanomikonda Sue, Katagiri ga Eranda Kyoku wa!?",
   "第4夜『君の名は。』": "Ch. 4 “Kimi no Na wa.”",
@@ -238700,6 +238719,7 @@
   "第8-2話": "Ch. 8-2",
   "第80話": "Ch. 80",
   "第81話": "Ch. 81",
+  "第81話1": "Ch. 81-1",
   "第82話": "Ch. 82",
   "第84話(1)": "Ch. 84 (1)",
   "第84話(2)": "Ch. 84 (2)",
@@ -239093,6 +239113,7 @@
   "第53−2話放課後": "Ch. 53-2 Hōkago",
   "第53話高貴なるバブ": "Ch. 53 Kōkinaru Babu",
   "第54話ムレムレの授業参観": "Ch. 54 Muremure no Jugyō Sankan",
+  "第55話ナイショのサンタさん前編": "Ch. 55 Naisho no Santasan Zenpen",
   "第6回困ったときは...": "Ch. 6 Komatta Toki wa...",
   "第6話小さな私と大きな気持ち": "Ch. 6 Chiisana Watashi to Ōkina Kimochi",
   "第6話★らしさ1": "Ch. 6 ★Rashisa - 1",
@@ -239132,6 +239153,7 @@
   "第9回びっくり": "Ch. 9 Bikkuri",
   "第9話小さな私とバイト仲間": "Ch. 9 Chiisana Watashi to Baito Nakama",
   "第9話★残念1": "Ch. 9 ★ Zannen - 1",
+  "第9話★残念2": "Ch. 9 ★ Zannen - 2",
   "第9話〈1〉": "Ch. 9 <1>",
   "第9話〈2〉": "Ch. 9 <2>",
   "第90話神学問答": "Ch. 90 Shingaku Mondō",

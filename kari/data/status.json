@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-21T16:52:57+00:00",
+ "generated": "2026-12-22T07:55:44+00:00",
  "since_last": {
-  "at": "2026-12-21T16:15:09+00:00",
+  "at": "2026-12-21T16:52:57+00:00",
   "statistics": {
-   "chapters": 5
+   "chapters": 9
   }
  },
  "means": {
@@ -27,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-22",
-  "releases": 1245,
+  "releases": 1254,
   "works": 2781,
   "platforms": 19,
   "series_rows": 3383,
   "assembled": 3383,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 882,
+   "discovery-candidate": 889,
    "known-work-match": 46,
-   "platform-genre": 317
+   "platform-genre": 319
   },
   "collapsed": {
-   "duplicate_chapters": 333,
-   "resolver": 186,
+   "duplicate_chapters": 336,
+   "resolver": 188,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -991,7 +991,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 143,
+    "consecutive": 144,
     "failing_since": "2026-10-16",
     "days": 67,
     "last_ok": null,
@@ -1001,7 +1001,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 91,
+    "consecutive": 92,
     "failing_since": "2026-11-09",
     "days": 43,
     "last_ok": null,
@@ -1133,13 +1133,13 @@
    "source": "gigaviewer",
    "files": 86,
    "works": 1962,
-   "rows": 18326,
+   "rows": 18333,
    "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17688,
-   "well_formed": 17688,
+   "checked_rows": 17695,
+   "well_formed": 17695,
    "malformed": 0,
    "drop": null
   },
@@ -1147,14 +1147,14 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1053,
-   "rows": 8087,
+   "rows": 8093,
    "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7371,
-   "well_formed": 7020,
-   "malformed": 351,
+   "checked_rows": 7377,
+   "well_formed": 7025,
+   "malformed": 352,
    "drop": null
   },
   {
@@ -1189,20 +1189,20 @@
    "source": "webpages",
    "files": 52,
    "works": 742,
-   "rows": 11325,
+   "rows": 11328,
    "retrieved": "2026-12-22",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11268,
-   "well_formed": 11267,
+   "checked_rows": 11271,
+   "well_formed": 11270,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-21T06:13:41+00:00",
+  "previous_at": "2026-12-21T16:48:43+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1348,7 +1348,7 @@
   "print_only": 1786,
   "volumes": 6659,
   "with_identifier": 3383,
-  "chapters": 32111,
+  "chapters": 32120,
   "delivery_dated": 1110
  }
 }
