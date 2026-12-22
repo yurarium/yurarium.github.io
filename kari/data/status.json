@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-22T14:38:32+00:00",
+ "generated": "2026-12-22T17:32:23+00:00",
  "since_last": {
-  "at": "2026-12-22T07:55:44+00:00",
-  "statistics": {}
+  "at": "2026-12-22T14:38:32+00:00",
+  "statistics": {
+   "chapters": 3
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -24,21 +26,21 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-22",
-  "releases": 1254,
+  "at": "2026-12-23",
+  "releases": 1234,
   "works": 2781,
   "platforms": 19,
   "series_rows": 3383,
   "assembled": 3383,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 889,
+   "discovery-candidate": 878,
    "known-work-match": 46,
-   "platform-genre": 319
+   "platform-genre": 310
   },
   "collapsed": {
-   "duplicate_chapters": 336,
-   "resolver": 188,
+   "duplicate_chapters": 327,
+   "resolver": 182,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -965,7 +967,7 @@
     "name": "predicted updates already behind the run",
     "means": "works whose stated rhythm names a date the run has already passed, so the updates tab reports them overdue. Either the series has gone quiet or the date was worked out for a slot the month's chapter had already filled",
     "budget": 0,
-    "value": 3,
+    "value": 1,
     "measure": "report"
    },
    {
@@ -989,9 +991,9 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 144,
+    "consecutive": 145,
     "failing_since": "2026-10-16",
-    "days": 67,
+    "days": 68,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
     "issue": true
@@ -999,9 +1001,9 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 92,
+    "consecutive": 93,
     "failing_since": "2026-11-09",
-    "days": 43,
+    "days": 44,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
@@ -1021,7 +1023,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 142,
+   "age_days": 143,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1035,7 +1037,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 136,
+   "age_days": 137,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1049,7 +1051,7 @@
    "works": 1802,
    "rows": 4321,
    "retrieved": "2026-11-26",
-   "age_days": 26,
+   "age_days": 27,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1063,7 +1065,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 3,
+   "age_days": 4,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1077,7 +1079,7 @@
    "works": 992,
    "rows": 2614,
    "retrieved": "2026-12-19",
-   "age_days": 3,
+   "age_days": 4,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1091,7 +1093,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-19",
-   "age_days": 3,
+   "age_days": 4,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1104,7 +1106,7 @@
    "files": 2,
    "works": 130,
    "rows": 6389,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1118,7 +1120,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1132,7 +1134,7 @@
    "files": 86,
    "works": 1962,
    "rows": 18333,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1146,7 +1148,7 @@
    "files": 5,
    "works": 1053,
    "rows": 8093,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1160,7 +1162,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11638,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1174,7 +1176,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-22",
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1187,20 +1189,20 @@
    "source": "webpages",
    "files": 52,
    "works": 742,
-   "rows": 11328,
-   "retrieved": "2026-12-22",
+   "rows": 11332,
+   "retrieved": "2026-12-23",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11271,
-   "well_formed": 11270,
+   "checked_rows": 11275,
+   "well_formed": 11274,
    "malformed": 1,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-21T16:48:43+00:00",
+  "previous_at": "2026-12-22T07:50:28+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1346,7 +1348,7 @@
   "print_only": 1786,
   "volumes": 6659,
   "with_identifier": 3383,
-  "chapters": 32120,
+  "chapters": 32123,
   "delivery_dated": 1110
  }
 }
