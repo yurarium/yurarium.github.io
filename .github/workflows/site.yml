@@ -16,14 +16,31 @@ name: site
 # variable there, and the token is scoped to `Actions: write` on this repository alone. A
 # fine-grained token expires within the year and a dispatch that fails is an update nobody sent, so
 # the cron stays: push decides the latency, poll decides what an expired credential costs.
+#
+# SIX TICKS A DAY, EACH BUILDING ONLY A STORE THAT IS NOT YET SERVED, from 2026-12-24. The poll was
+# once a day and GitHub starts it up to ten hours late, so a dispatch that failed, or a build that a
+# dropped connection ended, left the site a day behind. A tick with nothing new to build still looks
+# at whether readers have what was built (build/serving.py).
 on:
   schedule:
+    - cron: "12 2 * * *"
     - cron: "47 6 * * *"
+    - cron: "26 10 * * *"
+    - cron: "51 14 * * *"
+    - cron: "18 18 * * *"
+    - cron: "39 22 * * *"
   workflow_dispatch:
     inputs:
       release:
         description: "the pipeline release to build from, or `latest`"
         default: latest
+      # ONLY A PERSON HOLDS THE SITE AT AN OLDER STORE. The pipeline's dispatch names the release it
+      # has just made, and one that arrives late, or a run started again, would otherwise put the
+      # site back to it.
+      hold:
+        description: "build that release though a newer one exists, and stay on it until the next is published"
+        type: boolean
+        default: false
       # A MONTH WHOSE PUBLISHED ROW SET MAY CHANGE, named deliberately. The guard refuses a build
       # that would drop a row an archive already served, which is right by default and wrong when
       # the corpus has genuinely re-attributed one. Naming the month here puts the decision in the
@@ -34,19 +51,59 @@ on:
 
 permissions:
   contents: write
+  # Asking GitHub Pages to publish again what it did not.
+  pages: write
+  # An issue where the site is not serving what was built, or was built from doubtful rows.
+  issues: write
 
 # ONE SITE BUILD AT A TIME, IN ORDER. On 2026-10-15 the scheduled run started twelve seconds before
 # the pipeline published its store, built yesterday's data and pushed; the run the pipeline then
 # dispatched built the new store and its push was rejected, so the site served the old corpus. A
 # queued run waits for the one ahead to finish and checks out what that one pushed. Not cancelled,
 # because the later run is the one carrying the newer store.
-concurrency:
-  group: site-build
-  cancel-in-progress: false
+#
+# ON THE BUILD JOB AND NOT THE WORKFLOW. One run may wait in a group, and a newer one takes its
+# place, so six ticks a day in this group could each have dropped a build a person had asked for. A
+# tick with nothing to build never reaches it.
 
 jobs:
-  build:
+  # WHAT IS THERE, AND WHETHER IT IS NEW. A run that was asked for is always built.
+  look:
     runs-on: ubuntu-latest
+    timeout-minutes: 15
+    outputs:
+      latest: ${{ steps.latest.outputs.latest }}
+      due: ${{ steps.latest.outputs.due }}
+      old: ${{ steps.latest.outputs.old }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: The latest store
+        id: latest
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          got=$(build/retry.sh gh release view --repo yurarium/yurison \
+            --json tagName,publishedAt --jq '.tagName + " " + .publishedAt')
+          read -r latest when <<< "$got"
+          echo "latest=$latest" >> "$GITHUB_OUTPUT"
+          python3 build/serving.py age "$when"
+          if [ "${{ github.event_name }}" = schedule ]; then python3 build/serving.py due --latest "$latest"
+          else echo "asked for: due"; echo "due=yes" >> "$GITHUB_OUTPUT"; fi
+
+  build:
+    needs: look
+    if: needs.look.outputs.due == 'yes'
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    concurrency:
+      group: site-build
+      cancel-in-progress: false
+    outputs:
+      published: ${{ steps.publish.outcome }}
+      shown: ${{ steps.shown.outcome }}
+      findings: ${{ steps.shown.outputs.findings }}
     # WHERE THE CORPUS'S RULES ARE, for every step. Both the build and the reader checks read the
     # pipeline's `adapters/`, and each honours this rather than assuming a sibling checkout.
     # `runner.temp` IS NOT AVAILABLE IN A JOB-LEVEL `env` and GitHub rejects the whole file for it,
@@ -55,15 +112,31 @@ jobs:
     env:
       YURARIUM_ADAPTERS: ${{ github.workspace }}/../yurison/adapters
     steps:
+      # AS `main` STANDS WHEN THIS STARTS. The default is the commit the run was asked for at, and a
+      # run that waited for another then built on what came before that one's push.
       - uses: actions/checkout@v5
+        with:
+          ref: main
 
       - name: The published store
+        id: store
+        timeout-minutes: 15
         run: |
-          TAG='${{ inputs.release }}'
-          [ -n "$TAG" ] && [ "$TAG" != latest ] || TAG=$(gh release view --repo yurarium/yurison \
-            --json tagName --jq .tagName)
-          gh release download "$TAG" --repo yurarium/yurison --pattern corpus.sqlite \
-            --dir "$RUNNER_TEMP"
+          # THE LATEST AS IT IS NOW, since this run may have waited for another. A release just made
+          # can be missing from that answer for a moment, so the one named is taken where it is the
+          # later: their names sort by the time they were made.
+          LATEST=$(build/retry.sh gh release view --repo yurarium/yurison --json tagName --jq .tagName)
+          NAMED='${{ inputs.release }}'
+          case "$NAMED" in store-*) if [[ "$NAMED" > "$LATEST" ]]; then LATEST="$NAMED"; fi ;; esac
+          TAG="$LATEST"
+          if [ '${{ github.event_name }}' = schedule ]; then TAG=$(python3 build/serving.py choose --latest "$LATEST"); fi
+          if [ '${{ inputs.hold }}' = true ]; then
+            case "$NAMED" in store-*) TAG="$NAMED" ;; *) echo "::error::name the release to hold at"; exit 1 ;; esac
+          fi
+          echo "tag=$TAG" >> "$GITHUB_OUTPUT"
+          echo "latest=$LATEST" >> "$GITHUB_OUTPUT"
+          build/retry.sh gh release download "$TAG" --repo yurarium/yurison --pattern corpus.sqlite \
+            --dir "$RUNNER_TEMP" --clobber
           ls -la "$RUNNER_TEMP/corpus.sqlite"
         env:
           GH_TOKEN: ${{ github.token }}
@@ -75,17 +148,18 @@ jobs:
       # never produced. The store states its commit; a store from before that falls back to the
       # branch and says so.
       - name: The pipeline's adapters
+        timeout-minutes: 10
         run: |
           SHA=$(python3 -c "import sqlite3,sys; d=dict(sqlite3.connect(sys.argv[1]).execute('SELECT key, value FROM store_stamp')); print(d.get('commit') or '')" "$RUNNER_TEMP/corpus.sqlite")
           DEST="$GITHUB_WORKSPACE/../yurison"
           if [ -n "$SHA" ]; then
             git init -q "$DEST"
-            git -C "$DEST" fetch -q --depth 1 https://github.com/yurarium/yurison.git "$SHA"
+            build/retry.sh git -C "$DEST" fetch -q --depth 1 https://github.com/yurarium/yurison.git "$SHA"
             git -C "$DEST" checkout -q FETCH_HEAD
             echo "adapters at $SHA, the commit that compiled the store"
           else
             echo "::warning title=store states no commit::reading it with the pipeline's default branch"
-            git clone --depth 1 https://github.com/yurarium/yurison.git "$DEST"
+            build/retry.sh git clone --depth 1 https://github.com/yurarium/yurison.git "$DEST"
           fi
           ls "$YURARIUM_ADAPTERS/relational/emit.py"
 
@@ -96,10 +170,12 @@ jobs:
       # WHAT THE CORPUS'S RULES IMPORT. The emitters reach the name store through modules that read
       # YAML, which is the only third-party thing on the path between a store and these files.
       - name: Dependencies
-        run: pip install --quiet pyyaml
+        timeout-minutes: 8
+        run: build/retry.sh pip install --quiet pyyaml
 
       - name: Build the data this site serves
         id: build
+        timeout-minutes: 8
         env:
           REGENERATE: ${{ inputs.regenerate }}
         run: |
@@ -119,20 +195,33 @@ jobs:
       #
       # Here the working tree already holds what is about to be published and nothing is committed
       # yet, so a failure costs a run rather than the site.
+      #
+      # A FEW BAD ROWS ARE PUBLISHED AND SAID SO. One byline refused every build for two days in
+      # December, and one count over its ceiling by one refused two in November. A collapse, or a
+      # fault in the interface's own code, is refused as before. See `passes_unattended`.
       - name: What a reader is shown
-        run: python3 build/reader_checks.py --store "$RUNNER_TEMP/corpus.sqlite"
+        id: shown
+        timeout-minutes: 8
+        run: |
+          python3 build/reader_checks.py --store "$RUNNER_TEMP/corpus.sqlite" --unattended "$RUNNER_TEMP/findings.md"
+          { echo "findings<<END_OF_FINDINGS"; cat "$RUNNER_TEMP/findings.md"; echo; echo END_OF_FINDINGS; } >> "$GITHUB_OUTPUT"
 
       # THIS REPOSITORY'S OWN SUITES, BEFORE IT PUBLISHES. `gate.yml` runs them on every push,
       # which is where a change is caught; running them here too means a scheduled build cannot
       # publish from a tree whose suites do not pass, whatever was pushed while nobody looked.
       - name: Tests
+        timeout-minutes: 8
         run: ./test.py
 
       - name: app.js is the derivation of kari/src
         run: python3 build-app.py --check
 
       - name: Publish
+        id: publish
+        timeout-minutes: 8
         run: |
+          python3 build/serving.py stamp "${{ steps.store.outputs.tag }}" \
+            --latest "${{ steps.store.outputs.latest }}"
           git config user.name  "Yurarium"
           git config user.email "311755991+yurarium@users.noreply.github.com"
           git add -A
@@ -146,4 +235,80 @@ jobs:
           STAMP="${{ steps.build.outputs.generated }}"
           git commit -m "Site data from the store ${STAMP:-of unstated date}" \
                      -m "Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>"
-          git push
+          # ONTO WHATEVER WAS PUSHED WHILE THIS BUILT, and again where the host does not answer.
+          # Where the two touch the same lines this stops, and the next tick builds on both.
+          for wait in 0 10 30 90 180; do
+            sleep "$wait"
+            git push origin HEAD:main && exit 0
+            git fetch origin main || continue
+            git rebase FETCH_HEAD || { git rebase --abort; exit 1; }
+          done
+          exit 1
+
+  # WHETHER READERS HAVE IT, AND WHETHER ANYBODY SHOULD BE TOLD, on every run whether or not there was
+  # anything to build. What is pushed is published by a job of GitHub's own, which can fail with
+  # everything here green.
+  watch:
+    needs: [look, build]
+    if: always()
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - name: Is it live
+        id: live
+        timeout-minutes: 18
+        continue-on-error: true
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 build/serving.py live --minutes 7 && exit 0
+          echo "::warning::the site is not serving what was built; asking for it to be published again"
+          gh api -X POST "repos/${{ github.repository }}/pages/builds" || true
+          python3 build/serving.py live --minutes 8
+
+      # THE PIPELINE'S `runhealth.py notice` keeps one issue for each trouble, opened once and closed
+      # on the first run that does not meet it.
+      - name: The pipeline's adapters
+        timeout-minutes: 7
+        run: |
+          build/retry.sh git clone -q --depth 1 https://github.com/yurarium/yurison.git "$RUNNER_TEMP/yurison"
+          build/retry.sh pip install --quiet pyyaml
+
+      # EACH IS SAID WHATEVER BECOMES OF THE OTHERS, and a notice that could not be sent fails the
+      # run, which mails the owner.
+      - name: Say so where readers are not well served
+        timeout-minutes: 15
+        env:
+          GH_TOKEN: ${{ github.token }}
+          RETRY_WAITS: "10 30"
+          RUN: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          FINDINGS: ${{ needs.build.outputs.findings }}
+        run: |
+          unsaid=0
+          say() {
+            build/retry.sh python3 "$RUNNER_TEMP/yurison/adapters/runhealth.py" notice \
+              --title "$1" --bad "$2" --body "$3" || unsaid=1
+          }
+          say "The site is not serving what was built" \
+            "${{ steps.live.outcome == 'success' && 'no' || 'yes' }}" \
+            "GitHub Pages has not published the last commit, though it was asked twice. $RUN"
+          if [ "${{ needs.look.result }}" = success ]; then
+            say "The pipeline has published no store lately" "${{ needs.look.outputs.old || 'no' }}" \
+              "The latest is ${{ needs.look.outputs.latest }}. The pipeline publishes twice a day; its Actions tab says whether its runs are failing or its schedule has stopped. $RUN"
+          fi
+          # A BUILD THAT DID NOT PUBLISH, whichever step stopped it. Readers have the one before.
+          case "${{ needs.build.result }}" in
+            skipped|cancelled) ;;
+            *)
+              say "The site could not be built" \
+                "${{ needs.build.outputs.published == 'success' && 'no' || 'yes' }}" \
+                "Readers have the build before it. ${{ needs.build.outputs.shown == 'failure' && 'The reader checks refused it, and the step What a reader is shown names them.' || 'The run says which step failed.' }} $RUN" ;;
+          esac
+          if [ "${{ needs.build.outputs.published }}" = success ]; then
+            say "A few names are published that the reader checks refuse" \
+              "$([ -n "${FINDINGS//[[:space:]]/}" ] && echo yes || echo no)" "$FINDINGS $RUN"
+          fi
+          exit "$unsaid"

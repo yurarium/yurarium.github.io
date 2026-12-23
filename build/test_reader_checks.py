@@ -16,7 +16,9 @@ every exception and returned no violations, and it printed `ok` on every publish
 `workLabelText` sat unruled. STANDING-INSTRUCTIONS §4 is what that broke, and the check now names
 what it could not read. This is what holds it to that.
 """
+import inspect
 import pathlib
+import re
 import sys
 
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent))
@@ -26,6 +28,36 @@ import reader_checks as rc                                      # noqa: E402
 import testkit                                                  # noqa: E402
 
 COVERS = ["build/reader_checks.py"]
+
+
+def unattended(s):
+    """The flag is what lets a few by: without it one violation refuses, as a person's run should."""
+    import contextlib
+    import io
+    import tempfile
+    q, b = "no name is spelled with question marks", "full-width forms in English renderings"
+    was = rc.INVARIANTS, rc.BUDGETS, rc.context, rc.canaries
+    try:
+        rc.context, rc.canaries = (lambda store: {}), (lambda ctx: True)
+        with tempfile.TemporaryDirectory() as d:
+            found = pathlib.Path(d, "f.md")
+
+            def go(rows, count, *flag):
+                rc.INVARIANTS = [(q, lambda ctx: [f"name {i}" for i in range(rows)])]
+                rc.BUDGETS = [(b, lambda ctx: rc.RECORDED[b] + count, "why")]
+                found.unlink(missing_ok=True)
+                with contextlib.redirect_stdout(io.StringIO()):
+                    rc_ = rc.main(["--store", "x", *flag])
+                return rc_, found.read_text(encoding="utf-8") if found.exists() else None
+            by = ("--unattended", str(found))
+            s.eq([go(1, 0)[0], go(0, 1)[0]], [1, 1], "with a person there, one of either refuses")
+            s.eq([go(1, 0, *by)[0], go(0, 1, *by)[0], go(26, 0, *by)[0], go(0, 26, *by)[0]],
+                 [0, 0, 1, 1], "with nobody, a few are let by and many are not")
+            s.check("name 0" in go(1, 0, *by)[1] and b in go(0, 1, *by)[1],
+                    "and what was let by is written down")
+            s.eq(go(0, 0, *by), (0, ""), "with nothing written where nothing was")
+    finally:
+        rc.INVARIANTS, rc.BUDGETS, rc.context, rc.canaries = was
 
 
 def main(s):
@@ -38,6 +70,29 @@ def main(s):
          "two renderings are counted each, with every mark each one carries")
     s.eq(rc.floor_marks([["a row"], "no mark", byline]), 1,
          "a call answering with rows holds no mark, and a rendering without one adds none")
+
+    # ── WHAT A BUILD WITH NOBODY WATCHING MAY PUBLISH ─────────────────────────────────────────
+    q = "no name is spelled with question marks"
+    s.check(rc.passes_unattended(q, ["series[].author:x renders as EXVS.??"]),
+            "one badly spelled name does not hold back everything else")
+    s.check(not rc.passes_unattended(q, [f"name {i}" for i in range(rc.FEW + 1)]),
+            "a store that spells them all badly is refused")
+    s.check(not rc.passes_unattended("every renderer is ruled", ["x is in neither list"]),
+            "a fault in this repository's own code is refused, however few")
+    unasked = [x for n, fn in rc.INVARIANTS if n in rc.OF_ROWS
+               for x in re.findall(r'"([^"]*(?:nothing|cannot|could|KIND)[^"]*)"\]', inspect.getsource(fn))]
+    s.check(len(unasked) >= 5, "the checks over rows say so where they could not read their subject")
+    s.eq([x for x in unasked if rc.passes_unattended(q, [x])], [],
+         "and a build is refused on any of those, since the check found nothing by asking nothing")
+    s.eq(sorted(rc.OF_ROWS - {n for n, _ in rc.INVARIANTS}), [], "each check let by is one that runs")
+    f = "full-width forms in English renderings"
+    s.eq([rc.within_reach(f, 45, 44), rc.within_reach(f, 971, 44),
+          rc.within_reach("publisher keys the interface misses", 1, 0)], [True, False, False],
+         "a budget the data moves may be a little over; far over, or one the code moves, is refused")
+    s.check(not rc.passes_unattended("every update kind has a badge", ["new-chapter"])
+            and not rc.passes_unattended("a link goes where its label says", ["w1"]),
+            "nor is one finding let by that stands for every update, or sends a reader elsewhere")
+    unattended(s)
 
     import tempfile
 
@@ -61,7 +116,6 @@ def main(s):
     # A CANARY FOR A CHECK NOBODY RUNS PROVES NOTHING, and it would sit there looking like proof.
     # `canaries` plants each fault as it really arrived and fails the run when a check does not
     # notice; this asks the question one level up, whether the check it names is in the list.
-    import inspect
     planted = {line.split('("')[1].split('"')[0]
                for line in inspect.getsource(rc.canaries).splitlines()
                if line.strip().startswith('("')}

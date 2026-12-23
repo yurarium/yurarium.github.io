@@ -29,12 +29,12 @@ jobs:
       # cannot assert anything; `test.py` says so and stops rather than reporting a green tree.
       - name: The pipeline's adapters
         run: |
-          git clone --depth 1 https://github.com/yurarium/yurison.git \
+          build/retry.sh git clone --depth 1 https://github.com/yurarium/yurison.git \
             "$GITHUB_WORKSPACE/../yurison"
           ls "$YURARIUM_ADAPTERS/testkit.py"
 
       - name: Dependencies
-        run: pip install --quiet pyyaml
+        run: build/retry.sh pip install --quiet pyyaml
 
       - name: Tests
         run: ./test.py

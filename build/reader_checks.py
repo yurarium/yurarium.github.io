@@ -1458,9 +1458,48 @@ def canaries(ctx):
     return ok
 
 
+#: THE CHECKS A FEW VIOLATIONS OF WHICH ARE PUBLISHED: each is a spelling fault in a name as the data
+#: gives it, and each violation names one name. The rest refuse at one. Some are properties of this
+#: repository's own code, where one finding can be every row: a lost badge is one finding over 4,024
+#: updates. And a link that goes elsewhere than it says is worse than no link, however few.
+OF_ROWS = {"a series row repeats no name record", "English mode has no Japanese",
+           "a byline never states the default role", "no name is spelled with question marks",
+           "no cataloguing notation in an English rendering"}
+
+#: HOW MANY AN UNATTENDED BUILD PUBLISHES. One byline reading `EXVS.??` refused five builds running
+#: from 2026-12-01, and readers had a site two days old in place of one with one ugly name. The
+#: store of 2026-08-14 spelled every Japanese name in question marks, which is what the refusal is
+#: for, and that is thousands. The row is shown as it stands, because taking a work off the site for
+#: the spelling of a credit costs a reader more than the spelling does, and an issue names it.
+FEW = 25
+
+#: THE BUDGETS THE DATA MOVES, which a few new names take over the ceiling: 45 against 44 refused two
+#: builds on 2026-11-05. The others count this repository's code or its agreement with the
+#: pipeline's, and refuse at one over.
+DRIFTS = {"full-width forms in English renderings"}
+OVER = 25
+
+#: What a check says where it could not read its subject. It found nothing because it asked nothing.
+UNASKED = re.compile(r"nothing (?:here )?was|could not|cannot (?:be )?read|will not import"
+                     r"|states no \w+ table")
+
+
+def passes_unattended(name, got):
+    """Whether a build with nobody watching may publish in spite of these violations."""
+    return name in OF_ROWS and len(got) <= FEW and not any(UNASKED.search(str(x)) for x in got)
+
+
+def within_reach(name, n, limit):
+    """Whether a budget over its ceiling is a drift to report and not a collapse to refuse."""
+    return name in DRIFTS and n <= limit + OVER
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.splitlines()[0])
     ap.add_argument("--store", required=True, help="the published corpus.sqlite")
+    ap.add_argument("--unattended", metavar="FINDINGS", default=None,
+                    help="publish in spite of a few bad rows or a budget a little over, and write "
+                         "them to this file; without it any violation refuses")
     a = ap.parse_args(argv)
     ctx = context(a.store)
 
@@ -1468,13 +1507,18 @@ def main(argv=None):
         print("REFUSING: a check could not be shown to fail, so a clean report means nothing")
         return 3
 
-    bad = 0
+    bad, let_by = 0, []
     print("what a reader is shown:")
     for name, fn in INVARIANTS:
         got = fn(ctx)
         if got:
-            bad += 1
-            print(f"  FAIL  {name}: {len(got)}")
+            by = bool(a.unattended) and passes_unattended(name, got)
+            if by:
+                let_by += [f"**{name}**: {len(got)}"] + [f"- `{x}`" for x in got[:FEW]] + [""]
+            else:
+                bad += 1
+            print(f"  {'by  ' if by else 'FAIL'}  {name}: {len(got)}"
+                  + (" (published, and an issue says so)" if by else ""))
             for x in got[:4]:
                 print(f"          {x}")
         else:
@@ -1498,11 +1542,16 @@ def main(argv=None):
                 # without this would leave it printing into a log nobody opens, which is a control
                 # that reads as working because nothing can tell it is not.
                 print(f"::warning title=budget::{name}: {n}, recorded {limit}. {why}")
+        elif limit is not None and n > limit and a.unattended and within_reach(name, n, limit):
+            let_by += [f"**{name}**: {n}, budget {limit}. {why}", ""]
+            print(f"  by    {name}: {n} (budget {limit}; published, and an issue says so)")
         elif limit is not None and n > limit:
             bad += 1
             print(f"  FAIL  {name}: {n} (budget {limit}) — {why}")
         else:
             print(f"  ok    {name}: {n}")
+    if a.unattended:
+        pathlib.Path(a.unattended).write_text("\n".join(let_by), encoding="utf-8")
     print("all right" if not bad else f"NO GO: {bad} check(s)")
     return 1 if bad else 0
 
