@@ -1,10 +1,8 @@
 {
- "generated": "2026-12-22T17:32:23+00:00",
+ "generated": "2026-12-23T06:47:33+00:00",
  "since_last": {
-  "at": "2026-12-22T14:38:32+00:00",
-  "statistics": {
-   "chapters": 3
-  }
+  "at": "2026-12-22T17:32:23+00:00",
+  "statistics": {}
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -991,7 +989,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 145,
+    "consecutive": 146,
     "failing_since": "2026-10-16",
     "days": 68,
     "last_ok": null,
@@ -1001,15 +999,25 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 93,
+    "consecutive": 94,
     "failing_since": "2026-11-09",
     "days": 44,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
+   },
+   {
+    "source": "webcomics-coverage",
+    "stage": "stage-0",
+    "consecutive": 1,
+    "failing_since": "2026-12-23",
+    "days": 0,
+    "last_ok": "2026-12-23",
+    "error": "urllib.error.HTTPError: HTTP Error 502: Bad Gateway",
+    "issue": false
    }
   ],
-  "healthy": 173,
+  "healthy": 172,
   "threshold": 3
  },
  "standing": {
@@ -1202,7 +1210,7 @@
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-22T07:50:28+00:00",
+  "previous_at": "2026-12-22T17:27:10+00:00",
   "drops": []
  },
  "outstanding": [
