@@ -1,7 +1,7 @@
 {
- "generated": "2026-12-24T00:39:06+00:00",
+ "generated": "2026-12-24T06:57:17+00:00",
  "since_last": {
-  "at": "2026-12-23T23:58:35+00:00",
+  "at": "2026-12-24T00:39:06+00:00",
   "statistics": {}
  },
  "means": {
@@ -25,14 +25,14 @@
  },
  "last_run": {
   "at": "2026-12-24",
-  "releases": 1239,
+  "releases": 1238,
   "works": 2781,
   "platforms": 19,
   "series_rows": 3383,
   "assembled": 3383,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 884,
+   "discovery-candidate": 883,
    "known-work-match": 46,
    "platform-genre": 309
   },
@@ -989,7 +989,7 @@
    {
     "source": "stale:stage-print:cmoa-volumes",
     "stage": "freshness",
-    "consecutive": 148,
+    "consecutive": 149,
     "failing_since": "2026-10-16",
     "days": 69,
     "last_ok": null,
@@ -999,7 +999,7 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 96,
+    "consecutive": 97,
     "failing_since": "2026-11-09",
     "days": 45,
     "last_ok": null,
@@ -1187,20 +1187,20 @@
    "source": "webpages",
    "files": 52,
    "works": 742,
-   "rows": 11344,
+   "rows": 11343,
    "retrieved": "2026-12-24",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11287,
-   "well_formed": 11285,
+   "checked_rows": 11286,
+   "well_formed": 11284,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-23T17:43:46+00:00",
+  "previous_at": "2026-12-24T00:36:10+00:00",
   "drops": []
  },
  "outstanding": [
