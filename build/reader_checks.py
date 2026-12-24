@@ -306,6 +306,18 @@ FLOOR_TOKEN = '[?]'
 FLOOR_MARKUP = 'class="unc floor"'
 
 
+def _bylines(ctx):
+    """`[(where, field)]` for every byline a reader is shown, a feed's once for each work and not once
+    for each of its chapters."""
+    out = {}
+    for of, key, at in (("index", "c", "id"), ("works", "creator", "work_id"),
+                        ("series", "author", "id"), ("releases", "author", "work")):
+        for n, row in enumerate(ctx[of]):
+            if row.get(key):
+                out[(of, str(row.get(at) or n), str(row[key]))] = None
+    return [(f"{of} {at}", field) for of, at, field in out]
+
+
 def _role_vocabulary(ctx):
     """Every role string a credit field can state, from the splitter and from the corpus.
 
@@ -316,11 +328,7 @@ def _role_vocabulary(ctx):
     """
     sys.path.insert(0, str(ADAPTERS))
     from names import creditline, inputs
-    fields = [str((r.get("c") or "")) for r in ctx["index"]]
-    fields += [str((w.get("creator") or "")) for w in ctx["works"]]
-    fields += [str((r.get("author") or "")) for r in ctx["series"]]
-    fields += [str((r.get("author") or "")) for r in ctx["releases"]]
-    stated = set(creditline.roles_stated([f for f in fields if f]))
+    stated = set(creditline.roles_stated([f for _where, f in _bylines(ctx)]))
     stated |= {r for e in ctx["credits"]
                for w in (e.get("works") or []) for r in (w.get("roles") or [])}
     return sorted(stated | set(inputs.ROLES) | set(inputs.BRACKET_ROLES))
@@ -714,7 +722,13 @@ def inv_every_credit_role_has_an_english_gloss(ctx):
     whatever it looks like. Japanese is still a violation too, because a renderer that stopped
     flooring should not read as a pass.
 
-    fallback: the role is spelled from the floor and marked, which is Latin and visibly a guess.
+    ONE FINDING FOR EACH CREDIT AND BYLINE THAT STATES IT, since those are where a reader meets it, and
+    one for a role nothing states yet. An unattended build publishes a few (`OF_ROWS`): a job new to
+    the data on a handful of books is that, and 作画 dropped from the table is 42. One left in
+    Japanese is the interface failing to spell, and is refused at one.
+
+    fallback: the role is spelled from the floor, in question marks where the floor has nothing for
+    it, and marked, so it is visibly a guess.
     """
     sys.path.insert(0, str(ADAPTERS))
     import interface
@@ -725,9 +739,18 @@ def inv_every_credit_role_has_an_english_gloss(ctx):
         shown = _interface(ctx).values([("roleWord", r) for r in roles])
     except interface.Unavailable as e:
         return [f"the interface could not be run, so nothing here was checked: {e}"]
-    return [f"{r} has no English gloss in kari/app.js"
-            for r, out in zip(roles, shown)
-            if FLOOR_TOKEN in out or interface.KANA_KANJI.search(out)]
+    bare = [r for r, out in zip(roles, shown) if FLOOR_TOKEN in out or interface.KANA_KANJI.search(out)]
+    if not bare:
+        return []
+    from names import creditline
+    met = [(f"{e.get('credit')} on {w.get('id')}", w.get("roles") or [])
+           for e in ctx["credits"] for w in e.get("works") or []]
+    met += [(where, creditline.roles_stated([f])) for where, f in _bylines(ctx) if any(r in f for r in bare)]
+    raw = [r for r, out in zip(roles, shown) if interface.KANA_KANJI.search(out)]
+    return [f"{r} could not be spelled, and is shown in Japanese" for r in raw] + [
+        x for r in bare for x in ([f"{r} has no English gloss in kari/app.js, stated by {where}"
+                                   for where, said in met if r in said]
+                                  or [f"{r} has no English gloss in kari/app.js"])]
 
 
 def inv_every_update_kind_has_a_badge(ctx):
@@ -1458,13 +1481,18 @@ def canaries(ctx):
     return ok
 
 
-#: THE CHECKS A FEW VIOLATIONS OF WHICH ARE PUBLISHED: each is a spelling fault in a name as the data
-#: gives it, and each violation names one name. The rest refuse at one. Some are properties of this
-#: repository's own code, where one finding can be every row: a lost badge is one finding over 4,024
-#: updates. And a link that goes elsewhere than it says is worse than no link, however few.
+#: THE CHECKS A FEW VIOLATIONS OF WHICH ARE PUBLISHED: each is a spelling fault in a name or a job as
+#: the data gives it, and each violation names one name, or one credit or byline stating the job. The rest
+#: refuse at one. Some are properties of this repository's own code, where one finding can be every
+#: row: a lost badge is one finding over 4,024 updates. And a link that goes elsewhere than it says
+#: is worse than no link, however few.
 OF_ROWS = {"a series row repeats no name record", "English mode has no Japanese",
            "a byline never states the default role", "no name is spelled with question marks",
-           "no cataloguing notation in an English rendering"}
+           "no cataloguing notation in an English rendering",
+           # A JOB NOBODY HAS TRANSLATED is drawn as the floor spells it, in question marks where it
+           # cannot, and marked as a guess. One on one book had refused the whole site. A word lost from the table is refused where more than
+           # `FEW` credits and bylines state it, and is otherwise the same few guesses.
+           "every credit role has an English gloss"}
 
 #: HOW MANY AN UNATTENDED BUILD PUBLISHES. One byline reading `EXVS.??` refused five builds running
 #: from 2026-12-01, and readers had a site two days old in place of one with one ugly name. The

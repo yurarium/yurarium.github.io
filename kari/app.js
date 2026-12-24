@@ -1136,17 +1136,16 @@ const ROLE_EN = {
    field says that a reader is owed. */
 const ROLE_ELIDED = { '著': '', '著者': '', '作': '', 'ほか著': 'ほか', '他著': 'ほか' };
 
-/* One role as a reader reads it, compound and all. An atom with no gloss is left as the source
-   wrote it, which is the fallback every name on this site takes; the invariant is what stops that
-   fallback from being where a role quietly lives. */
+/* One role as a reader reads it, compound and all. A role with an atom nobody has glossed is
+   spelled by the floor and marked, which is the fallback every name on this site takes, so a caller
+   writing HTML passes what this returns through `floorHtml`. */
 function roleWord(r) {
   const raw = String(r || '').trim();
   if (!raw) return '';
   const atoms = raw.split(/[・･/／\s\u3000]+/).filter(Boolean);
   // A ROLE WITH NO GLOSS IS A MISSING TABLE ENTRY, and `every credit role has an English gloss`
-  // blocks on one at zero, so this fallback should never be what a reader meets. It is the floor
-  // anyway, because a role sitting in kanji on an English page is the thing that may not happen
-  // and an invariant is a check rather than a guarantee about the next role somebody adds.
+  // reports it. A scheduled build publishes a few and opens an issue, so a reader can meet this: the
+  // role as the floor spells it, in question marks where it cannot, and marked as a guess.
   if (!atoms.every(a => ROLE_EN[a])) {
     return ROLE_EN[raw] ? T(raw, ROLE_EN[raw]) : T(raw, enFallback(raw));
   }
@@ -1485,7 +1484,7 @@ function creditNames(creator) {
   // widen a byline the 発売 list has one line for; `creditText` above keeps the role where the
   // field put it, and the work page states it in full.
   const people = div.p.filter(x => x.n).map(x => authorLabel({ author: x.n }));
-  if (div.p.some(x => x.etc)) people.push(esc(andOthers()));
+  if (div.p.some(x => x.etc)) people.push(floorHtml(esc(andOthers())));
   return people.join(' / ');
 }
 
@@ -3798,7 +3797,7 @@ function linkedCredits(r, shown) {
     const chip = creditChip(span, rec);
     if (composing) {
       const role = bylineRole(roleOf.get(nm));
-      pieces.push(role ? `${chip} (${esc(role)})` : chip);
+      pieces.push(role ? `${chip} (${floorHtml(esc(role))})` : chip);
     } else {
       out += between + chip;
     }
@@ -3818,7 +3817,7 @@ function linkedCredits(r, shown) {
     if (!composing) return out + tail;
     // `ほか` SURVIVES THE COMPOSITION, because it is the field saying the people it names are some
     // of them, which is a fact about the book rather than notation around a name.
-    if (parts === all && div.p.some(x => x.etc)) pieces.push(esc(andOthers()));
+    if (parts === all && div.p.some(x => x.etc)) pieces.push(floorHtml(esc(andOthers())));
     return pieces.join(creditJoiner(div));
   }
   // A SHORTENED WALK THAT FAILED HAS NOTHING TO OFFER, and `authorLabel` is the wrong answer for
@@ -3852,7 +3851,7 @@ function recWorkRows(ids, rolesById, asById) {
     // there, so this row draws what it was given: a field read in one place and rendered in
     // another is the shape `adapters/lint/entrypoints.py` refuses.
     const said = (rolesById && rolesById[w.id])
-      ? `<span class="wf-sub">${esc(rolesById[w.id])}</span>` : '';
+      ? `<span class="wf-sub">${floorHtml(esc(rolesById[w.id]))}</span>` : '';
     // ALREADY RENDERED, for the reason the roles are: the caller hands over what authorLabel made
     // of it, so the spelling follows the reader's language, style and furigana like every other
     // name instead of arriving as raw Japanese under an English heading.

@@ -961,17 +961,16 @@ const ROLE_EN = {
    field says that a reader is owed. */
 const ROLE_ELIDED = { '著': '', '著者': '', '作': '', 'ほか著': 'ほか', '他著': 'ほか' };
 
-/* One role as a reader reads it, compound and all. An atom with no gloss is left as the source
-   wrote it, which is the fallback every name on this site takes; the invariant is what stops that
-   fallback from being where a role quietly lives. */
+/* One role as a reader reads it, compound and all. A role with an atom nobody has glossed is
+   spelled by the floor and marked, which is the fallback every name on this site takes, so a caller
+   writing HTML passes what this returns through `floorHtml`. */
 function roleWord(r) {
   const raw = String(r || '').trim();
   if (!raw) return '';
   const atoms = raw.split(/[・･/／\s\u3000]+/).filter(Boolean);
   // A ROLE WITH NO GLOSS IS A MISSING TABLE ENTRY, and `every credit role has an English gloss`
-  // blocks on one at zero, so this fallback should never be what a reader meets. It is the floor
-  // anyway, because a role sitting in kanji on an English page is the thing that may not happen
-  // and an invariant is a check rather than a guarantee about the next role somebody adds.
+  // reports it. A scheduled build publishes a few and opens an issue, so a reader can meet this: the
+  // role as the floor spells it, in question marks where it cannot, and marked as a guess.
   if (!atoms.every(a => ROLE_EN[a])) {
     return ROLE_EN[raw] ? T(raw, ROLE_EN[raw]) : T(raw, enFallback(raw));
   }
@@ -1310,7 +1309,7 @@ function creditNames(creator) {
   // widen a byline the 発売 list has one line for; `creditText` above keeps the role where the
   // field put it, and the work page states it in full.
   const people = div.p.filter(x => x.n).map(x => authorLabel({ author: x.n }));
-  if (div.p.some(x => x.etc)) people.push(esc(andOthers()));
+  if (div.p.some(x => x.etc)) people.push(floorHtml(esc(andOthers())));
   return people.join(' / ');
 }
 

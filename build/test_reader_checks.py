@@ -77,6 +77,39 @@ def main(s):
             "one badly spelled name does not hold back everything else")
     s.check(not rc.passes_unattended(q, [f"name {i}" for i in range(rc.FEW + 1)]),
             "a store that spells them all badly is refused")
+    # THE CHECK ITSELF, over a stand-in for the interface that has lost some words.
+    g = "every credit role has an English gloss"
+
+    def lost(words, credits, series=(), releases=(), shown="x" + rc.FLOOR_TOKEN):
+        was = rc._role_vocabulary, rc._interface
+        rc._role_vocabulary = lambda ctx: ["著", "作画", "新職"]
+        rc._interface = lambda ctx: type("I", (), {"values": staticmethod(
+            lambda calls: [shown if r in words else "author" for _, r in calls])})
+        try:
+            return rc.inv_every_credit_role_has_an_english_gloss(
+                {"credits": credits, "series": series, "index": [], "works": [], "releases": releases})
+        finally:
+            rc._role_vocabulary, rc._interface = was
+    people = ([{"credit": f"p{n}", "works": [{"id": f"w{n}", "roles": ["著"]}]} for n in range(rc.FEW + 1)]
+              + [{"credit": "q", "works": [{"id": "w1", "roles": ["作画", "新職"]}, {"id": "w2", "roles": []}]}])
+    got = {w: lost(w, people) for w in ("新職", "著", "")}
+    s.eq([(len(x), rc.passes_unattended(g, x)) for x in got.values()], [(1, True), (rc.FEW + 1, False), (0, True)],
+         "a new job on one book is published as a marked guess; a common word lost from the table is not")
+    s.check("q on w1" in got["新職"][0], "and the credit is named")
+    drawn = [{"id": f"w{n}", "author": "[作画]山田花子"} for n in range(rc.FEW)]
+    s.eq([rc.passes_unattended(g, lost(("作画",), c, drawn)) for c in ([], people)], [True, False],
+         "the bylines stating it are counted with the credits")
+    feed = [{"id": f"r{n}", "work": "長い連載", "author": "[作画]山田花子"} for n in range(rc.FEW * 4)]
+    s.eq(lost(("作画",), [], releases=feed), ["作画 has no English gloss in kari/app.js, stated by releases 長い連載"],
+         "one book is one place, however many chapters it has")
+    s.eq([w for w, _f in rc._bylines({"index": [{"id": "C1", "c": "a"}], "works": [{"work_id": "W1", "creator": "b"}],
+                                      "series": [{"id": "w1", "author": "c"}, {"id": "w2", "author": ""}],
+                                      "releases": [{"work": "x", "author": "d"}]})],
+         ["index C1", "works W1", "series w1", "releases x"], "every list a byline is shown in is read")
+    s.eq([rc.passes_unattended(g, lost(("新職",), people, shown=x)) for x in ("新職", "新職" + rc.FLOOR_TOKEN)],
+         [False, False], "a job left in Japanese is refused at one, marked or not")
+    s.eq(lost("新職", people[:1]), ["新職 has no English gloss in kari/app.js"],
+         "a job no credit states yet is still reported")
     s.check(not rc.passes_unattended("every renderer is ruled", ["x is in neither list"]),
             "a fault in this repository's own code is refused, however few")
     unasked = [x for n, fn in rc.INVARIANTS if n in rc.OF_ROWS

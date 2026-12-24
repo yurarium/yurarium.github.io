@@ -2199,7 +2199,7 @@ function linkedCredits(r, shown) {
     const chip = creditChip(span, rec);
     if (composing) {
       const role = bylineRole(roleOf.get(nm));
-      pieces.push(role ? `${chip} (${esc(role)})` : chip);
+      pieces.push(role ? `${chip} (${floorHtml(esc(role))})` : chip);
     } else {
       out += between + chip;
     }
@@ -2219,7 +2219,7 @@ function linkedCredits(r, shown) {
     if (!composing) return out + tail;
     // `ほか` SURVIVES THE COMPOSITION, because it is the field saying the people it names are some
     // of them, which is a fact about the book rather than notation around a name.
-    if (parts === all && div.p.some(x => x.etc)) pieces.push(esc(andOthers()));
+    if (parts === all && div.p.some(x => x.etc)) pieces.push(floorHtml(esc(andOthers())));
     return pieces.join(creditJoiner(div));
   }
   // A SHORTENED WALK THAT FAILED HAS NOTHING TO OFFER, and `authorLabel` is the wrong answer for
@@ -2253,7 +2253,7 @@ function recWorkRows(ids, rolesById, asById) {
     // there, so this row draws what it was given: a field read in one place and rendered in
     // another is the shape `adapters/lint/entrypoints.py` refuses.
     const said = (rolesById && rolesById[w.id])
-      ? `<span class="wf-sub">${esc(rolesById[w.id])}</span>` : '';
+      ? `<span class="wf-sub">${floorHtml(esc(rolesById[w.id]))}</span>` : '';
     // ALREADY RENDERED, for the reason the roles are: the caller hands over what authorLabel made
     // of it, so the spelling follows the reader's language, style and furigana like every other
     // name instead of arriving as raw Japanese under an English heading.

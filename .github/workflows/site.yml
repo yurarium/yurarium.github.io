@@ -198,7 +198,8 @@ jobs:
       #
       # A FEW BAD ROWS ARE PUBLISHED AND SAID SO. One byline refused every build for two days in
       # December, and one count over its ceiling by one refused two in November. A collapse, or a
-      # fault in the interface's own code, is refused as before. See `passes_unattended`.
+      # fault in the interface's own code, is refused as before, except a word lost from the role
+      # table that few credits state. See `passes_unattended`.
       - name: What a reader is shown
         id: shown
         timeout-minutes: 8

@@ -124,6 +124,29 @@ def main(s):
     # AND A TITLE THAT DIFFERS IS STILL STACKED, or the rule above is just suppression.
     s.check("雨夜の月" in got[1]["text"] and "moon" in got[1]["text"],
             "a title whose two languages differ still shows both")
+    # A JOB NOBODY HAS TRANSLATED CARRIES THE SAME MARK THERE AS A NAME DOES, and not a bare `[?]`.
+    html = interface.render([("recWorkRows", ["w1"], {"w1": "<b>Shokunin[?]"}, {})], names=names,
+                            prefs={"LANG": "en", "SERIES": series})[0]["html"]
+    s.check('class="unc floor"' in html and "&lt;b&gt;Shokunin<sup" in html,
+            "a guessed job on a credit page is marked as a guess")
+    # AND ON A BYLINE, and where the word for the people not named is the one the table has lost.
+    import tempfile
+    field = "雨夜花子(校閲者)/月野太郎(漫画)ほか"
+    parts = {"credit_parts": {field: {"p": [{"n": "雨夜花子", "r": "新職"}, {"n": "月野太郎", "r": "漫画"}, {"etc": 1}],
+                                      "j": " / "}}}
+    people = {"雨夜花子": {"en": "Amayo Hanako", "basis": "official-jp", "id": "c00001"}}
+    js = (pathlib.Path(__file__).resolve().parents[1] / "kari" / "app.js").read_text(encoding="utf-8")
+    lost, n = re.subn(r"'ほか': '[^']*',?", "", js, count=1)
+    s.eq(n, 1, "the table has a word for ほか to lose")
+    with tempfile.TemporaryDirectory() as d:
+        app = pathlib.Path(d) / "app.js"
+        app.write_text(lost, encoding="utf-8")
+        drawn = [x["html"] for x in interface.render(
+            [("creditLine", {"author": field}), ("creditNames", field), ("credit", field)],
+            names=dict(names, authors=people, **parts), prefs={"LANG": "en"}, app_js=str(app))]
+    s.eq([len(re.findall(r"(?<!>)\[\?\]", x)) for x in drawn], [0, 0, 0], "every guess in a byline is marked")
+    s.check(all("<sup" in x for x in drawn) and "wplink credit" in drawn[0],
+            "and there were guesses in each to mark, the first a byline that links its people")
     volume_names(s)
     quotes(s)
 
