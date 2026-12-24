@@ -169,8 +169,8 @@ def _one_language(s, app):
             ("the work page heading",
              "${bilingual(() => workLabel(r))}", "${workLabel(r)}"),
             ("the credit page heading",
-             "${bilingual(() => authorLabel({ author: fact.credit }))}",
-             "${authorLabel({ author: fact.credit })}"),
+             "${bilingual(() => authorLabel({ author: fact.credit, name: true }))}",
+             "${authorLabel({ author: fact.credit, name: true })}"),
             ("the works list on a credit or publisher page",
              "bilingual(() => workLabel(w))}</a>", "workLabel(w)}</a>"),
             # The tail of this line moved when an anthology's Author row learned to say `Various`

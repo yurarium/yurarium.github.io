@@ -82,7 +82,7 @@ def main(s):
 
     def lost(words, credits, series=(), releases=(), shown="x" + rc.FLOOR_TOKEN):
         was = rc._role_vocabulary, rc._interface
-        rc._role_vocabulary = lambda ctx: ["著", "作画", "新職"]
+        rc._role_vocabulary = lambda ctx: ["著", "作画", "新職", rc.AND_OTHERS]
         rc._interface = lambda ctx: type("I", (), {"values": staticmethod(
             lambda calls: [shown if r in words else "author" for _, r in calls])})
         try:
@@ -102,6 +102,14 @@ def main(s):
     feed = [{"id": f"r{n}", "work": "長い連載", "author": "[作画]山田花子"} for n in range(rc.FEW * 4)]
     s.eq(lost(("作画",), [], releases=feed), ["作画 has no English gloss in kari/app.js, stated by releases 長い連載"],
          "one book is one place, however many chapters it has")
+    s.eq(lost((rc.AND_OTHERS,), [], [{"id": "w1", "author": "山田花子 他"}, {"id": "w2", "author": "山田花子"}]),
+         ["ほか has no English gloss in kari/app.js, stated by series w1"],
+         "the words for people not named are asked for too, however the field writes them")
+    s.eq(lost(("作画",), [], [{"id": "w1", "author": "[作画]山田花子 他"}]),
+         ["作画 has no English gloss in kari/app.js, stated by series w1"],
+         "and a job beside those words is still counted")
+    s.check(rc.AND_OTHERS in rc._role_vocabulary({k: [] for k in ("index", "works", "series", "releases", "credits")}),
+            "and they are in the vocabulary, though no field states them as a role")
     s.eq([w for w, _f in rc._bylines({"index": [{"id": "C1", "c": "a"}], "works": [{"work_id": "W1", "creator": "b"}],
                                       "series": [{"id": "w1", "author": "c"}, {"id": "w2", "author": ""}],
                                       "releases": [{"work": "x", "author": "d"}]})],

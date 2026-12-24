@@ -145,6 +145,21 @@ def main(s):
             [("creditLine", {"author": field}), ("creditNames", field), ("credit", field)],
             names=dict(names, authors=people, **parts), prefs={"LANG": "en"}, app_js=str(app))]
     s.eq([len(re.findall(r"(?<!>)\[\?\]", x)) for x in drawn], [0, 0, 0], "every guess in a byline is marked")
+    one = dict(names, authors=people, credit_parts={"雨夜花子": {"p": [{"n": "雨夜花子", "r": "漫画"}], "j": ", "}})
+    s.eq([re.sub("<[^>]*>", "", x["html"]) for x in interface.render(
+              [("creditLine", {"author": "雨夜花子"}), ("creditNames", "雨夜花子")], names=one, prefs={"LANG": "en"})],
+         ["Amayo Hanako (manga)", "Amayo Hanako"], "a byline of one person says the job once, and a list of people never")
+    two = dict(one, credit_parts={"雨夜花子&月野太郎": {"p": [{"n": "雨夜花子"}, {"n": "月野太郎", "r": "漫画"}], "j": ", "}})
+    s.check("(manga)" in interface.render([("authorLabel", {"author": "雨夜花子&月野太郎", "name": True})], names=two,
+                                          prefs={"LANG": "en"})[0]["html"], "a credit holding two people is composed")
+    unread = interface.render([("creditNames", "雨夜花子")], names=dict(one, authors={}, phrases={"雨夜花子": "Amayo Hanako"}),
+                              prefs={"LANG": "en"})[0]["html"]
+    s.check("(manga)" not in unread and "unc floor" in unread,
+            "nor where nothing is on record for the name, which is marked as a guess")
+    # EVERY PLACE THAT DRAWS A CREDIT'S OWN NAME ASKS FOR THE NAME. The tab title and the note of another
+    # spelling are drawn by a function that paints a page, which nothing here can call.
+    asked = re.findall(r"authorLabel\(\{ author: (?:fact\.credit|w\.as)([^}]*)\}", js)
+    s.eq((len(asked), set(asked)), (5, {", name: true "}), "a credit page never states a job as part of the name")
     s.check(all("<sup" in x for x in drawn) and "wplink credit" in drawn[0],
             "and there were guesses in each to mark, the first a byline that links its people")
     volume_names(s)

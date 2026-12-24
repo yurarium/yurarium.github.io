@@ -883,7 +883,13 @@ function authorLabel(r) {
   // below would hand it to the phrase map before anything else got a look. That is what kept
   // 入間人間's line reading "Iruma Ningen" while the name itself was right, and what stopped the
   // name-order choice reaching a line at all.
-  if (LANG === 'en') {
+  //
+  // NOT THE JOB OF ONE PERSON WHERE THE CALLER WANTS A NAME (`name`). Whoever draws the byline states
+  // it beside the name, and that person's own page beside each work. A credit holding two people is
+  // still composed.
+  const held = r.name ? creditDiv((r.author || '').trim()) : null;
+  const nameOnly = held && held.p.filter(x => x.n).length === 1;
+  if (LANG === 'en' && !nameOnly) {
     const composedEarly = composedCredit((r.author || '').trim());
     if (composedEarly !== null) return floorHtml(esc(composedEarly));
     /* AND WHERE ONE NAME IN THE LINE IS UNKNOWN, THE REST STILL RENDER. The composition above is
@@ -935,6 +941,8 @@ function authorLabel(r) {
     // map added nothing, so a rendering somebody recorded is never overwritten by a fold.
     const raw0 = (r.author || '').trim();
     if (LANG !== 'en') return esc(phraseOf(raw0));
+    // ONE PERSON'S NAME IS SPELLED AND MARKED. The phrase map holds the same spelling with no mark.
+    if (nameOnly) return floorHtml(esc(enFallback(raw0)));
     // ONE FALLBACK FOR A CREDIT FIELD AND NOT TWO. This called `enFallback`, which spells every
     // Japanese run the same way, so `ぐう(作画)水無瀬(原作)` came back with 作画 spelled `Sakuga`
     // beside the names it labels, while `creditText` on the same string glossed it. `creditText` is
@@ -963,7 +971,8 @@ function authorLabel(r) {
     // with the names: `[著]中村明日美子` came back `[Cho]Nakamura Asumiko` and `カボちゃ(著)` came
     // back `Kabocha(Cho)`, which names a job in a language nobody outside Japan reads. The analyser
     // does not write phrases for credit fields any more (`pass4_analyser.credit_line_phrase`), and
-    // a field with a division reaches `composedCredit` above before it could get here.
+    // a field with a division reaches `composedCredit` above before it could get here, unless the
+    // caller asked for the one name in it.
     return enHtml(rec, 'byen', true);
   }
   // No 'both' branch any more. In 併記 this is called twice (once per line) so pairing the two
@@ -1483,7 +1492,7 @@ function creditNames(creator) {
   // THE PEOPLE AND NOT THEIR JOBS. This tab has never shown a role and showing one here would
   // widen a byline the 発売 list has one line for; `creditText` above keeps the role where the
   // field put it, and the work page states it in full.
-  const people = div.p.filter(x => x.n).map(x => authorLabel({ author: x.n }));
+  const people = div.p.filter(x => x.n).map(x => authorLabel({ author: x.n, name: true }));
   if (div.p.some(x => x.etc)) people.push(floorHtml(esc(andOthers())));
   return people.join(' / ');
 }
@@ -3709,7 +3718,7 @@ function liveRecId(doc, key, id) {
    a credit page's held-apart names do. */
 function creditChip(span, existing) {
   const rec = nameFor('authors', span, existing);
-  const inner = authorLabel({ author: span, author_en: rec });
+  const inner = authorLabel({ author: span, author_en: rec, name: true });
   const id = rec && rec.id;
   return id ? `<a class="wplink credit" href="${esc(BASE)}credit/${esc(id)}/">${inner}</a>` : inner;
 }
@@ -3899,7 +3908,7 @@ function renderCreditPage(doc) {
   const id = liveRecId(doc, 'credits', PAGE_REC.id);
   const fact = doc && doc.credits && doc.credits[id];
   if (!box) return;
-  PAGE_TITLE = fact ? lang => inLang(lang, () => authorLabel({ author: fact.credit })) : null;
+  PAGE_TITLE = fact ? lang => inLang(lang, () => authorLabel({ author: fact.credit, name: true })) : null;
   syncTitle();
   setNavHidden(true);
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
@@ -3969,10 +3978,10 @@ function renderCreditPage(doc) {
      both, since the note carries a name and a name follows the toggle. */
   const asById = {};
   const cmpLang = LANG === 'both' ? 'ja' : LANG;
-  const headLabel = inLang(cmpLang, () => authorLabel({ author: fact.credit }));
+  const headLabel = inLang(cmpLang, () => authorLabel({ author: fact.credit, name: true }));
   (fact.works || []).forEach(w => {
-    const shown = w.as ? inLang(cmpLang, () => authorLabel({ author: w.as })) : '';
-    if (shown && shown !== headLabel) asById[w.id] = bilingual(() => authorLabel({ author: w.as }));
+    const shown = w.as ? inLang(cmpLang, () => authorLabel({ author: w.as, name: true })) : '';
+    if (shown && shown !== headLabel) asById[w.id] = bilingual(() => authorLabel({ author: w.as, name: true }));
   });
   const rows = recWorkRows((fact.works || []).map(w => w.id), rolesById, asById);
   /* THE HOUSES BEHIND THE WORKS, which is the small graph the plan describes: a work names its
@@ -4021,7 +4030,7 @@ function renderCreditPage(doc) {
   box.innerHTML = `<p class="wp-back"><a href="${BASE}?tab=ser" id="wp-back">${
       esc(T('← 作品一覧', '← All works'))}</a></p>
     <header class="wp-head">
-      <h2 class="wp-title">${bilingual(() => authorLabel({ author: fact.credit }))}</h2>
+      <h2 class="wp-title">${bilingual(() => authorLabel({ author: fact.credit, name: true }))}</h2>
     </header>
     <dl class="wp-facts">${facts.join('')}</dl>
     ${divided ? `<p class="wp-basis">${esc(T(

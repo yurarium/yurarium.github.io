@@ -2111,7 +2111,7 @@ function liveRecId(doc, key, id) {
    a credit page's held-apart names do. */
 function creditChip(span, existing) {
   const rec = nameFor('authors', span, existing);
-  const inner = authorLabel({ author: span, author_en: rec });
+  const inner = authorLabel({ author: span, author_en: rec, name: true });
   const id = rec && rec.id;
   return id ? `<a class="wplink credit" href="${esc(BASE)}credit/${esc(id)}/">${inner}</a>` : inner;
 }
@@ -2301,7 +2301,7 @@ function renderCreditPage(doc) {
   const id = liveRecId(doc, 'credits', PAGE_REC.id);
   const fact = doc && doc.credits && doc.credits[id];
   if (!box) return;
-  PAGE_TITLE = fact ? lang => inLang(lang, () => authorLabel({ author: fact.credit })) : null;
+  PAGE_TITLE = fact ? lang => inLang(lang, () => authorLabel({ author: fact.credit, name: true })) : null;
   syncTitle();
   setNavHidden(true);
   ['ser', 'feed', 'rel', 'cat'].forEach(x => { const s = el('tab-' + x); if (s) s.hidden = true; });
@@ -2371,10 +2371,10 @@ function renderCreditPage(doc) {
      both, since the note carries a name and a name follows the toggle. */
   const asById = {};
   const cmpLang = LANG === 'both' ? 'ja' : LANG;
-  const headLabel = inLang(cmpLang, () => authorLabel({ author: fact.credit }));
+  const headLabel = inLang(cmpLang, () => authorLabel({ author: fact.credit, name: true }));
   (fact.works || []).forEach(w => {
-    const shown = w.as ? inLang(cmpLang, () => authorLabel({ author: w.as })) : '';
-    if (shown && shown !== headLabel) asById[w.id] = bilingual(() => authorLabel({ author: w.as }));
+    const shown = w.as ? inLang(cmpLang, () => authorLabel({ author: w.as, name: true })) : '';
+    if (shown && shown !== headLabel) asById[w.id] = bilingual(() => authorLabel({ author: w.as, name: true }));
   });
   const rows = recWorkRows((fact.works || []).map(w => w.id), rolesById, asById);
   /* THE HOUSES BEHIND THE WORKS, which is the small graph the plan describes: a work names its
@@ -2423,7 +2423,7 @@ function renderCreditPage(doc) {
   box.innerHTML = `<p class="wp-back"><a href="${BASE}?tab=ser" id="wp-back">${
       esc(T('← 作品一覧', '← All works'))}</a></p>
     <header class="wp-head">
-      <h2 class="wp-title">${bilingual(() => authorLabel({ author: fact.credit }))}</h2>
+      <h2 class="wp-title">${bilingual(() => authorLabel({ author: fact.credit, name: true }))}</h2>
     </header>
     <dl class="wp-facts">${facts.join('')}</dl>
     ${divided ? `<p class="wp-basis">${esc(T(

@@ -318,8 +318,14 @@ def _bylines(ctx):
     return [(f"{of} {at}", field) for of, at, field in out]
 
 
+#: What `andOthers` in kari/src/10-names.js asks the role table for, where a byline ends by saying
+#: there are more people than it names. No field states it as anybody's role.
+AND_OTHERS = "ほか"
+
+
 def _role_vocabulary(ctx):
-    """Every role string a credit field can state, from the splitter and from the corpus.
+    """Every role string a credit field can state, from the splitter and from the corpus, and
+    `AND_OTHERS`.
 
     BOTH, BECAUSE NEITHER IS THE WHOLE ANSWER. `inputs.ROLES` is what the splitter will recognise
     and so is what it can hand the interface tomorrow; the corpus is what it hands it today, and it
@@ -331,7 +337,7 @@ def _role_vocabulary(ctx):
     stated = set(creditline.roles_stated([f for _where, f in _bylines(ctx)]))
     stated |= {r for e in ctx["credits"]
                for w in (e.get("works") or []) for r in (w.get("roles") or [])}
-    return sorted(stated | set(inputs.ROLES) | set(inputs.BRACKET_ROLES))
+    return sorted(stated | set(inputs.ROLES) | set(inputs.BRACKET_ROLES) | {AND_OTHERS})
 
 
 def _interface(ctx):
@@ -745,7 +751,8 @@ def inv_every_credit_role_has_an_english_gloss(ctx):
     from names import creditline
     met = [(f"{e.get('credit')} on {w.get('id')}", w.get("roles") or [])
            for e in ctx["credits"] for w in e.get("works") or []]
-    met += [(where, creditline.roles_stated([f])) for where, f in _bylines(ctx) if any(r in f for r in bare)]
+    met += [(where, {AND_OTHERS if p.get("etc") else p.get("r") for p in creditline.divide(f)})
+            for where, f in _bylines(ctx) if AND_OTHERS in bare or any(r in f for r in bare)]
     raw = [r for r, out in zip(roles, shown) if interface.KANA_KANJI.search(out)]
     return [f"{r} could not be spelled, and is shown in Japanese" for r in raw] + [
         x for r in bare for x in ([f"{r} has no English gloss in kari/app.js, stated by {where}"
@@ -1022,9 +1029,7 @@ def _notation_left(ctx):
     sys.path.insert(0, str(ADAPTERS))
     import interface
     roles = [r for r in _role_vocabulary(ctx) if interface.KANA_KANJI.search(r)]
-    # `ほか` closes a credit that names some of its contributors; the interface says "and others".
-    # Neither is a name, and a reader in English has no way to read either as one.
-    words = set(roles) | {"ほか"}
+    words = set(roles)
     if roles:
         # `roleWord` ANSWERS WITH TEXT AND NOT WITH MARKUP, which is why the token is what is
         # read here. The gloss goes into a credit line that is escaped and marked later, so at this
@@ -1338,7 +1343,11 @@ RECORDED = {
     # the last time it should be raised without the question above being answered. Six rises, no new
     # name, two nights of readers served stale files by a number that cannot fall for the reason it
     # names.
-    "renderings resting on a mechanical romanisation": 225,
+    #
+    # 243 TO 387 ON 2026-12-24, NAMES THAT WERE GUESSES ALL ALONG. A name with a job attached was
+    # composed as a credit line, which drops the mark, and a job from one work was attached to the
+    # name everywhere. 大沢やよい, whose reading only Wikidata gives, is one.
+    "renderings resting on a mechanical romanisation": 387,
     # 44 RENDERINGS BECAME 5 TITLES ON 2026-11-06, when the count changed from places shown to
     # distinct titles: 2×2＝SHINOBUDEN+, IDOL×IDOL STORY！, maimaimaimai mind！, Rouge　caprice and
     # YuRe：Log, each the work's own published form.
