@@ -1,5 +1,5 @@
 {
- "count": 2781,
+ "count": 2794,
  "works": [
   {
    "work_id": "C256130",
@@ -30653,6 +30653,65 @@
    "explicit_content": false
   },
   {
+   "work_id": "C432121",
+   "title": {
+    "ja": "百合 + カノジョ : こっそりキスして",
+    "yomi": "ユリ + カノジョ : コッソリ キスシテ"
+   },
+   "creator": "Be編集部",
+   "publisher": "ふゅーじょんぷろだくと",
+   "imprint": "Be comics",
+   "volume_count": 1,
+   "grouping": "series-link",
+   "sources": [
+    "madb"
+   ],
+   "records": [
+    {
+     "source": "madb",
+     "retrieved": "2026-11-01",
+     "url": "https://mediaarts-db.artmuseums.go.jp/id/C432121"
+    }
+   ],
+   "volumes": [
+    {
+     "madb_id": "M806577",
+     "isbn": "9784865895193",
+     "published": "2018-12",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2018-12",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "Be comics",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "madb",
+    "url": "https://mediaarts-db.artmuseums.go.jp/id/C432121",
+    "retrieved": "2026-11-01",
+    "note": "Admitted under DEFINITIONS §2 on a licensed retailer's yuri shelf and identified by ISBN. A shop's genre shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-11-01",
+     "shop_url": "https://bookwalker.jp/de2da6e116-1908-40c9-a18a-4a2c10ea829d/",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/"
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "C432165",
    "title": {
     "ja": "仕事の後は恋しよう",
@@ -47199,6 +47258,66 @@
    "explicit_content": false
   },
   {
+   "work_id": "bw-0720d8a1-1dbd-4703-9382-0b7e1de85513",
+   "title": {
+    "ja": "名前のない天使"
+   },
+   "creator": "ｎｕｉ",
+   "publisher": "クロスフォリオ出版",
+   "imprint": "ガレットワークス",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/de0720d8a1-1dbd-4703-9382-0b7e1de85513/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/de0720d8a1-1dbd-4703-9382-0b7e1de85513/"
+    }
+   ],
+   "volumes": [
+    {
+     "delivered": "2026-12-11",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-11",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "クロスフォリオ出版",
+    "venue_type": "digital-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "no-print-edition"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/de0720d8a1-1dbd-4703-9382-0b7e1de85513/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=24",
+     "page": 24
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "bw-078a6717-1328-499b-bc9b-1dc483d6085c",
    "title": {
     "ja": "幼馴染を選ばない奴は〇〇だ！"
@@ -51441,6 +51560,190 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=13",
      "page": 13
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-118485",
+   "title": {
+    "ja": "まどろみバーメイド"
+   },
+   "creator": "早川パオ",
+   "publisher": "芳文社",
+   "imprint": "芳文社コミックス",
+   "volume_count": 20,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/118485/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/series/118485/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "published": "2017-07-29",
+     "delivered": "2017-07-14",
+     "openbd": "absent",
+     "number_n": 1
+    },
+    {
+     "number": "2",
+     "published": "2017-12-30",
+     "delivered": "2017-12-15",
+     "openbd": "absent",
+     "number_n": 2
+    },
+    {
+     "number": "3",
+     "published": "2018-07-28",
+     "delivered": "2018-07-13",
+     "openbd": "absent",
+     "number_n": 3
+    },
+    {
+     "number": "4",
+     "delivered": "2018-12-14",
+     "openbd": "absent",
+     "number_n": 4
+    },
+    {
+     "number": "5",
+     "published": "2019-06-28",
+     "delivered": "2019-06-13",
+     "openbd": "absent",
+     "number_n": 5
+    },
+    {
+     "number": "6",
+     "published": "2019-12-31",
+     "delivered": "2019-12-16",
+     "openbd": "absent",
+     "number_n": 6
+    },
+    {
+     "number": "7",
+     "published": "2020-07-01",
+     "delivered": "2020-06-16",
+     "openbd": "absent",
+     "number_n": 7
+    },
+    {
+     "number": "8",
+     "published": "2020-12-31",
+     "delivered": "2020-12-16",
+     "openbd": "absent",
+     "number_n": 8
+    },
+    {
+     "number": "9",
+     "published": "2021-07-01",
+     "delivered": "2021-06-16",
+     "openbd": "absent",
+     "number_n": 9
+    },
+    {
+     "number": "10",
+     "published": "2021-12-31",
+     "delivered": "2021-12-16",
+     "openbd": "absent",
+     "number_n": 10
+    },
+    {
+     "number": "11",
+     "published": "2022-07-01",
+     "delivered": "2022-06-16",
+     "openbd": "absent",
+     "number_n": 11
+    },
+    {
+     "number": "12",
+     "published": "2022-12-30",
+     "delivered": "2022-12-15",
+     "openbd": "absent",
+     "number_n": 12
+    },
+    {
+     "number": "13",
+     "delivered": "2023-06-15",
+     "openbd": "absent",
+     "number_n": 13
+    },
+    {
+     "number": "14",
+     "delivered": "2023-12-14",
+     "openbd": "absent",
+     "number_n": 14
+    },
+    {
+     "number": "15",
+     "delivered": "2024-06-14",
+     "openbd": "absent",
+     "number_n": 15
+    },
+    {
+     "number": "16",
+     "delivered": "2024-12-16",
+     "openbd": "absent",
+     "number_n": 16
+    },
+    {
+     "number": "17",
+     "delivered": "2025-06-13",
+     "openbd": "absent",
+     "number_n": 17
+    },
+    {
+     "number": "18",
+     "delivered": "2025-12-12",
+     "openbd": "absent",
+     "number_n": 18
+    },
+    {
+     "number": "19",
+     "delivered": "2026-06-12",
+     "openbd": "absent",
+     "number_n": 19
+    },
+    {
+     "number": "20",
+     "delivered": "2026-12-14",
+     "openbd": "absent",
+     "number_n": 20
+    }
+   ],
+   "first_publication": {
+    "date": "2017-07-29",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "芳文社",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/118485/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=30",
+     "page": 30
     }
    ],
    "explicit_content": false
@@ -59723,6 +60026,67 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=10",
      "page": 10
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-1711e47a-6260-4614-93bf-67b10bd73633",
+   "title": {
+    "ja": "チルするふたり【連載版】"
+   },
+   "creator": "tsuke / ｒａｃｃｏ",
+   "publisher": "ユーリカ",
+   "imprint": "ユーリカ",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/de1711e47a-6260-4614-93bf-67b10bd73633/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/de1711e47a-6260-4614-93bf-67b10bd73633/"
+    }
+   ],
+   "volumes": [
+    {
+     "designation": "チルするふたり 第1話",
+     "delivered": "2026-12-14",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-14",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "ユーリカ",
+    "venue_type": "digital-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "no-print-edition"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/de1711e47a-6260-4614-93bf-67b10bd73633/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=21",
+     "page": 21
     }
    ],
    "explicit_content": false
@@ -88821,6 +89185,73 @@
    "explicit_content": false
   },
   {
+   "work_id": "bw-385503",
+   "title": {
+    "ja": "ゆゆのゆ！"
+   },
+   "creator": "ヒナユキウサ",
+   "publisher": "KADOKAWA",
+   "imprint": "電撃コミックスNEXT",
+   "volume_count": 2,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/385503/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/series/385503/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "published": "2022-11-26",
+     "delivered": "2022-11-25",
+     "openbd": "absent",
+     "number_n": 1
+    },
+    {
+     "number": "2",
+     "published": "2023-11-27",
+     "delivered": "2023-11-27",
+     "openbd": "absent",
+     "number_n": 2
+    }
+   ],
+   "first_publication": {
+    "date": "2022-11-26",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "KADOKAWA",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/385503/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=33",
+     "page": 33
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "bw-385950",
    "title": {
     "ja": "白き乙女の人狼"
@@ -113383,6 +113814,85 @@
    "explicit_content": false
   },
   {
+   "work_id": "bw-531757",
+   "title": {
+    "ja": "春夏秋冬"
+   },
+   "creator": "蒼樹めい",
+   "publisher": "ナンバーナイン",
+   "imprint": "百合コレ",
+   "volume_count": 4,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/531757/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-08-05",
+     "url": "https://bookwalker.jp/series/531757/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "delivered": "2025-06-25",
+     "openbd": "absent",
+     "number_n": 1
+    },
+    {
+     "number": "2",
+     "delivered": "2025-10-10",
+     "openbd": "absent",
+     "number_n": 2
+    },
+    {
+     "number": "3",
+     "delivered": "2026-02-13",
+     "openbd": "absent",
+     "number_n": 3
+    },
+    {
+     "number": "3.5",
+     "delivered": "2026-08-28",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2025-06-25",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "ナンバーナイン",
+    "venue_type": "imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "no-print-date-stated"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/531757/",
+    "retrieved": "2026-08-05",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-08-05",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=17",
+     "page": 17
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "bw-531759",
    "title": {
     "ja": "創作百合再録集"
@@ -125332,6 +125842,128 @@
    "explicit_content": false
   },
   {
+   "work_id": "bw-636486",
+   "title": {
+    "ja": "だめユニ！～だめだめなユニコーン娘を召喚してしまいました～"
+   },
+   "creator": "まるぜん",
+   "publisher": "芳文社",
+   "imprint": "まんがタイムKRコミックス",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/636486/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/series/636486/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "published": "2026-12-26",
+     "delivered": "2026-12-11",
+     "openbd": "absent",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-26",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "芳文社",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/636486/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=21",
+     "page": 21
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-639193",
+   "title": {
+    "ja": "マジック・パニック！"
+   },
+   "creator": "つさやま",
+   "publisher": "芳文社",
+   "imprint": "まんがタイムKRコミックス",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/639193/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/series/639193/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "delivered": "2026-12-23",
+     "openbd": "absent",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-23",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "芳文社",
+    "venue_type": "imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "no-print-date-stated"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/639193/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=30",
+     "page": 30
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "bw-63958",
    "title": {
     "ja": "はるかなレシーブ"
@@ -125466,6 +126098,68 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=26",
      "page": 26
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-640268",
+   "title": {
+    "ja": "キコ先生のあるむな異世界観光旅行～仕事を休んで成長した生徒に会いに行きます～"
+   },
+   "creator": "勇魚とり",
+   "publisher": "白泉社",
+   "imprint": "花とゆめ＋",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/series/640268/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/series/640268/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "delivered": "2026-12-18",
+     "openbd": "absent",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-18",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "白泉社",
+    "venue_type": "imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "print-edition-unknown"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/series/640268/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=10",
+     "page": 10
     }
    ],
    "explicit_content": false
@@ -128667,6 +129361,66 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=4",
      "page": 4
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-6c7e5983-550b-424e-9035-2a46aefb897b",
+   "title": {
+    "ja": "ツナガール!!"
+   },
+   "creator": "町田とし子",
+   "publisher": "日本文芸社",
+   "imprint": "ニチブンコミックス",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/de6c7e5983-550b-424e-9035-2a46aefb897b/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/de6c7e5983-550b-424e-9035-2a46aefb897b/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "published": "2027-01-10",
+     "delivered": "2026-12-25",
+     "openbd": "absent",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2027-01-10",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "日本文芸社",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/de6c7e5983-550b-424e-9035-2a46aefb897b/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=22",
+     "page": 22
     }
    ],
    "explicit_content": false
@@ -132545,6 +133299,66 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=25",
      "page": 25
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-7b958408-f749-4312-af3c-4789e38149c1",
+   "title": {
+    "ja": "わたしたち、付き合いませんか？"
+   },
+   "creator": "まお・あんどろめだ",
+   "publisher": "ナンバーナイン",
+   "imprint": "百合コレ",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/de7b958408-f749-4312-af3c-4789e38149c1/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/de7b958408-f749-4312-af3c-4789e38149c1/"
+    }
+   ],
+   "volumes": [
+    {
+     "delivered": "2026-11-13",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2026-11-13",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "ナンバーナイン",
+    "venue_type": "imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "no-print-date-stated"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/de7b958408-f749-4312-af3c-4789e38149c1/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=36",
+     "page": 36
     }
    ],
    "explicit_content": false
@@ -168058,6 +168872,66 @@
    "explicit_content": false
   },
   {
+   "work_id": "bw-f931d9f6-f04b-447f-a522-a6af8af549bd",
+   "title": {
+    "ja": "TVアニメ きみが死ぬまで恋をしたい 公式設定資料集"
+   },
+   "creator": "百合姫編集部",
+   "publisher": "一迅社",
+   "imprint": "一迅社",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/def931d9f6-f04b-447f-a522-a6af8af549bd/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/def931d9f6-f04b-447f-a522-a6af8af549bd/"
+    }
+   ],
+   "volumes": [
+    {
+     "delivered": "2026-12-25",
+     "openbd": "absent"
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-25",
+    "date_source": "bookwalker",
+    "date_basis": "shop-delivery-date",
+    "venue": "一迅社",
+    "venue_type": "imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "The day the shop began delivering this file, which is the earliest 配信開始日 across the volumes it holds. The shop states no print edition and no ISBN for this work, so no paper record is reachable and no catalogue can be asked. This dates the delivery and claims nothing about an earlier edition, which for a self-published work may never have had a recorded date at all. The shop says nothing about this file's edition. Whether a better date exists is unknown, so this row counts toward neither the settled population nor a backlog.",
+    "date_event": "shop-delivery",
+    "date_followup": "unclassified",
+    "date_silence": "print-edition-unknown"
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/def931d9f6-f04b-447f-a522-a6af8af549bd/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=22",
+     "page": 22
+    }
+   ],
+   "explicit_content": false
+  },
+  {
    "work_id": "bw-f942d08b-74d1-41f0-9afe-521caf2e695a",
    "title": {
     "ja": "そして彼女は頁をめくる"
@@ -169503,6 +170377,66 @@
      "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
      "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=26",
      "page": 26
+    }
+   ],
+   "explicit_content": false
+  },
+  {
+   "work_id": "bw-fcc45e95-a7d4-4ee8-84db-e33a5238f9b3",
+   "title": {
+    "ja": "紅葉と紅葉"
+   },
+   "creator": "帯屋ミドリ / ふらつ",
+   "publisher": "小学館",
+   "imprint": "マンガワンコミックス",
+   "volume_count": 1,
+   "grouping": null,
+   "shop_url": "https://bookwalker.jp/defcc45e95-a7d4-4ee8-84db-e33a5238f9b3/",
+   "sources": [
+    "bookwalker"
+   ],
+   "records": [
+    {
+     "source": "bookwalker",
+     "retrieved": "2026-12-25",
+     "url": "https://bookwalker.jp/defcc45e95-a7d4-4ee8-84db-e33a5238f9b3/"
+    }
+   ],
+   "volumes": [
+    {
+     "number": "1",
+     "published": "2026-12-16",
+     "delivered": "2026-12-11",
+     "openbd": "absent",
+     "number_n": 1
+    }
+   ],
+   "first_publication": {
+    "date": "2026-12-16",
+    "date_source": "madb",
+    "date_basis": "madb-tankobon",
+    "venue": "小学館",
+    "venue_type": "tankobon-imprint",
+    "country": null,
+    "country_basis": "japanese-edition-catalogued",
+    "country_note": "Every source consulted catalogues the Japanese edition. That places the EDITION in Japan and says nothing about where the work first appeared, so the scope test has not run. The route that closes it is a serialisation venue, which the bulk catalogues do not carry.",
+    "note": "First known 単行本. Magazine serialisation not attested by current sources."
+   },
+   "marketing_label": "none",
+   "marketing_label_basis": {
+    "source": "bookwalker",
+    "url": "https://bookwalker.jp/defcc45e95-a7d4-4ee8-84db-e33a5238f9b3/",
+    "retrieved": "2026-12-25",
+    "note": "Admitted on BOOK☆WALKER's yuri shelf. A shop's shelf is never publisher-side labelling (§4), so this axis stays `none`, which says nothing about content."
+   },
+   "admitted_by": [
+    {
+     "comparator": "bookwalker.jp",
+     "shelf": "tag 14 (百合)",
+     "retrieved": "2026-12-25",
+     "note": "A licensed retailer's yuri shelf is a comparator (DEFINITIONS §2). Presumptive and rebuttable, and never a marketing_label (§4).",
+     "url": "https://bookwalker.jp/tag/14/?qcat=2&order=title&page=32",
+     "page": 32
     }
    ],
    "explicit_content": false
