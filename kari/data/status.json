@@ -1,15 +1,11 @@
 {
- "generated": "2026-12-25T07:30:05+00:00",
+ "generated": "2026-12-25T17:18:56+00:00",
  "since_last": {
-  "at": "2026-12-24T23:05:22+00:00",
+  "at": "2026-12-25T07:30:05+00:00",
   "statistics": {
-   "works": 14,
-   "print_works": 13,
-   "print_only": 13,
-   "volumes": 36,
-   "with_identifier": 14,
-   "chapters": 31,
-   "delivery_dated": 7
+   "works": 4,
+   "with_identifier": 4,
+   "chapters": 13
   }
  },
  "means": {
@@ -32,21 +28,21 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-25",
-  "releases": 1262,
+  "at": "2026-12-26",
+  "releases": 1255,
   "works": 2794,
   "platforms": 19,
-  "series_rows": 3397,
-  "assembled": 3397,
+  "series_rows": 3401,
+  "assembled": 3401,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 894,
+   "discovery-candidate": 888,
    "known-work-match": 45,
-   "platform-genre": 323
+   "platform-genre": 322
   },
   "collapsed": {
-   "duplicate_chapters": 346,
-   "resolver": 191,
+   "duplicate_chapters": 345,
+   "resolver": 190,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -451,7 +447,7 @@
     "name": "titles with no translation of our own",
     "means": "titles whose only English is the publisher's or the licensor's, so a reader who moves those down EN_ORDER is shown a romanisation instead of an alternative. A rise means a translation stopped reaching the shipped file, which is coverage lost and never a tidy-up.",
     "budget": 0,
-    "value": 0,
+    "value": 1,
     "measure": "regression"
    },
    {
@@ -569,8 +565,8 @@
    {
     "name": "author readings no source states",
     "means": "author names a reader meets as a romanisation carrying the unverified mark, because the reading behind the romanisation is a morphological analyser's and nobody else's. A coverage deficit and not a fault count, and the number a naming round is against. It falls when a name is sourced or a reviewer weighs a reading, since those are the two bases `build.py` clears the mark for. A fall with no new citation behind it means the mark stopped rendering, which is the failure this counts to prevent.",
-    "budget": 676,
-    "value": 676,
+    "budget": 677,
+    "value": 677,
     "measure": "arrival"
    },
    {
@@ -667,8 +663,8 @@
    {
     "name": "titles read by a machine, unmarked",
     "means": "titles a reader is shown spelled from an analyser's reading with no mark on it. Created by the 2026-08-10 ruling that ordinary vocabulary in a title needs no mark; falls when a title gets a stated or researched reading. A rise means new works, or a widened rule letting through something the analyser was guessing at.",
-    "budget": 1253,
-    "value": 1253,
+    "budget": 1256,
+    "value": 1256,
     "measure": "arrival"
    },
    {
@@ -991,57 +987,27 @@
  "source_health": {
   "failing": [
    {
-    "source": "stale:stage-print:cmoa-volumes",
-    "stage": "freshness",
-    "consecutive": 151,
-    "failing_since": "2026-10-16",
-    "days": 70,
-    "last_ok": null,
-    "error": "1 file(s) past their age, e.g. data/queue/cmoa-volumes.yaml dated 2026-08-05",
-    "issue": true
-   },
-   {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 99,
+    "consecutive": 100,
     "failing_since": "2026-11-09",
-    "days": 46,
+    "days": 47,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
    },
    {
-    "source": "cmoa-shelf",
-    "stage": "stage-print",
-    "consecutive": 2,
-    "failing_since": "2026-12-25",
-    "days": 0,
-    "last_ok": "2026-12-18",
-    "error": "net.Refused: www.cmoa.jp refused https://www.cmoa.jp/search/result/?genre_id=0000037&sort=14&page=1: HTTP 503 after 5 attempt(s)",
-    "issue": false
-   },
-   {
-    "source": "cmoa-volumes",
-    "stage": "stage-print",
-    "consecutive": 2,
-    "failing_since": "2026-12-25",
-    "days": 0,
-    "last_ok": "2026-12-18",
-    "error": "HEALTH: the shop served none of the pages read again. The file's date stands.",
-    "issue": false
-   },
-   {
     "source": "stale:stage-print:madb-*",
     "stage": "freshness",
-    "consecutive": 1,
+    "consecutive": 2,
     "failing_since": "2026-12-25",
-    "days": 0,
+    "days": 1,
     "last_ok": "2026-12-25",
     "error": "1 file(s) past their age, e.g. data/source/madb/C432121.yaml dated 2026-11-01",
     "issue": false
    }
   ],
-  "healthy": 187,
+  "healthy": 190,
   "threshold": 3
  },
  "standing": {
@@ -1055,7 +1021,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 145,
+   "age_days": 146,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1069,7 +1035,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 139,
+   "age_days": 140,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1083,7 +1049,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 6,
+   "age_days": 7,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1097,7 +1063,7 @@
    "works": 993,
    "rows": 2615,
    "retrieved": "2026-12-19",
-   "age_days": 6,
+   "age_days": 7,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1111,7 +1077,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-19",
-   "age_days": 6,
+   "age_days": 7,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1125,7 +1091,7 @@
    "works": 1814,
    "rows": 4368,
    "retrieved": "2026-12-25",
-   "age_days": 0,
+   "age_days": 1,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1138,7 +1104,7 @@
    "files": 2,
    "works": 130,
    "rows": 6391,
-   "retrieved": "2026-12-25",
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1152,7 +1118,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-25",
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1164,28 +1130,28 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1977,
-   "rows": 18375,
-   "retrieved": "2026-12-25",
+   "works": 1978,
+   "rows": 18377,
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17723,
-   "well_formed": 17723,
+   "checked_rows": 17725,
+   "well_formed": 17725,
    "malformed": 0,
    "drop": null
   },
   {
    "source": "kadokomi",
    "files": 5,
-   "works": 1053,
-   "rows": 8122,
-   "retrieved": "2026-12-25",
+   "works": 1059,
+   "rows": 8128,
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7407,
-   "well_formed": 7082,
+   "checked_rows": 7410,
+   "well_formed": 7085,
    "malformed": 325,
    "drop": null
   },
@@ -1194,7 +1160,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11638,
-   "retrieved": "2026-12-25",
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1208,7 +1174,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-25",
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1220,14 +1186,14 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 742,
-   "rows": 11356,
-   "retrieved": "2026-12-25",
+   "works": 743,
+   "rows": 11367,
+   "retrieved": "2026-12-26",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11299,
-   "well_formed": 11296,
+   "checked_rows": 11310,
+   "well_formed": 11307,
    "malformed": 3,
    "drop": null
   }
@@ -1256,7 +1222,7 @@
   {
    "kind": "candidate",
    "key": "shelf_rows",
-   "count": 4698,
+   "count": 4700,
    "what": "Decide which captured retailer shelf rows this database admits"
   },
   {
@@ -1296,7 +1262,7 @@
     "kana names with no stated division": 277,
     "kana titles with no stated division": 57,
     "claims whose evidence their basis does not admit": 102,
-    "author readings no source states": 676,
+    "author readings no source states": 677,
     "credits the corpus files as a venue": 16,
     "interpunct credits nobody has ruled on": 0,
     "credits carrying their own cataloguing": 38,
@@ -1310,7 +1276,7 @@
     "ruby asserting a reading per character": 215,
     "implausible ruby spans": 0,
     "readings an analyser no longer installed produced": 181,
-    "titles read by a machine, unmarked": 1253,
+    "titles read by a machine, unmarked": 1256,
     "uncertain readings": 69,
     "data reaching the site around the store": 0,
     "titles showing a romanisation nobody has ruled on": 0,
@@ -1360,28 +1326,28 @@
   }
  ],
  "statistics": {
-  "works": 3397,
+  "works": 3401,
   "states": {
    "print": 1799,
-   "oneshot": 536,
+   "oneshot": 538,
    "completed": 515,
    "active": 280,
    "dormant": 149,
-   "slow": 70,
+   "slow": 72,
    "unknown": 47,
    "hiatus": 1
   },
   "english_basis": {
-   "translated": 2829,
-   "official-jp": 448,
+   "translated": 2832,
+   "official-jp": 449,
    "licensed": 93,
    "romaji": 27
   },
   "print_works": 2673,
   "print_only": 1799,
   "volumes": 6705,
-  "with_identifier": 3397,
-  "chapters": 32170,
+  "with_identifier": 3401,
+  "chapters": 32183,
   "delivery_dated": 1117
  }
 }
