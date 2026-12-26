@@ -1,8 +1,10 @@
 {
- "generated": "2026-12-26T06:55:43+00:00",
+ "generated": "2026-12-26T16:55:29+00:00",
  "since_last": {
-  "at": "2026-12-25T17:18:56+00:00",
-  "statistics": {}
+  "at": "2026-12-26T06:55:43+00:00",
+  "statistics": {
+   "chapters": 6
+  }
  },
  "means": {
   "duplicate_chapters": "Merged chapters that two sources described separately",
@@ -24,8 +26,8 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-26",
-  "releases": 1256,
+  "at": "2026-12-27",
+  "releases": 1247,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3401,
@@ -34,11 +36,11 @@
   "identification": {
    "discovery-candidate": 889,
    "known-work-match": 45,
-   "platform-genre": 322
+   "platform-genre": 313
   },
   "collapsed": {
    "duplicate_chapters": 345,
-   "resolver": 190,
+   "resolver": 187,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -604,7 +606,7 @@
     "name": "credit fields an identifier does not cover",
     "means": "name-shaped runs of a shipped credit field that no credit identifier accounts for, measured by deleting the registered spellings out of the field and reading what is left. A rise means a credit stopped reaching an identifier, and the count owes nothing to the splitter that assigns them, so it can say so.",
     "budget": 17,
-    "value": 18,
+    "value": 19,
     "measure": "arrival"
    },
    {
@@ -989,22 +991,22 @@
    {
     "source": "stale:stage-print:shop-volume-names",
     "stage": "freshness",
-    "consecutive": 101,
+    "consecutive": 102,
     "failing_since": "2026-11-09",
-    "days": 47,
+    "days": 48,
     "last_ok": null,
     "error": "1 file(s) past their age, e.g. data/source/comparators/shop-volume-names.yaml dated 2026-08-05",
     "issue": true
    },
    {
-    "source": "stale:stage-print:madb-*",
+    "source": "stale:stage-a:gigaviewer-platform-feeds",
     "stage": "freshness",
-    "consecutive": 3,
-    "failing_since": "2026-12-25",
-    "days": 1,
-    "last_ok": "2026-12-25",
-    "error": "1 file(s) past their age, e.g. data/source/madb/C432121.yaml dated 2026-11-01",
-    "issue": true
+    "consecutive": 1,
+    "failing_since": "2026-12-27",
+    "days": 0,
+    "last_ok": "2026-12-26",
+    "error": "2 file(s) past their age, e.g. data/source/gigaviewer/ourfeel-series.yaml dated 2026-12-23",
+    "issue": false
    }
   ],
   "healthy": 190,
@@ -1021,7 +1023,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 146,
+   "age_days": 147,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1035,7 +1037,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 140,
+   "age_days": 141,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1049,7 +1051,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 7,
+   "age_days": 8,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1063,21 +1065,7 @@
    "works": 993,
    "rows": 2615,
    "retrieved": "2026-12-19",
-   "age_days": 7,
-   "in_scope": true,
-   "empty": false,
-   "checked_rows": 0,
-   "well_formed": 0,
-   "malformed": 0,
-   "drop": null
-  },
-  {
-   "source": "madb-title",
-   "files": 69,
-   "works": 69,
-   "rows": 69,
-   "retrieved": "2026-12-19",
-   "age_days": 7,
+   "age_days": 8,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1091,6 +1079,20 @@
    "works": 1814,
    "rows": 4368,
    "retrieved": "2026-12-25",
+   "age_days": 2,
+   "in_scope": true,
+   "empty": false,
+   "checked_rows": 0,
+   "well_formed": 0,
+   "malformed": 0,
+   "drop": null
+  },
+  {
+   "source": "madb-title",
+   "files": 69,
+   "works": 69,
+   "rows": 69,
+   "retrieved": "2026-12-26",
    "age_days": 1,
    "in_scope": true,
    "empty": false,
@@ -1103,13 +1105,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6391,
-   "retrieved": "2026-12-26",
+   "rows": 6393,
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6344,
-   "well_formed": 6344,
+   "checked_rows": 6346,
+   "well_formed": 6346,
    "malformed": 0,
    "drop": null
   },
@@ -1118,7 +1120,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-26",
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1132,7 +1134,7 @@
    "files": 86,
    "works": 1978,
    "rows": 18377,
-   "retrieved": "2026-12-26",
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1145,13 +1147,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1059,
-   "rows": 8128,
-   "retrieved": "2026-12-26",
+   "rows": 8131,
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7410,
-   "well_formed": 7085,
+   "checked_rows": 7413,
+   "well_formed": 7088,
    "malformed": 325,
    "drop": null
   },
@@ -1160,7 +1162,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11638,
-   "retrieved": "2026-12-26",
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1174,7 +1176,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-26",
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1187,20 +1189,20 @@
    "source": "webpages",
    "files": 52,
    "works": 743,
-   "rows": 11367,
-   "retrieved": "2026-12-26",
+   "rows": 11371,
+   "retrieved": "2026-12-27",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11310,
-   "well_formed": 11307,
+   "checked_rows": 11314,
+   "well_formed": 11311,
    "malformed": 3,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-25T17:10:59+00:00",
+  "previous_at": "2026-12-26T06:46:35+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1330,10 +1332,10 @@
    "print": 1799,
    "oneshot": 538,
    "completed": 515,
-   "active": 280,
-   "dormant": 149,
-   "slow": 72,
-   "unknown": 47,
+   "active": 282,
+   "dormant": 150,
+   "slow": 70,
+   "unknown": 46,
    "hiatus": 1
   },
   "english_basis": {
@@ -1346,7 +1348,7 @@
   "print_only": 1799,
   "volumes": 6705,
   "with_identifier": 3401,
-  "chapters": 32183,
+  "chapters": 32189,
   "delivery_dated": 1117
  }
 }
