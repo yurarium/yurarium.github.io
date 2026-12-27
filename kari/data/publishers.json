@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "note": "One record per publishing house, holding the imprint lines it runs with the spellings each line is catalogued under and the years those cover. Publishers and distributors share one namespace: the seat is on the edge to the book.",
  "count": 163,
  "publishers": {
@@ -8,9 +8,9 @@
    "name": "白泉社",
    "rows": 14,
    "works": [
-    "w00432",
     "w00007",
     "w00360",
+    "w00432",
     "w03264",
     "w00428",
     "w00988",
@@ -883,65 +883,15 @@
     }
    ]
   },
-  "h00048": {
-   "id": "h00048",
-   "name": "マンガボックス",
-   "rows": 2,
-   "works": [
-    "w02346",
-    "w02263"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "comic-melo",
-     "name": "コミックMELO",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w02346"
-     ],
-     "spellings": [
-      {
-       "raw": "コミックMELO",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    },
-    {
-     "id": null,
-     "name": "マンガボックス",
-     "parent": null,
-     "resolved": false,
-     "rows": 1,
-     "works": [
-      "w02263"
-     ],
-     "spellings": [
-      {
-       "raw": "マンガボックス",
-       "rows": 1,
-       "years": [
-        null,
-        null
-       ]
-      }
-     ]
-    }
-   ]
-  },
   "h00002": {
    "id": "h00002",
    "name": "KADOKAWA",
    "rows": 459,
    "works": [
+    "w02969",
+    "w00078",
+    "w00080",
+    "w03569",
     "w02337",
     "w01517",
     "w02180",
@@ -975,7 +925,6 @@
     "w00122",
     "w00183",
     "w00077",
-    "w02969",
     "w00018",
     "w02236",
     "w01734",
@@ -993,9 +942,7 @@
     "w02008",
     "w00062",
     "w02363",
-    "w00080",
     "w00082",
-    "w03569",
     "w01860",
     "w02002",
     "w00065",
@@ -1009,7 +956,6 @@
     "w00228",
     "w01772",
     "w00268",
-    "w00078",
     "w00412",
     "w02148",
     "w00005",
@@ -1406,12 +1352,12 @@
      "resolved": true,
      "rows": 116,
      "works": [
+      "w02969",
       "w02337",
       "w00231",
       "w00277",
       "w03307",
       "w00222",
-      "w02969",
       "w00018",
       "w00061",
       "w00014",
@@ -1682,16 +1628,16 @@
      "resolved": true,
      "rows": 43,
      "works": [
+      "w00078",
+      "w00080",
+      "w03569",
       "w00134",
       "w00136",
       "w00183",
       "w02236",
       "w02363",
-      "w00080",
       "w00082",
-      "w03569",
       "w00184",
-      "w00078",
       "w00358",
       "w00388",
       "w00528",
@@ -2517,6 +2463,60 @@
        "years": [
         "2019",
         "2019"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00048": {
+   "id": "h00048",
+   "name": "マンガボックス",
+   "rows": 2,
+   "works": [
+    "w02346",
+    "w02263"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "comic-melo",
+     "name": "コミックMELO",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w02346"
+     ],
+     "spellings": [
+      {
+       "raw": "コミックMELO",
+       "rows": 1,
+       "years": [
+        null,
+        null
+       ]
+      }
+     ]
+    },
+    {
+     "id": null,
+     "name": "マンガボックス",
+     "parent": null,
+     "resolved": false,
+     "rows": 1,
+     "works": [
+      "w02263"
+     ],
+     "spellings": [
+      {
+       "raw": "マンガボックス",
+       "rows": 1,
+       "years": [
+        null,
+        null
        ]
       }
      ]
