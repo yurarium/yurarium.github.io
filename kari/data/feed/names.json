@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "note": "English renderings and readings, keyed by NFKC-folded title/author. Joined onto feed rows at render time so archived months — which are never rewritten — still show current names.",
  "titles": {
   "#うちらが最強~陰キャ除霊師とギャルJK~": {
@@ -168908,6 +168908,16 @@
     "reviewed": "2026-08-07"
    }
   },
+  "ハルタコミックス": {
+   "en": "HARTA COMIX",
+   "basis": "official-jp",
+   "en_cite": {
+    "source": "ndlsearch.ndl.go.jp",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033862871",
+    "kind": "national-library",
+    "reviewed": "2026-08-08"
+   }
+  },
   "MFC キューンシリーズ": {
    "en": "MFC Cune Series",
    "basis": "romaji",
@@ -168935,16 +168945,6 @@
   "MFコミックスフラッパーシリーズ": {
    "en": "MF Comics Flapper Series",
    "basis": "romaji"
-  },
-  "ハルタコミックス": {
-   "en": "HARTA COMIX",
-   "basis": "official-jp",
-   "en_cite": {
-    "source": "ndlsearch.ndl.go.jp",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I033862871",
-    "kind": "national-library",
-    "reviewed": "2026-08-08"
-   }
   },
   "MFコミックス ジーンシリーズ": {
    "en": "MF Comics Gene Series",
@@ -169157,6 +169157,42 @@
   }
  },
  "imprints": {
+  "ヤンマガKC": {
+   "id": "yanmaga-kc",
+   "name": "ヤンマガKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "ヤンマガkc": {
+   "id": "yanmaga-kc",
+   "name": "ヤンマガKC",
+   "publishers": [
+    "講談社"
+   ]
+  },
+  "ガンガンコミックスonline": {
+   "id": "gangan-comics-online",
+   "name": "ガンガンコミックスonline",
+   "parent": "ガンガンコミックス",
+   "publishers": [
+    "スクウェア・エニックス"
+   ]
+  },
+  "電撃コミックスNEXT": {
+   "id": "dengeki-comics-next",
+   "name": "電撃コミックスNEXT",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "電撃コミックスnext": {
+   "id": "dengeki-comics-next",
+   "name": "電撃コミックスNEXT",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
   "HC SPECIAL": {
    "id": "hc-special",
    "name": "HC SPECIAL",
@@ -169169,6 +169205,41 @@
    "name": "HC SPECIAL",
    "publishers": [
     "白泉社"
+   ]
+  },
+  "カドコミ": {
+   "id": "kadocomi",
+   "name": "カドコミ",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "MFC": {
+   "id": "mfc",
+   "name": "MFC",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "mfc": {
+   "id": "mfc",
+   "name": "MFC",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "HARTA COMIX": {
+   "id": "harta-comix",
+   "name": "ハルタコミックス",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "hartacomix": {
+   "id": "harta-comix",
+   "name": "ハルタコミックス",
+   "publishers": [
+    "KADOKAWA"
    ]
   },
   "IDコミックス. Yurihime comics = コミック百合姫": {
@@ -169236,20 +169307,6 @@
     "芳文社"
    ]
   },
-  "電撃コミックスNEXT": {
-   "id": "dengeki-comics-next",
-   "name": "電撃コミックスNEXT",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "電撃コミックスnext": {
-   "id": "dengeki-comics-next",
-   "name": "電撃コミックスNEXT",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
   "MFCキューンシリーズ": {
    "id": "mfc-kyun",
    "name": "MFC キューンシリーズ",
@@ -169292,6 +169349,13 @@
    "name": "まんがタイムKRコミックス",
    "publishers": [
     "芳文社"
+   ]
+  },
+  "シャイニーコミックス": {
+   "id": "shiny-comics",
+   "name": "シャイニーコミックス",
+   "publishers": [
+    "キルタイムコミュニケーション"
    ]
   },
   "ACTION COMICS": {
@@ -169445,13 +169509,6 @@
     "KADOKAWA"
    ]
   },
-  "カドコミ": {
-   "id": "kadocomi",
-   "name": "カドコミ",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
   "芳文社コミックス. トレイル": {
    "id": "trail-comics",
    "name": "トレイルコミックス",
@@ -169473,20 +169530,6 @@
    "name": "サンデーうぇぶりコミックス",
    "publishers": [
     "小学館"
-   ]
-  },
-  "MFC": {
-   "id": "mfc",
-   "name": "MFC",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "mfc": {
-   "id": "mfc",
-   "name": "MFC",
-   "publishers": [
-    "KADOKAWA"
    ]
   },
   "Manga time comics": {
@@ -169648,20 +169691,6 @@
     "芳文社"
    ]
   },
-  "ヤンマガKC": {
-   "id": "yanmaga-kc",
-   "name": "ヤンマガKC",
-   "publishers": [
-    "講談社"
-   ]
-  },
-  "ヤンマガkc": {
-   "id": "yanmaga-kc",
-   "name": "ヤンマガKC",
-   "publishers": [
-    "講談社"
-   ]
-  },
   "サンデーうぇぶり少年サンデーコミックス": {
    "id": "sunday-webry-shonen-sunday-comics",
    "name": "サンデーうぇぶり少年サンデーコミックス",
@@ -169676,13 +169705,6 @@
    "publishers": [
     "ブシロードワークス",
     "ブシロードメディア"
-   ]
-  },
-  "シャイニーコミックス": {
-   "id": "shiny-comics",
-   "name": "シャイニーコミックス",
-   "publishers": [
-    "キルタイムコミュニケーション"
    ]
   },
   "IDコミックス. Yurihime comics": {
@@ -169959,14 +169981,6 @@
     "ぶんか社"
    ]
   },
-  "ガンガンコミックスonline": {
-   "id": "gangan-comics-online",
-   "name": "ガンガンコミックスonline",
-   "parent": "ガンガンコミックス",
-   "publishers": [
-    "スクウェア・エニックス"
-   ]
-  },
   "ガンガンコミックス": {
    "id": "gangan-comics",
    "name": "ガンガンコミックス",
@@ -170134,20 +170148,6 @@
   "あすかコミックスdx": {
    "id": "asuka-comics-dx",
    "name": "あすかコミックスDX",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "HARTA COMIX": {
-   "id": "harta-comix",
-   "name": "ハルタコミックス",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "hartacomix": {
-   "id": "harta-comix",
-   "name": "ハルタコミックス",
    "publishers": [
     "KADOKAWA"
    ]
@@ -172143,6 +172143,33 @@
   }
  },
  "credit_parts": {
+  "藤川よつ葉/かかとぶし": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "藤川よつ葉"
+    },
+    {
+     "n": "かかとぶし"
+    }
+   ]
+  },
+  "ちさこ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ちさこ"
+    }
+   ]
+  },
+  "ハンバーガー": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ハンバーガー"
+    }
+   ]
+  },
   "瑠夏子": {
    "j": ", ",
    "p": [
@@ -172151,11 +172178,60 @@
     }
    ]
   },
+  "なおいまい": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "なおいまい"
+    }
+   ]
+  },
+  "藤本セツナ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "藤本セツナ"
+    }
+   ]
+  },
   "秋山はる": {
    "j": ", ",
    "p": [
     {
      "n": "秋山はる"
+    }
+   ]
+  },
+  "川上しをん/入間人間/猫屋敷ぷしお": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "川上しをん"
+    },
+    {
+     "n": "入間人間"
+    },
+    {
+     "n": "猫屋敷ぷしお"
+    }
+   ]
+  },
+  "時任せつな/Acacia": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "時任せつな"
+    },
+    {
+     "n": "Acacia"
+    }
+   ]
+  },
+  "山本和音": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "山本和音"
     }
    ]
   },
@@ -172175,11 +172251,83 @@
     }
    ]
   },
+  "吉緒もこもこ丸まさお/EXVS.企画・運営チーム/矢立肇・富野由悠季": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "吉緒もこもこ丸まさお"
+    },
+    {
+     "n": "EXVS.企画・運営チーム"
+    },
+    {
+     "n": "矢立肇"
+    },
+    {
+     "n": "富野由悠季"
+    }
+   ]
+  },
+  "サスケ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "サスケ"
+    }
+   ]
+  },
+  "東方Project/水山めろ": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "東方Project"
+    },
+    {
+     "n": "水山めろ"
+    }
+   ]
+  },
+  "邪武丸/遠藤だいず/ファルまろ": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "邪武丸"
+    },
+    {
+     "n": "遠藤だいず"
+    },
+    {
+     "n": "ファルまろ"
+    }
+   ]
+  },
+  "もずくず/いつきみずほ/risumi": {
+   "j": " / ",
+   "p": [
+    {
+     "n": "もずくず"
+    },
+    {
+     "n": "いつきみずほ"
+    },
+    {
+     "n": "risumi"
+    }
+   ]
+  },
   "ウオズミアミ": {
    "j": ", ",
    "p": [
     {
      "n": "ウオズミアミ"
+    }
+   ]
+  },
+  "あいおいあおい": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "あいおいあおい"
     }
    ]
   },
@@ -172330,6 +172478,20 @@
    "p": [
     {
      "n": "わらびもちきなこ"
+    }
+   ]
+  },
+  "りんご水,林星悟,餡こたく": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "りんご水"
+    },
+    {
+     "n": "林星悟"
+    },
+    {
+     "n": "餡こたく"
     }
    ]
   },
@@ -172672,17 +172834,11 @@
     }
    ]
   },
-  "ひなたきな/麦畑茶々子/satsuki": {
-   "j": " / ",
+  "ひなたきな": {
+   "j": ", ",
    "p": [
     {
      "n": "ひなたきな"
-    },
-    {
-     "n": "麦畑茶々子"
-    },
-    {
-     "n": "satsuki"
     }
    ]
   },
@@ -173039,17 +173195,6 @@
     }
    ]
   },
-  "藤川よつ葉/かかとぶし": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "藤川よつ葉"
-    },
-    {
-     "n": "かかとぶし"
-    }
-   ]
-  },
   "白野アキヒロ": {
    "j": ", ",
    "p": [
@@ -173071,20 +173216,6 @@
    "p": [
     {
      "n": "猫にゃん"
-    }
-   ]
-  },
-  "りんご水,林星悟,餡こたく": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "りんご水"
-    },
-    {
-     "n": "林星悟"
-    },
-    {
-     "n": "餡こたく"
     }
    ]
   },
@@ -173261,20 +173392,6 @@
     }
    ]
   },
-  "邪武丸/遠藤だいず/ファルまろ": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "邪武丸"
-    },
-    {
-     "n": "遠藤だいず"
-    },
-    {
-     "n": "ファルまろ"
-    }
-   ]
-  },
   "髙野陽介": {
    "j": ", ",
    "p": [
@@ -173328,20 +173445,6 @@
    "p": [
     {
      "n": "くわばらたもつ"
-    }
-   ]
-  },
-  "もずくず/いつきみずほ/risumi": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "もずくず"
-    },
-    {
-     "n": "いつきみずほ"
-    },
-    {
-     "n": "risumi"
     }
    ]
   },
@@ -173437,20 +173540,6 @@
    "p": [
     {
      "n": "南文夏"
-    }
-   ]
-  },
-  "川上しをん/入間人間/猫屋敷ぷしお": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "川上しをん"
-    },
-    {
-     "n": "入間人間"
-    },
-    {
-     "n": "猫屋敷ぷしお"
     }
    ]
   },
@@ -173837,14 +173926,6 @@
     }
    ]
   },
-  "ちさこ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ちさこ"
-    }
-   ]
-  },
   "吉富昭仁": {
    "j": ", ",
    "p": [
@@ -173913,14 +173994,6 @@
     {
      "n": "九郎",
      "r": "著者"
-    }
-   ]
-  },
-  "藤本セツナ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "藤本セツナ"
     }
    ]
   },
@@ -174408,15 +174481,6 @@
     }
    ]
   },
-  "ハンバーガー": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ハンバーガー",
-     "r": "著者"
-    }
-   ]
-  },
   "Hiramedousa,いとまん": {
    "j": ", ",
    "p": [
@@ -174482,23 +174546,6 @@
     }
    ]
   },
-  "吉緒もこもこ丸まさお/EXVS.企画・運営チーム/矢立肇・富野由悠季": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "吉緒もこもこ丸まさお"
-    },
-    {
-     "n": "EXVS.企画・運営チーム"
-    },
-    {
-     "n": "矢立肇"
-    },
-    {
-     "n": "富野由悠季"
-    }
-   ]
-  },
   "ゐぬゐ": {
    "j": ", ",
    "p": [
@@ -174520,14 +174567,6 @@
    "p": [
     {
      "n": "羽印"
-    }
-   ]
-  },
-  "山本和音": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "山本和音"
     }
    ]
   },
@@ -174556,17 +174595,6 @@
     }
    ]
   },
-  "東方Project/水山めろ": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "東方Project"
-    },
-    {
-     "n": "水山めろ"
-    }
-   ]
-  },
   "秋津貴央": {
    "j": ", ",
    "p": [
@@ -174580,17 +174608,6 @@
    "p": [
     {
      "n": "みら"
-    }
-   ]
-  },
-  "時任せつな/Acacia": {
-   "j": " / ",
-   "p": [
-    {
-     "n": "時任せつな"
-    },
-    {
-     "n": "Acacia"
     }
    ]
   },
@@ -174771,14 +174788,6 @@
    "p": [
     {
      "n": "とりから"
-    }
-   ]
-  },
-  "サスケ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "サスケ"
     }
    ]
   },
@@ -182279,14 +182288,6 @@
    "p": [
     {
      "n": "野分なか実"
-    }
-   ]
-  },
-  "なおいまい": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "なおいまい"
     }
    ]
   },
@@ -199910,14 +199911,6 @@
     }
    ]
   },
-  "あいおいあおい": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "あいおいあおい"
-    }
-   ]
-  },
   "あきらんぬ": {
    "j": ", ",
    "p": [
@@ -202108,11 +202101,17 @@
     }
    ]
   },
-  "ひなたきな": {
-   "j": ", ",
+  "ひなたきな/麦畑茶々子/satsuki": {
+   "j": " / ",
    "p": [
     {
      "n": "ひなたきな"
+    },
+    {
+     "n": "麦畑茶々子"
+    },
+    {
+     "n": "satsuki"
     }
    ]
   },
@@ -205406,6 +205405,23 @@
     }
    ]
   },
+  "吉緒もこもこ丸まさお,EXVS.企画・運営チーム,矢立肇・富野由悠季": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "吉緒もこもこ丸まさお"
+    },
+    {
+     "n": "EXVS.企画・運営チーム"
+    },
+    {
+     "n": "矢立肇"
+    },
+    {
+     "n": "富野由悠季"
+    }
+   ]
+  },
   "吉辺あくろ": {
    "j": ", ",
    "p": [
@@ -207746,6 +207762,23 @@
     {
      "n": "ふえふき",
      "r": "漫画"
+    }
+   ]
+  },
+  "漫画:りんご水,原作:林星悟,キャラクター原案:餡こたく": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "りんご水",
+     "r": "漫画"
+    },
+    {
+     "n": "林星悟",
+     "r": "原作"
+    },
+    {
+     "n": "餡こたく",
+     "r": "キャラクター原案"
     }
    ]
   },
@@ -211516,6 +211549,7 @@
    "plain": "7Peji Rensai Yokoku Manga"
   },
   "7日間限定彼女": "7Kakan Gentei Kanojo",
+  "7皿目": "7Sarame",
   "8幕": "8Maku",
   "8話": "8Hanashi",
   "9幕": "9Maku",
@@ -212338,6 +212372,8 @@
    "plain": "ShibuyaGyaru Yuri Ansoroji"
   },
   "Sis[秘密の恋心]": "Sis[Himitsu No Koigokoro]",
+  "Step.161星が輝く日": "Step.161 Hoshi Ga Kagayaku Hi",
+  "Step.162星が輝く日": "Step.162 Hoshi Ga Kagayaku Hi",
   "T.Tラバーズ。": {
    "macron": "T.TRabāzu.",
    "double": "T.TRabaazu.",
@@ -214824,7 +214860,6 @@
    "plain": "[Dai5Hanashi(2)]Furesshu Uijin!Kore Ga Watashi No Suteji Debyu!?"
   },
   "【第5話】": "[Dai5Hanashi]",
-  "【第5話】漫画じゃないんだから": "[Dai5Hanashi]Mangaja Nai Ndakara",
   "【第63話】先輩は☆過去の女☆ガール": {
    "macron": "[Dai63Hanashi]Senpai Wa☆Kako No Onna☆Gāru",
    "double": "[Dai63Hanashi]Senpai Wa☆Kako No Onna☆Gaaru",
@@ -217588,7 +217623,7 @@
   "ひとりみです": "Hitorimidesu",
   "ひなうた": "Hinauta",
   "ひなたきな": "Hinatakina",
-  "ひなたきな/麦畑茶々子/satsuki": "Hinatakina / Mugibatake Chachashi / satsuki",
+  "ひなたきな/麦畑茶々子/satsuki": "Hinatakina/Mugibatake Chachashi/satsuki",
   "ひなたすたでい。": "Hinatasutadei.",
   "ひなちゃんが生きてるなら": "Hinachan Ga Ikiterunara",
   "ひな姫": "Hina Hime",
@@ -220104,7 +220139,6 @@
   },
   "コミックス2巻告知": "Komikkusu2Maki Kokuchi",
   "コミックス告知": "Komikkusu Kokuchi",
-  "コミックス発売のお知らせ": "Komikkusu Hatsubai No Oshirase",
   "コミックス発売中!": {
    "macron": "Komikkusu Hatsubaichū!",
    "double": "Komikkusu Hatsubaichuu!",
@@ -224978,11 +225012,6 @@
    "double": "Kou",
    "plain": "Ko"
   },
-  "公式X開設キャンペーン開催中!【~2026/11/8】": {
-   "macron": "KōshikiXKaisetsu Kyanpēn Kaisaichū![~2026/11/8]",
-   "double": "KoushikiXKaisetsu Kyanpeen Kaisaichuu![~2026/11/8]",
-   "plain": "KoshikiXKaisetsu Kyanpen Kaisaichu![~2026/11/8]"
-  },
   "公式コミックアンソロジー": {
    "macron": "Kōshiki Komikku Ansorojī",
    "double": "Koushiki Komikku Ansorojii",
@@ -225843,6 +225872,11 @@
    "macron": "Kichi Itoguchi Mokomoko Maru Masao / EXVS.Kikaku · Un'ei Chīmu / Yatate Hajime · Tomino Yoshiyuki",
    "double": "Kichi Itoguchi Mokomoko Maru Masao / EXVS.Kikaku · Un'ei Chiimu / Yatate Hajime · Tomino Yoshiyuki",
    "plain": "Kichi Itoguchi Mokomoko Maru Masao / EXVS.Kikaku · Un'ei Chimu / Yatate Hajime · Tomino Yoshiyuki"
+  },
+  "吉緒もこもこ丸まさお,EXVS.企画・運営チーム,矢立肇・富野由悠季": {
+   "macron": "Kichi Itoguchi Mokomoko Maru Masao, EXVS.Kikaku · Un'ei Chīmu, Yatate Hajime · Tomino Yoshiyuki",
+   "double": "Kichi Itoguchi Mokomoko Maru Masao, EXVS.Kikaku · Un'ei Chiimu, Yatate Hajime · Tomino Yoshiyuki",
+   "plain": "Kichi Itoguchi Mokomoko Maru Masao, EXVS.Kikaku · Un'ei Chimu, Yatate Hajime · Tomino Yoshiyuki"
   },
   "吉良いと": "Kichi Yoi To",
   "吉辺あくろ": "Yoshibe Akuro",
@@ -231175,6 +231209,11 @@
    "plain": "Manga:Dekairuka/Gensaku:Erize/Kyarakuta Gen'an:Gawako"
   },
   "漫画:ふえふき": "Manga:Fuefuki",
+  "漫画:りんご水,原作:林星悟,キャラクター原案:餡こたく": {
+   "macron": "Manga:Ringosui,Gensaku:Hayashi Hoshi Satoru,Kyarakutā Gen'an:Ankotaku",
+   "double": "Manga:Ringosui,Gensaku:Hayashi Hoshi Satoru,Kyarakutaa Gen'an:Ankotaku",
+   "plain": "Manga:Ringosui,Gensaku:Hayashi Hoshi Satoru,Kyarakuta Gen'an:Ankotaku"
+  },
   "漫画:海雄ロック": {
    "macron": "Manga:Kaiyū Rokku",
    "double": "Manga:Kaiyuu Rokku",
@@ -233062,6 +233101,11 @@
   "第12話その3": "Dai12Hanashi Sono3",
   "第12話前半": "Dai12Hanashi Zenhan",
   "第12話前編": "Dai12Hanashi Zenpen",
+  "第12話後半": {
+   "macron": "Dai12Hanashi Kōhan",
+   "double": "Dai12Hanashi Kouhan",
+   "plain": "Dai12Hanashi Kohan"
+  },
   "第12話<前半>": "Dai12Hanashi<Zenhan>",
   "第12話<後半>": {
    "macron": "Dai12Hanashi<Kōhan>",
@@ -233368,6 +233412,11 @@
   "第22話": "Dai22Hanashi",
   "第22話(1)": "Dai22Hanashi(1)",
   "第22話(2)": "Dai22Hanashi(2)",
+  "第22話「欲張りと後悔」(前編)": {
+   "macron": "Dai22Hanashi“Yokubari To Kōkai”(Zenpen)",
+   "double": "Dai22Hanashi“Yokubari To Koukai”(Zenpen)",
+   "plain": "Dai22Hanashi“Yokubari To Kokai”(Zenpen)"
+  },
   "第22話「決闘スタンバイ(後編)」": {
    "macron": "Dai22Hanashi“Kettō Sutanbai(Kōhen)”",
    "double": "Dai22Hanashi“Kettou Sutanbai(Kouhen)”",
@@ -233443,6 +233492,7 @@
    "plain": "Dai25Hanashi Saiko No Boisshu Joshi"
   },
   "第25話-1": "Dai25Hanashi-1",
+  "第25話-2": "Dai25Hanashi-2",
   "第26話": "Dai26Hanashi",
   "第26話【完結】": "Dai26Hanashi[Kanketsu]",
   "第27話": "Dai27Hanashi",
@@ -233732,7 +233782,6 @@
   "第54話お泊まり会": "Dai54Hanashi O Tomari Kai",
   "第55話": "Dai55Hanashi",
   "第56話2": "Dai56Hanashi2",
-  "第58話": "Dai58Hanashi",
   "第59話": "Dai59Hanashi",
   "第5回": "Dai5Kai",
   "第5巻": "Dai5Maki",
@@ -234080,6 +234129,11 @@
    "double": "Dai Juuni Kai Yatagarasu Bai Jushousaku",
    "plain": "Dai Juni Kai Yatagarasu Bai Jushosaku"
   },
+  "第十二話": {
+   "macron": "Dai Jūniwa",
+   "double": "Dai Juuniwa",
+   "plain": "Dai Juniwa"
+  },
   "第十八話ゲート": {
    "macron": "Dai Jūhachi Hanashi Gēto",
    "double": "Dai Juuhachi Hanashi Geeto",
@@ -234260,17 +234314,17 @@
    "double": "Dai53−2Hanashi Houkago",
    "plain": "Dai53−2Hanashi Hokago"
   },
-  "第53話高貴なるバブ": {
-   "macron": "Dai53Hanashi Kōkinaru Babu",
-   "double": "Dai53Hanashi Koukinaru Babu",
-   "plain": "Dai53Hanashi Kokinaru Babu"
-  },
   "第54話ムレムレの授業参観": {
    "macron": "Dai54Hanashi Muremure No Jugyō Sankan",
    "double": "Dai54Hanashi Muremure No Jugyou Sankan",
    "plain": "Dai54Hanashi Muremure No Jugyo Sankan"
   },
   "第55話ナイショのサンタさん前編": "Dai55Hanashi Naishonosantasan Zenpen",
+  "第56話ナイショのサンタさん後編": {
+   "macron": "Dai56Hanashi Naishonosantasan Kōhen",
+   "double": "Dai56Hanashi Naishonosantasan Kouhen",
+   "plain": "Dai56Hanashi Naishonosantasan Kohen"
+  },
   "第62話": "Dai62Hanashi",
   "第63話": "Dai63Hanashi",
   "第67限最前以上の最前で": {
@@ -237533,7 +237587,6 @@
   "12巻第11話": "12Maki Dai11Hanashi",
   "13巻第16話": "13Maki Dai16Hanashi",
   "13巻第170話": "13Maki Dai170Hanashi",
-  "15巻第190話": "15Maki Dai190Hanashi",
   "15巻第191話": "15Maki Dai191Hanashi",
   "15巻第192話": "15Maki Dai192Hanashi",
   "15巻第193話": "15Maki Dai193Hanashi",
@@ -238333,6 +238386,7 @@
   "7日間限定彼女": "Nanokakan Gentei Kanojo",
   "7日間限定彼女(MFCキューンシリーズ)": "7-kakan Gentei Kanojo (MFC Kyūn Shirīzu)",
   "7服目": "7-fukume",
+  "7皿目": "7-sarame",
   "7話": "Ch. 7",
   "8.第8話ほんねとほんい": "Ch. 8 Hon Ne to Hon I",
   "80.第76話たびのおみやげ": "Ch. 76 Tabi no o Miyage",
@@ -238671,7 +238725,9 @@
   "Step.152": "Step.15 (2)",
   "Step.152光の向こうへ": "Step.15 (2) Hikari no Mukō e",
   "Step.161": "Step.16 (1)",
+  "Step.161星が輝く日": "Step.16 (1) Hoshi ga Kagayaku Hi",
   "Step.162": "Step.16 (2)",
+  "Step.162星が輝く日": "Step.16 (2) Hoshi ga Kagayaku Hi",
   "StillLife(BLIC-GL)": "Still Life(BLIC-GL)",
   "Strategy(YURIHUB)": "Strategy(YURI HUB)",
   "T.Tラバーズ。": "T.T Rabāzu.",
@@ -240339,6 +240395,7 @@
   "ひとりぼっちの○○生活【タテスク】": "Hitoribotchi no ○ ○ Seikatsu [Tatesuku]",
   "ひとりみです": "Hitori Midesu",
   "ひとりみです(BLIC)": "Hitori Midesu (BLIC)",
+  "ひなたきな": "Hinatakina",
   "ひなたすたでい。": "Hinata Sutade I.",
   "ひなたすたでい。(電撃コミックスNEXT)": "Hinata Sutade I. (Dengeki Komikkusu NEXT)",
   "ひなちゃんが生きてるなら": "Hinachan ga Ikiterunara",
@@ -245010,6 +245067,7 @@
   "第12話の4": "Ch. 12 No 4",
   "第12話前半": "Ch. 12 Zenhan",
   "第12話前編": "Ch. 12 Zenpen",
+  "第12話後半": "Ch. 12 Kōhan",
   "第12話(1)": "Ch. 12 (1)",
   "第12話(2)": "Ch. 12 (2)",
   "第12話:崇高なる決戦": "Ch. 12 Sūkōnaru Kessen",
@@ -245372,6 +245430,7 @@
   "第22話3": "Ch. 22-3",
   "第22話コピー本をつくろう!": "Ch. 22 Kopī Hon o Tsukurō!",
   "第22話ララと歌2": "Ch. 22 Rara to Uta - 2",
+  "第22話「欲張りと後悔」(前編)": "Ch. 22 “Yokubari to Kōkai” (Zenpen)",
   "第22話「決闘スタンバイ(後編)」": "Ch. 22 “Kettō Sutanbai (Kōhen)”",
   "第22話中編": "Ch. 22 Chūhen",
   "第22話前編": "Ch. 22 Zenpen",
@@ -245419,6 +245478,7 @@
   "第25話アイすべきこの世界": "Ch. 25 Ai Subeki Kono Sekai",
   "第25話最高のボーイッシュ女子": "Ch. 25 Saikō no Bōisshu Joshi",
   "第25話-1": "Ch. 25-1",
+  "第25話-2": "Ch. 25-2",
   "第25話1": "Ch. 25-1",
   "第25話2": "Ch. 25-2",
   "第25話3": "Ch. 25-3",
@@ -246277,6 +246337,7 @@
   "第十二唄(1)": "Dai Jūni Uta (1)",
   "第十二唄(2)": "Dai Jūni Uta (2)",
   "第十二回八咫烏杯受賞作": "Ch. 12 Yatagarasu Bai Jushōsaku",
+  "第十二話": "Ch. 12",
   "第十二話-1": "Ch. 12-1",
   "第十二話-2": "Ch. 12-2",
   "第十五織": "Dai Jūgoshiki",
@@ -246475,6 +246536,7 @@
   "第53話高貴なるバブ": "Ch. 53 Kōkinaru Babu",
   "第54話ムレムレの授業参観": "Ch. 54 Muremure no Jugyō Sankan",
   "第55話ナイショのサンタさん前編": "Ch. 55 Naisho no Santasan Zenpen",
+  "第56話ナイショのサンタさん後編": "Ch. 56 Naisho no Santasan Kōhen",
   "第6回困ったときは...": "Ch. 6 Komatta Toki wa...",
   "第6話小さな私と大きな気持ち": "Ch. 6 Chiisana Watashi to Ōkina Kimochi",
   "第6話★らしさ1": "Ch. 6 ★Rashisa - 1",

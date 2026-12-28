@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "note": "One record per credit, with the works it is named on and the role on each edge. Addresses are opaque and minted: a credit read three ways in a day would have broken a name-shaped one twice. Fetched only when a credit page is opened.",
  "count": 2676,
  "credits": {
@@ -917,7 +917,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00008"
+     "id": "w00008",
+     "roles": [
+      "漫画"
+     ]
     },
     {
      "id": "w02076",
@@ -936,7 +939,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00008"
+     "id": "w00008",
+     "roles": [
+      "原作"
+     ]
     },
     {
      "id": "w02076"
@@ -952,7 +958,10 @@
    "shape": "person",
    "works": [
     {
-     "id": "w00008"
+     "id": "w00008",
+     "roles": [
+      "キャラクター原案"
+     ]
     },
     {
      "id": "w02076"
@@ -41822,11 +41831,7 @@
   "c02681": {
    "credit": "麦畑茶々子",
    "shape": "person",
-   "works": [
-    {
-     "id": "w03606"
-    }
-   ],
+   "works": [],
    "spellings": [
     "麦畑茶々子"
    ]
@@ -41834,11 +41839,7 @@
   "c02682": {
    "credit": "satsuki",
    "shape": "person",
-   "works": [
-    {
-     "id": "w03606"
-    }
-   ],
+   "works": [],
    "spellings": [
     "satsuki"
    ]
