@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "note": "One record per publishing house, holding the imprint lines it runs with the spellings each line is catalogued under and the years those cover. Publishers and distributors share one namespace: the seat is on the edge to the book.",
  "count": 163,
  "publishers": {
@@ -8,6 +8,8 @@
    "name": "講談社",
    "rows": 255,
    "works": [
+    "w00054",
+    "w01225",
     "w00004",
     "w00067",
     "w00066",
@@ -30,8 +32,6 @@
     "w00246",
     "w00068",
     "w00070",
-    "w00054",
-    "w01225",
     "w00091",
     "w00199",
     "w00244",
@@ -262,9 +262,9 @@
      "resolved": true,
      "rows": 10,
      "works": [
+      "w00054",
       "w00004",
       "w00016",
-      "w00054",
       "w00866",
       "w00902",
       "w00917",
@@ -339,9 +339,9 @@
      "resolved": true,
      "rows": 4,
      "works": [
+      "w01225",
       "w03170",
       "w01224",
-      "w01225",
       "w00707"
      ],
      "spellings": [
@@ -629,162 +629,160 @@
     }
    ]
   },
-  "h00006": {
-   "id": "h00006",
-   "name": "スクウェア・エニックス",
-   "rows": 15,
+  "h00013": {
+   "id": "h00013",
+   "name": "秋田書店",
+   "rows": 22,
    "works": [
-    "w00232",
-    "w00013",
-    "w00197",
-    "w00175",
-    "w03308",
-    "w00117",
-    "w03239",
-    "w03236",
-    "w01358",
-    "w01268",
-    "w01434",
-    "w01455",
-    "w01459",
-    "w03591"
+    "w00118",
+    "w00120",
+    "w00177",
+    "w00178",
+    "w00092",
+    "w00057",
+    "w00201",
+    "w03266",
+    "w00270",
+    "w00296",
+    "w00431",
+    "w00521",
+    "w00638",
+    "w00719",
+    "w01287",
+    "w01388",
+    "w01404",
+    "w01420",
+    "w02445"
    ],
    "seats": [
     "publisher"
    ],
    "lines": [
     {
-     "id": "gangan-comics-up",
-     "name": "ガンガンコミックスup!",
-     "parent": "ガンガンコミックス",
+     "id": "shonen-champion-comics",
+     "name": "少年チャンピオン・コミックス",
+     "parent": null,
      "resolved": true,
-     "rows": 5,
+     "rows": 9,
      "works": [
-      "w00175",
-      "w01434",
-      "w01455",
-      "w01459",
-      "w03591"
+      "w00178",
+      "w00092",
+      "w00270",
+      "w00521",
+      "w01404",
+      "w01420",
+      "w02445"
      ],
      "spellings": [
       {
-       "raw": "ガンガンコミックスup!",
+       "raw": "SHŌNEN CHAMPION COMICS",
        "rows": 5,
        "years": [
-        "2021",
+        "2023",
+        "2026"
+       ]
+      },
+      {
+       "raw": "SH?NEN CHAMPION COMICS",
+       "rows": 2,
+       "years": [
+        "2020",
+        "2021"
+       ]
+      },
+      {
+       "raw": "少年チャンピオン・コミックス",
+       "rows": 2,
+       "years": [
+        "2020",
         "2026"
        ]
       }
      ]
     },
     {
-     "id": "gangan-comics-online",
-     "name": "ガンガンコミックスonline",
-     "parent": "ガンガンコミックス",
+     "id": "young-champion-comics",
+     "name": "ヤングチャンピオン・コミックス",
+     "parent": null,
      "resolved": true,
-     "rows": 3,
+     "rows": 6,
      "works": [
-      "w00232",
-      "w00197",
-      "w03308"
+      "w00118",
+      "w00120",
+      "w00177",
+      "w00057",
+      "w00201"
      ],
      "spellings": [
       {
-       "raw": "ガンガンコミックスonline",
-       "rows": 2,
+       "raw": "ヤングチャンピオン・コミックス",
+       "rows": 6,
        "years": [
-        "2018",
-        "2025"
-       ]
-      },
-      {
-       "raw": "ガンガンコミックスonline　／　GC ONLIN",
-       "rows": 1,
-       "years": [
-        "2012",
-        "2012"
+        "2020",
+        "2026"
        ]
       }
      ]
     },
     {
-     "id": "young-gangan-comics",
-     "name": "ヤングガンガンコミックス",
+     "id": "bonita-comics",
+     "name": "BONITA COMICS",
      "parent": null,
      "resolved": true,
      "rows": 3,
      "works": [
-      "w01358",
-      "w01268"
+      "w03266",
+      "w00296",
+      "w00638"
      ],
      "spellings": [
       {
-       "raw": "ヤングガンガンコミックス",
+       "raw": "BONITA COMICS",
        "rows": 3,
        "years": [
-        "2014",
-        "2018"
+        "2023",
+        "2026"
        ]
       }
      ]
     },
     {
-     "id": "gangan-comics-joker",
-     "name": "ガンガンコミックスjoker",
-     "parent": "ガンガンコミックス",
+     "id": "champion-red-comics",
+     "name": "チャンピオンREDコミックス",
+     "parent": null,
      "resolved": true,
      "rows": 2,
      "works": [
-      "w03239",
-      "w03236"
+      "w00431",
+      "w00719"
      ],
      "spellings": [
       {
-       "raw": "ガンガンコミックスjoker",
+       "raw": "チャンピオンREDコミックス",
        "rows": 2,
        "years": [
-        "2024",
-        "2025"
+        "2023",
+        "2026"
        ]
       }
      ]
     },
     {
-     "id": "gangan-comics",
-     "name": "ガンガンコミックス",
-     "parent": null,
+     "id": "shonen-champion-comics-extra",
+     "name": "SHŌNEN CHAMPION COMICS EXTRA",
+     "parent": "少年チャンピオン・コミックス",
      "resolved": true,
      "rows": 1,
      "works": [
-      "w00013"
+      "w01388"
      ],
      "spellings": [
       {
-       "raw": "ガンガンコミックス",
+       "raw": "SHŌNEN CHAMPION COMICS EXTRA",
        "rows": 1,
        "years": [
-        "2018",
-        "2018"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "big-gangan-comics",
-     "name": "ビッグガンガンコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w00117"
-     ],
-     "spellings": [
-      {
-       "raw": "ビッグガンガンコミックス",
-       "rows": 1,
-       "years": [
-        "2022",
-        "2022"
+        "2019",
+        "2019"
        ]
       }
      ]
@@ -796,6 +794,7 @@
    "name": "KADOKAWA",
    "rows": 459,
    "works": [
+    "w02002",
     "w00042",
     "w00077",
     "w00222",
@@ -852,7 +851,6 @@
     "w02363",
     "w00082",
     "w01860",
-    "w02002",
     "w00065",
     "w00030",
     "w00031",
@@ -1473,6 +1471,7 @@
      "resolved": true,
      "rows": 44,
      "works": [
+      "w02002",
       "w01517",
       "w02180",
       "w00320",
@@ -1480,7 +1479,6 @@
       "w00124",
       "w02518",
       "w03049",
-      "w02002",
       "w00031",
       "w00138",
       "w00129",
@@ -2371,6 +2369,168 @@
        "years": [
         "2019",
         "2019"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  "h00006": {
+   "id": "h00006",
+   "name": "スクウェア・エニックス",
+   "rows": 15,
+   "works": [
+    "w00232",
+    "w00013",
+    "w00197",
+    "w00175",
+    "w03308",
+    "w00117",
+    "w03239",
+    "w03236",
+    "w01358",
+    "w01268",
+    "w01434",
+    "w01455",
+    "w01459",
+    "w03591"
+   ],
+   "seats": [
+    "publisher"
+   ],
+   "lines": [
+    {
+     "id": "gangan-comics-up",
+     "name": "ガンガンコミックスup!",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 5,
+     "works": [
+      "w00175",
+      "w01434",
+      "w01455",
+      "w01459",
+      "w03591"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスup!",
+       "rows": 5,
+       "years": [
+        "2021",
+        "2026"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics-online",
+     "name": "ガンガンコミックスonline",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w00232",
+      "w00197",
+      "w03308"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスonline",
+       "rows": 2,
+       "years": [
+        "2018",
+        "2025"
+       ]
+      },
+      {
+       "raw": "ガンガンコミックスonline　／　GC ONLIN",
+       "rows": 1,
+       "years": [
+        "2012",
+        "2012"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "young-gangan-comics",
+     "name": "ヤングガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 3,
+     "works": [
+      "w01358",
+      "w01268"
+     ],
+     "spellings": [
+      {
+       "raw": "ヤングガンガンコミックス",
+       "rows": 3,
+       "years": [
+        "2014",
+        "2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics-joker",
+     "name": "ガンガンコミックスjoker",
+     "parent": "ガンガンコミックス",
+     "resolved": true,
+     "rows": 2,
+     "works": [
+      "w03239",
+      "w03236"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックスjoker",
+       "rows": 2,
+       "years": [
+        "2024",
+        "2025"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "gangan-comics",
+     "name": "ガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00013"
+     ],
+     "spellings": [
+      {
+       "raw": "ガンガンコミックス",
+       "rows": 1,
+       "years": [
+        "2018",
+        "2018"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "big-gangan-comics",
+     "name": "ビッグガンガンコミックス",
+     "parent": null,
+     "resolved": true,
+     "rows": 1,
+     "works": [
+      "w00117"
+     ],
+     "spellings": [
+      {
+       "raw": "ビッグガンガンコミックス",
+       "rows": 1,
+       "years": [
+        "2022",
+        "2022"
        ]
       }
      ]
@@ -7157,166 +7317,6 @@
        "years": [
         "2024",
         "2024"
-       ]
-      }
-     ]
-    }
-   ]
-  },
-  "h00013": {
-   "id": "h00013",
-   "name": "秋田書店",
-   "rows": 22,
-   "works": [
-    "w00120",
-    "w00118",
-    "w00177",
-    "w00178",
-    "w00092",
-    "w00057",
-    "w00201",
-    "w03266",
-    "w00270",
-    "w00296",
-    "w00431",
-    "w00521",
-    "w00638",
-    "w00719",
-    "w01287",
-    "w01388",
-    "w01404",
-    "w01420",
-    "w02445"
-   ],
-   "seats": [
-    "publisher"
-   ],
-   "lines": [
-    {
-     "id": "shonen-champion-comics",
-     "name": "少年チャンピオン・コミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 9,
-     "works": [
-      "w00178",
-      "w00092",
-      "w00270",
-      "w00521",
-      "w01404",
-      "w01420",
-      "w02445"
-     ],
-     "spellings": [
-      {
-       "raw": "SHŌNEN CHAMPION COMICS",
-       "rows": 5,
-       "years": [
-        "2023",
-        "2026"
-       ]
-      },
-      {
-       "raw": "SH?NEN CHAMPION COMICS",
-       "rows": 2,
-       "years": [
-        "2020",
-        "2021"
-       ]
-      },
-      {
-       "raw": "少年チャンピオン・コミックス",
-       "rows": 2,
-       "years": [
-        "2020",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "young-champion-comics",
-     "name": "ヤングチャンピオン・コミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 6,
-     "works": [
-      "w00120",
-      "w00118",
-      "w00177",
-      "w00057",
-      "w00201"
-     ],
-     "spellings": [
-      {
-       "raw": "ヤングチャンピオン・コミックス",
-       "rows": 6,
-       "years": [
-        "2020",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "bonita-comics",
-     "name": "BONITA COMICS",
-     "parent": null,
-     "resolved": true,
-     "rows": 3,
-     "works": [
-      "w03266",
-      "w00296",
-      "w00638"
-     ],
-     "spellings": [
-      {
-       "raw": "BONITA COMICS",
-       "rows": 3,
-       "years": [
-        "2023",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "champion-red-comics",
-     "name": "チャンピオンREDコミックス",
-     "parent": null,
-     "resolved": true,
-     "rows": 2,
-     "works": [
-      "w00431",
-      "w00719"
-     ],
-     "spellings": [
-      {
-       "raw": "チャンピオンREDコミックス",
-       "rows": 2,
-       "years": [
-        "2023",
-        "2026"
-       ]
-      }
-     ]
-    },
-    {
-     "id": "shonen-champion-comics-extra",
-     "name": "SHŌNEN CHAMPION COMICS EXTRA",
-     "parent": "少年チャンピオン・コミックス",
-     "resolved": true,
-     "rows": 1,
-     "works": [
-      "w01388"
-     ],
-     "spellings": [
-      {
-       "raw": "SHŌNEN CHAMPION COMICS EXTRA",
-       "rows": 1,
-       "years": [
-        "2019",
-        "2019"
        ]
       }
      ]
