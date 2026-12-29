@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-28T18:26:01+00:00",
+ "generated": "2026-12-29T04:34:54+00:00",
  "since_last": {
-  "at": "2026-12-28T07:35:50+00:00",
+  "at": "2026-12-28T18:26:01+00:00",
   "statistics": {
-   "chapters": 3
+   "chapters": 1
   }
  },
  "means": {
@@ -27,20 +27,20 @@
  },
  "last_run": {
   "at": "2026-12-29",
-  "releases": 1249,
+  "releases": 1250,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3403,
   "assembled": 3403,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 886,
+   "discovery-candidate": 887,
    "known-work-match": 45,
    "platform-genre": 318
   },
   "collapsed": {
    "duplicate_chapters": 350,
-   "resolver": 184,
+   "resolver": 185,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -991,7 +991,7 @@
    {
     "source": "stale:stage-a:gigaviewer-platform-feeds",
     "stage": "freshness",
-    "consecutive": 5,
+    "consecutive": 6,
     "failing_since": "2026-12-27",
     "days": 2,
     "last_ok": "2026-12-26",
@@ -1122,8 +1122,8 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1982,
-   "rows": 18377,
+   "works": 1983,
+   "rows": 18378,
    "retrieved": "2026-12-29",
    "age_days": 0,
    "in_scope": true,
@@ -1179,20 +1179,20 @@
    "source": "webpages",
    "files": 52,
    "works": 744,
-   "rows": 11375,
+   "rows": 11382,
    "retrieved": "2026-12-29",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11318,
-   "well_formed": 11316,
+   "checked_rows": 11325,
+   "well_formed": 11323,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-28T07:23:43+00:00",
+  "previous_at": "2026-12-28T18:17:59+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1338,7 +1338,7 @@
   "print_only": 1799,
   "volumes": 6705,
   "with_identifier": 3403,
-  "chapters": 32206,
+  "chapters": 32207,
   "delivery_dated": 1117
  }
 }
