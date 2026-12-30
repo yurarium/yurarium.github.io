@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T07:15:03+00:00",
+ "generated": "2026-12-30T17:42:07+00:00",
  "since_last": {
-  "at": "2026-12-29T18:35:44+00:00",
+  "at": "2026-12-30T07:15:03+00:00",
   "statistics": {
-   "chapters": 1
+   "chapters": 2
   }
  },
  "means": {
@@ -26,8 +26,8 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-30",
-  "releases": 1235,
+  "at": "2026-12-31",
+  "releases": 1234,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3403,
@@ -36,10 +36,10 @@
   "identification": {
    "discovery-candidate": 882,
    "known-work-match": 45,
-   "platform-genre": 308
+   "platform-genre": 307
   },
   "collapsed": {
-   "duplicate_chapters": 350,
+   "duplicate_chapters": 349,
    "resolver": 186,
    "samples": 0,
    "thin_sitemap": 17
@@ -967,7 +967,7 @@
     "name": "predicted updates already behind the run",
     "means": "works whose stated rhythm names a date the run has already passed, so the updates tab reports them overdue. Either the series has gone quiet or the date was worked out for a slot the month's chapter had already filled",
     "budget": 0,
-    "value": 1,
+    "value": 3,
     "measure": "report"
    },
    {
@@ -991,15 +991,45 @@
    {
     "source": "stale:stage-a:gigaviewer-platform-feeds",
     "stage": "freshness",
-    "consecutive": 8,
+    "consecutive": 9,
     "failing_since": "2026-12-27",
-    "days": 3,
+    "days": 4,
     "last_ok": "2026-12-26",
     "error": "2 file(s) past their age, e.g. data/source/gigaviewer/ourfeel-series.yaml dated 2026-12-23",
     "issue": true
+   },
+   {
+    "source": "stale:stage-c:render-releases",
+    "stage": "freshness",
+    "consecutive": 1,
+    "failing_since": "2026-12-31",
+    "days": 0,
+    "last_ok": "2026-12-30",
+    "error": "1 file(s) past their age, e.g. data/source/webpages/rendered-zerosumonline.yaml dated 2026-12-27",
+    "issue": false
+   },
+   {
+    "source": "yurinavi-discover",
+    "stage": "stage-0",
+    "consecutive": 1,
+    "failing_since": "2026-12-31",
+    "days": 0,
+    "last_ok": "2026-12-30",
+    "error": "urllib.error.URLError: <urlopen error timed out>",
+    "issue": false
+   },
+   {
+    "source": "yurinavi-webyuri",
+    "stage": "stage-0",
+    "consecutive": 1,
+    "failing_since": "2026-12-31",
+    "days": 0,
+    "last_ok": "2026-12-30",
+    "error": "urllib.error.URLError: <urlopen error timed out>",
+    "issue": false
    }
   ],
-  "healthy": 191,
+  "healthy": 188,
   "threshold": 3
  },
  "standing": {
@@ -1013,7 +1043,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 150,
+   "age_days": 151,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1027,7 +1057,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 144,
+   "age_days": 145,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1041,7 +1071,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 11,
+   "age_days": 12,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1055,7 +1085,7 @@
    "works": 993,
    "rows": 2615,
    "retrieved": "2026-12-19",
-   "age_days": 11,
+   "age_days": 12,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1069,7 +1099,7 @@
    "works": 1814,
    "rows": 4368,
    "retrieved": "2026-12-25",
-   "age_days": 5,
+   "age_days": 6,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1083,7 +1113,7 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-26",
-   "age_days": 4,
+   "age_days": 5,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1096,7 +1126,7 @@
    "files": 2,
    "works": 130,
    "rows": 6393,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1110,7 +1140,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1124,7 +1154,7 @@
    "files": 86,
    "works": 1985,
    "rows": 18384,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1138,7 +1168,7 @@
    "files": 5,
    "works": 1059,
    "rows": 8153,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1152,7 +1182,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11638,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1166,7 +1196,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-30",
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1179,20 +1209,20 @@
    "source": "webpages",
    "files": 52,
    "works": 744,
-   "rows": 11387,
-   "retrieved": "2026-12-30",
+   "rows": 11389,
+   "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11330,
-   "well_formed": 11328,
+   "checked_rows": 11332,
+   "well_formed": 11330,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-29T18:26:22+00:00",
+  "previous_at": "2026-12-30T07:09:56+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1338,7 +1368,7 @@
   "print_only": 1799,
   "volumes": 6705,
   "with_identifier": 3403,
-  "chapters": 32213,
+  "chapters": 32215,
   "delivery_dated": 1117
  }
 }
