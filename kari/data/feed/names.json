@@ -168908,6 +168908,16 @@
     "reviewed": "2026-08-07"
    }
   },
+  "FUZコミックス": {
+   "en": "FUZ Comics",
+   "basis": "romaji",
+   "reading_cite": {
+    "source": "ndlsearch.ndl.go.jp",
+    "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I8322f026e00000000000",
+    "kind": "national-library",
+    "reviewed": "2026-08-08"
+   }
+  },
   "ハルタコミックス": {
    "en": "HARTA COMIX",
    "basis": "official-jp",
@@ -168924,16 +168934,6 @@
    "reading_cite": {
     "source": "ndlsearch.ndl.go.jp",
     "url": "https://ndlsearch.ndl.go.jp/books/R100000002-I034668568",
-    "kind": "national-library",
-    "reviewed": "2026-08-08"
-   }
-  },
-  "FUZコミックス": {
-   "en": "FUZ Comics",
-   "basis": "romaji",
-   "reading_cite": {
-    "source": "ndlsearch.ndl.go.jp",
-    "url": "https://ndlsearch.ndl.go.jp/books/R100000137-I8322f026e00000000000",
     "kind": "national-library",
     "reviewed": "2026-08-08"
    }
@@ -169157,6 +169157,48 @@
   }
  },
  "imprints": {
+  "FUZ comics": {
+   "id": "fuz-comics",
+   "name": "FUZコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "fuzcomics": {
+   "id": "fuz-comics",
+   "name": "FUZコミックス",
+   "publishers": [
+    "芳文社"
+   ]
+  },
+  "PASH! コミックス": {
+   "id": "pash-comics",
+   "name": "PASH! コミックス",
+   "publishers": [
+    "主婦と生活社"
+   ]
+  },
+  "pash!コミックス": {
+   "id": "pash-comics",
+   "name": "PASH! コミックス",
+   "publishers": [
+    "主婦と生活社"
+   ]
+  },
+  "ヴァルキリーコミックス": {
+   "id": "valkyrie-comics",
+   "name": "ヴァルキリーコミックス",
+   "publishers": [
+    "キルタイムコミュニケーション"
+   ]
+  },
+  "中経☆コミックス": {
+   "id": "chukei-comics",
+   "name": "中経☆コミックス",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
   "ガンガンコミックスonline　／　GC ONLIN": {
    "id": "gangan-comics-online",
    "name": "ガンガンコミックスonline",
@@ -169217,6 +169259,27 @@
     "講談社"
    ]
   },
+  "カドコミ": {
+   "id": "kadocomi",
+   "name": "カドコミ",
+   "publishers": [
+    "KADOKAWA"
+   ]
+  },
+  "ACTION COMICS": {
+   "id": "action-comics",
+   "name": "アクションコミックス",
+   "publishers": [
+    "双葉社"
+   ]
+  },
+  "actioncomics": {
+   "id": "action-comics",
+   "name": "アクションコミックス",
+   "publishers": [
+    "双葉社"
+   ]
+  },
   "角川コミックス・エース": {
    "id": "kadokawa-comics-ace",
    "name": "角川コミックス・エース",
@@ -169267,13 +169330,6 @@
    "name": "HC SPECIAL",
    "publishers": [
     "白泉社"
-   ]
-  },
-  "カドコミ": {
-   "id": "kadocomi",
-   "name": "カドコミ",
-   "publishers": [
-    "KADOKAWA"
    ]
   },
   "MFC": {
@@ -169420,20 +169476,6 @@
     "キルタイムコミュニケーション"
    ]
   },
-  "ACTION COMICS": {
-   "id": "action-comics",
-   "name": "アクションコミックス",
-   "publishers": [
-    "双葉社"
-   ]
-  },
-  "actioncomics": {
-   "id": "action-comics",
-   "name": "アクションコミックス",
-   "publishers": [
-    "双葉社"
-   ]
-  },
   "サンデーGXコミックス": {
    "id": "sunday-gx-comics",
    "name": "サンデーGXコミックス",
@@ -169576,20 +169618,6 @@
     "芳文社"
    ]
   },
-  "FUZ comics": {
-   "id": "fuz-comics",
-   "name": "FUZコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
-  "fuzcomics": {
-   "id": "fuz-comics",
-   "name": "FUZコミックス",
-   "publishers": [
-    "芳文社"
-   ]
-  },
   "ヤングジャンプコミックス・ウルトラ": {
    "id": "young-jump-comics-ultra",
    "name": "ヤングジャンプコミックス・ウルトラ",
@@ -169611,20 +169639,6 @@
    "name": "ドラゴンコミックスエイジ",
    "publishers": [
     "KADOKAWA"
-   ]
-  },
-  "PASH! コミックス": {
-   "id": "pash-comics",
-   "name": "PASH! コミックス",
-   "publishers": [
-    "主婦と生活社"
-   ]
-  },
-  "pash!コミックス": {
-   "id": "pash-comics",
-   "name": "PASH! コミックス",
-   "publishers": [
-    "主婦と生活社"
    ]
   },
   "KC Kiss": {
@@ -169667,13 +169681,6 @@
    "id": "alive-plus",
    "name": "アライブ＋",
    "parent": "MFC",
-   "publishers": [
-    "KADOKAWA"
-   ]
-  },
-  "中経☆コミックス": {
-   "id": "chukei-comics",
-   "name": "中経☆コミックス",
    "publishers": [
     "KADOKAWA"
    ]
@@ -169737,13 +169744,6 @@
    "parent": "IDコミックス",
    "publishers": [
     "一迅社"
-   ]
-  },
-  "ヴァルキリーコミックス": {
-   "id": "valkyrie-comics",
-   "name": "ヴァルキリーコミックス",
-   "publishers": [
-    "キルタイムコミュニケーション"
    ]
   },
   "ヒーローズコミックス ふらっと": {
@@ -172143,11 +172143,51 @@
   }
  },
  "credit_parts": {
+  "得能正太郎": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "得能正太郎"
+    }
+   ]
+  },
+  "河野スイ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "河野スイ"
+    }
+   ]
+  },
+  "棘尾どろしー": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "棘尾どろしー"
+    }
+   ]
+  },
   "閉伊川広輔": {
    "j": ", ",
    "p": [
     {
      "n": "閉伊川広輔"
+    }
+   ]
+  },
+  "ぱぺっときゃすと!": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "ぱぺっときゃすと！"
+    }
+   ]
+  },
+  "warabi餅": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "warabi餅"
     }
    ]
   },
@@ -172193,6 +172233,22 @@
     {
      "n": "ホマレ",
      "r": "漫画"
+    }
+   ]
+  },
+  "んみ": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "んみ"
+    }
+   ]
+  },
+  "涼川りん": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "涼川りん"
     }
    ]
   },
@@ -172966,14 +173022,6 @@
     }
    ]
   },
-  "得能正太郎": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "得能正太郎"
-    }
-   ]
-  },
   "カヅホ": {
    "j": ", ",
    "p": [
@@ -173009,14 +173057,6 @@
    "p": [
     {
      "n": "もちオーレ"
-    }
-   ]
-  },
-  "河野スイ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "河野スイ"
     }
    ]
   },
@@ -173115,14 +173155,6 @@
     }
    ]
   },
-  "warabi餅": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "warabi餅"
-    }
-   ]
-  },
   "杉谷エコ": {
    "j": ", ",
    "p": [
@@ -173204,14 +173236,6 @@
    "p": [
     {
      "n": "芽瑠藻"
-    }
-   ]
-  },
-  "涼川りん": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "涼川りん"
     }
    ]
   },
@@ -173707,14 +173731,6 @@
     }
    ]
   },
-  "小形朱嶺": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "小形朱嶺"
-    }
-   ]
-  },
   "未幡": {
    "j": ", ",
    "p": [
@@ -173908,14 +173924,6 @@
     {
      "n": "煮豆シューター",
      "r": "原作"
-    }
-   ]
-  },
-  "んみ": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "んみ"
     }
    ]
   },
@@ -174121,14 +174129,6 @@
    "p": [
     {
      "n": "深海紺"
-    }
-   ]
-  },
-  "棘尾どろしー": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "棘尾どろしー"
     }
    ]
   },
@@ -174607,14 +174607,6 @@
     {
      "n": "おしおしお",
      "r": "キャラクター原案"
-    }
-   ]
-  },
-  "ぱぺっときゃすと!": {
-   "j": ", ",
-   "p": [
-    {
-     "n": "ぱぺっときゃすと！"
     }
    ]
   },
@@ -181865,6 +181857,14 @@
    "p": [
     {
      "n": "諸隈俊志"
+    }
+   ]
+  },
+  "小形朱嶺": {
+   "j": ", ",
+   "p": [
+    {
+     "n": "小形朱嶺"
     }
    ]
   },
@@ -212338,6 +212338,7 @@
   "SSSオフショット101": "SSSOfushotto101",
   "SSSオフショット102": "SSSOfushotto102",
   "SSSオフショット103": "SSSOfushotto103",
+  "SSSオフショット104": "SSSOfushotto104",
   "SWAV/アサウラ/西馬ごめゆき": "SWAV / Asaura / Saiba Gome Yuki",
   "SWAV/アサウラ1984-/西馬ごめゆき": "SWAV / Asaura1984- / Saiba Gome Yuki",
   "SacrificeoftheAuthor書に殉ず-英語翻訳版": "Sacrifice of the Author Sho Ni Junzu-Eigo Hon'yaku Ban",
@@ -233174,6 +233175,7 @@
   "第16話アストラ": "Dai16Hanashi Asutora",
   "第16話(2)": "Dai16Hanashi(2)",
   "第16話-1": "Dai16Hanashi-1",
+  "第16話-2": "Dai16Hanashi-2",
   "第16話1": "Dai16Hanashi1",
   "第16話2": "Dai16Hanashi2",
   "第16話【完結】": "Dai16Hanashi[Kanketsu]",
@@ -238677,6 +238679,7 @@
   "SSSオフショット101": "SSS Ofushotto 101",
   "SSSオフショット102": "SSS Ofushotto 102",
   "SSSオフショット103": "SSS Ofushotto 103",
+  "SSSオフショット104": "SSS Ofushotto 104",
   "SSSオフショット89": "SSS Ofushotto 89",
   "SSSオフショット90": "SSS Ofushotto 90",
   "SSSオフショット91": "SSS Ofushotto 91",

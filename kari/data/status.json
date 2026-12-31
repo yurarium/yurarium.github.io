@@ -1,9 +1,9 @@
 {
- "generated": "2026-12-30T17:42:07+00:00",
+ "generated": "2026-12-31T07:42:56+00:00",
  "since_last": {
-  "at": "2026-12-30T07:15:03+00:00",
+  "at": "2026-12-30T17:42:07+00:00",
   "statistics": {
-   "chapters": 2
+   "chapters": 4
   }
  },
  "means": {
@@ -27,19 +27,19 @@
  },
  "last_run": {
   "at": "2026-12-31",
-  "releases": 1234,
+  "releases": 1239,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3403,
   "assembled": 3403,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 882,
+   "discovery-candidate": 884,
    "known-work-match": 45,
-   "platform-genre": 307
+   "platform-genre": 310
   },
   "collapsed": {
-   "duplicate_chapters": 349,
+   "duplicate_chapters": 352,
    "resolver": 186,
    "samples": 0,
    "thin_sitemap": 17
@@ -697,7 +697,7 @@
     "name": "works carried forward",
     "means": "works no source answers for, carried forward from the last published store (REQUIREMENTS §4, PERSISTENCE-PLAN step 6). A rise is a work its platform took down or one the pipeline stopped reading; accept it once you know which.",
     "budget": 0,
-    "value": 0,
+    "value": 1,
     "measure": "regression"
    },
    {
@@ -991,7 +991,7 @@
    {
     "source": "stale:stage-a:gigaviewer-platform-feeds",
     "stage": "freshness",
-    "consecutive": 9,
+    "consecutive": 10,
     "failing_since": "2026-12-27",
     "days": 4,
     "last_ok": "2026-12-26",
@@ -1001,35 +1001,15 @@
    {
     "source": "stale:stage-c:render-releases",
     "stage": "freshness",
-    "consecutive": 1,
+    "consecutive": 2,
     "failing_since": "2026-12-31",
     "days": 0,
     "last_ok": "2026-12-30",
     "error": "1 file(s) past their age, e.g. data/source/webpages/rendered-zerosumonline.yaml dated 2026-12-27",
     "issue": false
-   },
-   {
-    "source": "yurinavi-discover",
-    "stage": "stage-0",
-    "consecutive": 1,
-    "failing_since": "2026-12-31",
-    "days": 0,
-    "last_ok": "2026-12-30",
-    "error": "urllib.error.URLError: <urlopen error timed out>",
-    "issue": false
-   },
-   {
-    "source": "yurinavi-webyuri",
-    "stage": "stage-0",
-    "consecutive": 1,
-    "failing_since": "2026-12-31",
-    "days": 0,
-    "last_ok": "2026-12-30",
-    "error": "urllib.error.URLError: <urlopen error timed out>",
-    "issue": false
    }
   ],
-  "healthy": 188,
+  "healthy": 190,
   "threshold": 3
  },
  "standing": {
@@ -1125,13 +1105,13 @@
    "source": "comicfuz",
    "files": 2,
    "works": 130,
-   "rows": 6393,
+   "rows": 6394,
    "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 6346,
-   "well_formed": 6346,
+   "checked_rows": 6347,
+   "well_formed": 6347,
    "malformed": 0,
    "drop": null
   },
@@ -1153,13 +1133,13 @@
    "source": "gigaviewer",
    "files": 86,
    "works": 1985,
-   "rows": 18384,
+   "rows": 18387,
    "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17728,
-   "well_formed": 17728,
+   "checked_rows": 17731,
+   "well_formed": 17731,
    "malformed": 0,
    "drop": null
   },
@@ -1167,13 +1147,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1059,
-   "rows": 8153,
+   "rows": 8156,
    "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7435,
-   "well_formed": 7110,
+   "checked_rows": 7438,
+   "well_formed": 7113,
    "malformed": 325,
    "drop": null
   },
@@ -1208,21 +1188,21 @@
   {
    "source": "webpages",
    "files": 52,
-   "works": 744,
-   "rows": 11389,
+   "works": 745,
+   "rows": 11391,
    "retrieved": "2026-12-31",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11332,
-   "well_formed": 11330,
+   "checked_rows": 11334,
+   "well_formed": 11332,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-30T07:09:56+00:00",
+  "previous_at": "2026-12-30T17:37:21+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1368,7 +1348,7 @@
   "print_only": 1799,
   "volumes": 6705,
   "with_identifier": 3403,
-  "chapters": 32215,
+  "chapters": 32219,
   "delivery_dated": 1117
  }
 }
