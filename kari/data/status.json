@@ -1,9 +1,10 @@
 {
- "generated": "2026-12-31T07:42:56+00:00",
+ "generated": "2026-12-31T18:18:17+00:00",
  "since_last": {
-  "at": "2026-12-30T17:42:07+00:00",
+  "at": "2026-12-31T07:42:56+00:00",
   "statistics": {
-   "chapters": 4
+   "volumes": 5,
+   "chapters": 2
   }
  },
  "means": {
@@ -26,21 +27,21 @@
   "delivery_dated": "works dated by the day a shop began delivering the file"
  },
  "last_run": {
-  "at": "2026-12-31",
-  "releases": 1239,
+  "at": "2027-01-01",
+  "releases": 1231,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3403,
   "assembled": 3403,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 884,
+   "discovery-candidate": 877,
    "known-work-match": 45,
-   "platform-genre": 310
+   "platform-genre": 309
   },
   "collapsed": {
    "duplicate_chapters": 352,
-   "resolver": 186,
+   "resolver": 187,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -812,7 +813,7 @@
     "name": "undated cmoa candidates",
     "means": "the same count for the コミックシーモア half of the queue, falling as adapters/cmoa_volumes.py works through it. Its floor is high and known: cmoa states an ISBN or an 出版年月 only where a volume was printed, and 754 of the 1,844 rows come from two digital distributors whose pages carry neither.",
     "budget": 11,
-    "value": 17,
+    "value": 19,
     "measure": "arrival"
    },
    {
@@ -847,7 +848,7 @@
     "name": "works holding more volumes than the shop states",
     "means": "the other direction, counted apart so a fixed over-count cannot hide a new under-count. Mostly products counted as volumes: BOOK☆WALKER lists free sample editions among a series' items and the ingest numbers every item, which is how MURCIÉLAGO came to have 32 volumes where the shop and the bibliography both say 29. Should fall to near nothing once a volume number is read from the product title; what is left is a work the shop has delisted from.",
     "budget": 41,
-    "value": 51,
+    "value": 52,
     "measure": "report"
    },
    {
@@ -960,7 +961,7 @@
     "name": "volume rows with no publication date",
     "means": "volumes on a work's print run that state no printing date, which is what the dating passes work through",
     "budget": 2651,
-    "value": 2701,
+    "value": 2704,
     "measure": "arrival"
    },
    {
@@ -989,27 +990,17 @@
  "source_health": {
   "failing": [
    {
-    "source": "stale:stage-a:gigaviewer-platform-feeds",
-    "stage": "freshness",
-    "consecutive": 10,
-    "failing_since": "2026-12-27",
-    "days": 4,
-    "last_ok": "2026-12-26",
-    "error": "2 file(s) past their age, e.g. data/source/gigaviewer/ourfeel-series.yaml dated 2026-12-23",
-    "issue": true
-   },
-   {
     "source": "stale:stage-c:render-releases",
     "stage": "freshness",
-    "consecutive": 2,
+    "consecutive": 3,
     "failing_since": "2026-12-31",
-    "days": 0,
+    "days": 1,
     "last_ok": "2026-12-30",
     "error": "1 file(s) past their age, e.g. data/source/webpages/rendered-zerosumonline.yaml dated 2026-12-27",
-    "issue": false
+    "issue": true
    }
   ],
-  "healthy": 190,
+  "healthy": 191,
   "threshold": 3
  },
  "standing": {
@@ -1023,7 +1014,7 @@
    "works": 246,
    "rows": 246,
    "retrieved": "2026-08-02",
-   "age_days": 151,
+   "age_days": 152,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1037,7 +1028,7 @@
    "works": 364,
    "rows": 777,
    "retrieved": "2026-08-08",
-   "age_days": 145,
+   "age_days": 146,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1051,7 +1042,7 @@
    "works": 4,
    "rows": 4,
    "retrieved": "2026-12-19",
-   "age_days": 12,
+   "age_days": 13,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1065,21 +1056,7 @@
    "works": 993,
    "rows": 2615,
    "retrieved": "2026-12-19",
-   "age_days": 12,
-   "in_scope": true,
-   "empty": false,
-   "checked_rows": 0,
-   "well_formed": 0,
-   "malformed": 0,
-   "drop": null
-  },
-  {
-   "source": "bookwalker",
-   "files": 1814,
-   "works": 1814,
-   "rows": 4368,
-   "retrieved": "2026-12-25",
-   "age_days": 6,
+   "age_days": 13,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1093,7 +1070,21 @@
    "works": 69,
    "rows": 69,
    "retrieved": "2026-12-26",
-   "age_days": 5,
+   "age_days": 6,
+   "in_scope": true,
+   "empty": false,
+   "checked_rows": 0,
+   "well_formed": 0,
+   "malformed": 0,
+   "drop": null
+  },
+  {
+   "source": "bookwalker",
+   "files": 1814,
+   "works": 1814,
+   "rows": 4373,
+   "retrieved": "2027-01-01",
+   "age_days": 0,
    "in_scope": true,
    "empty": false,
    "checked_rows": 0,
@@ -1106,7 +1097,7 @@
    "files": 2,
    "works": 130,
    "rows": 6394,
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1120,7 +1111,7 @@
    "files": 6,
    "works": 9,
    "rows": 9,
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1132,9 +1123,9 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1985,
-   "rows": 18387,
-   "retrieved": "2026-12-31",
+   "works": 1987,
+   "rows": 18389,
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1148,7 +1139,7 @@
    "files": 5,
    "works": 1059,
    "rows": 8156,
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1162,7 +1153,7 @@
    "files": 3,
    "works": 1351,
    "rows": 11638,
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1176,7 +1167,7 @@
    "files": 890,
    "works": 890,
    "rows": 2334,
-   "retrieved": "2026-12-31",
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
@@ -1189,20 +1180,20 @@
    "source": "webpages",
    "files": 52,
    "works": 745,
-   "rows": 11391,
-   "retrieved": "2026-12-31",
+   "rows": 11392,
+   "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11334,
-   "well_formed": 11332,
+   "checked_rows": 11335,
+   "well_formed": 11333,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-30T17:37:21+00:00",
+  "previous_at": "2026-12-31T07:36:38+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1224,7 +1215,7 @@
   {
    "kind": "candidate",
    "key": "shelf_rows",
-   "count": 4700,
+   "count": 4703,
    "what": "Decide which captured retailer shelf rows this database admits"
   },
   {
@@ -1346,9 +1337,9 @@
   },
   "print_works": 2673,
   "print_only": 1799,
-  "volumes": 6705,
+  "volumes": 6710,
   "with_identifier": 3403,
-  "chapters": 32219,
+  "chapters": 32221,
   "delivery_dated": 1117
  }
 }
