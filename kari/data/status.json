@@ -1,10 +1,9 @@
 {
- "generated": "2026-12-31T18:18:17+00:00",
+ "generated": "2027-01-01T08:15:55+00:00",
  "since_last": {
-  "at": "2026-12-31T07:42:56+00:00",
+  "at": "2026-12-31T18:18:17+00:00",
   "statistics": {
-   "volumes": 5,
-   "chapters": 2
+   "chapters": 11
   }
  },
  "means": {
@@ -28,20 +27,20 @@
  },
  "last_run": {
   "at": "2027-01-01",
-  "releases": 1231,
+  "releases": 1247,
   "works": 2794,
   "platforms": 19,
   "series_rows": 3403,
   "assembled": 3403,
   "awaiting_identifier": 0,
   "identification": {
-   "discovery-candidate": 877,
+   "discovery-candidate": 886,
    "known-work-match": 45,
-   "platform-genre": 309
+   "platform-genre": 316
   },
   "collapsed": {
-   "duplicate_chapters": 352,
-   "resolver": 187,
+   "duplicate_chapters": 355,
+   "resolver": 189,
    "samples": 0,
    "thin_sitemap": 17
   }
@@ -992,7 +991,7 @@
    {
     "source": "stale:stage-c:render-releases",
     "stage": "freshness",
-    "consecutive": 3,
+    "consecutive": 4,
     "failing_since": "2026-12-31",
     "days": 1,
     "last_ok": "2026-12-30",
@@ -1123,14 +1122,14 @@
   {
    "source": "gigaviewer",
    "files": 86,
-   "works": 1987,
-   "rows": 18389,
+   "works": 1989,
+   "rows": 18399,
    "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 17731,
-   "well_formed": 17731,
+   "checked_rows": 17739,
+   "well_formed": 17739,
    "malformed": 0,
    "drop": null
   },
@@ -1138,13 +1137,13 @@
    "source": "kadokomi",
    "files": 5,
    "works": 1059,
-   "rows": 8156,
+   "rows": 8165,
    "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 7438,
-   "well_formed": 7113,
+   "checked_rows": 7447,
+   "well_formed": 7122,
    "malformed": 325,
    "drop": null
   },
@@ -1180,20 +1179,20 @@
    "source": "webpages",
    "files": 52,
    "works": 745,
-   "rows": 11392,
+   "rows": 11396,
    "retrieved": "2027-01-01",
    "age_days": 0,
    "in_scope": true,
    "empty": false,
-   "checked_rows": 11335,
-   "well_formed": 11333,
+   "checked_rows": 11339,
+   "well_formed": 11337,
    "malformed": 2,
    "drop": null
   }
  ],
  "ledger": {
   "runs_held": 40,
-  "previous_at": "2026-12-31T07:36:38+00:00",
+  "previous_at": "2026-12-31T18:11:39+00:00",
   "drops": []
  },
  "outstanding": [
@@ -1323,10 +1322,10 @@
    "print": 1799,
    "oneshot": 541,
    "completed": 515,
-   "active": 279,
-   "dormant": 149,
-   "slow": 74,
-   "unknown": 45,
+   "active": 283,
+   "dormant": 148,
+   "slow": 72,
+   "unknown": 44,
    "hiatus": 1
   },
   "english_basis": {
@@ -1339,7 +1338,7 @@
   "print_only": 1799,
   "volumes": 6710,
   "with_identifier": 3403,
-  "chapters": 32221,
+  "chapters": 32232,
   "delivery_dated": 1117
  }
 }
