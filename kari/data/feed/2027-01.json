@@ -1,6 +1,121 @@
 {
  "releases": [
   {
+   "id": "pixivcomic:https://comic.pixiv.net/works/11081:第18話",
+   "work": "ゆりゆりぱにっく～尊すぎる事案が発生しています!～",
+   "ep": "第18話",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2027-01-02",
+   "seen": "2027-01-02",
+   "basis": "rendered",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://comic.pixiv.net/works/11081",
+   "author": "中村カンコ",
+   "plat": "pixivcomic",
+   "plat_name": "pixivコミック",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "episode numbered 18",
+   "kind_inferred": true,
+   "preferred": "pixivコミック",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2027-01-02",
+   "wid": "w00020",
+   "work_en": {
+    "reading": "ユリ ユリ パニック ～ トウト スギル ジアン ガ ハッセイ シテ イマス ! ～",
+    "ruby": [
+     [
+      "ゆりゆりぱにっく～",
+      null
+     ],
+     [
+      "尊",
+      "とうと"
+     ],
+     [
+      "すぎる",
+      null
+     ],
+     [
+      "事案",
+      "じあん"
+     ],
+     [
+      "が",
+      null
+     ],
+     [
+      "発生",
+      "はっせい"
+     ],
+     [
+      "しています!～",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Yuri Yuri Panikku ~ Tōto Sugiru Jian ga Hassei Shite Imasu! ~",
+     "double": "Yuri Yuri Panikku ~ Touto Sugiru Jian ga Hassei Shite Imasu! ~",
+     "plain": "Yuri Yuri Panikku ~ Toto Sugiru Jian ga Hassei Shite Imasu! ~"
+    },
+    "en": "Yuri Yuri Panic: A Case of Extreme Cuteness Has Occurred!",
+    "basis": "licensed",
+    "en_forms": {
+     "licensed": "Yuri Yuri Panic: A Case of Extreme Cuteness Has Occurred!",
+     "translated": "Yuri Yuri Panic ~An Incident of Excessive Preciousness Is in Progress!~"
+    },
+    "reading_basis": "analyser",
+    "en_cite": {
+     "source": "sevenseasentertainment.com",
+     "url": "https://sevenseasentertainment.com/series/yuri-yuri-panic-a-case-of-extreme-cuteness-has-occurred/",
+     "kind": "licensor",
+     "reviewed": "2026-08-05"
+    },
+    "unverified": true
+   },
+   "author_en": {
+    "reading": "ナカムラ カンコ",
+    "ruby": [
+     [
+      "中村",
+      "なかむら"
+     ],
+     [
+      "カンコ",
+      null
+     ]
+    ],
+    "romaji": {
+     "macron": "Nakamura Kanko",
+     "double": "Nakamura Kanko",
+     "plain": "Nakamura Kanko"
+    },
+    "en": "Kanko Nakamura",
+    "basis": "romaji",
+    "reading_basis": "community-printed",
+    "reading_cite": {
+     "source": "wikidata",
+     "url": "http://www.wikidata.org/entity/Q11365213",
+     "kind": "community-db"
+    },
+    "unverified": true,
+    "id": "c00076"
+   }
+  },
+  {
    "id": "comic-growl:https://comic-growl.com/series/1a07180179792:前編",
    "work": "ゆめとしりせば",
    "ep": "前編",
@@ -364,6 +479,88 @@
     "reading_basis": "analyser",
     "unverified": true,
     "id": "c02478"
+   }
+  },
+  {
+   "id": "manga-one:https://manga-one.com/viewer/290902:おまけ",
+   "work": "かわいい同盟",
+   "ep": "おまけ",
+   "type": "chapter",
+   "adv": true,
+   "web": "serialised",
+   "pub": "2027-01-01",
+   "seen": "2027-01-02",
+   "basis": "rendered",
+   "conf": "reported",
+   "why": "",
+   "moved": "",
+   "url": "https://manga-one.com/viewer/290902",
+   "author": "南文夏",
+   "author_basis": "carried from another record of the same work",
+   "plat": "mangaone",
+   "plat_name": "マンガワン",
+   "ident": "discovery-candidate",
+   "free_from": null,
+   "discovered_on": null,
+   "late_discovered": false,
+   "access_modes": [
+    "free"
+   ],
+   "provenance": "attested",
+   "free": true,
+   "kind": "new-chapter",
+   "kind_basis": "extra or side story — content, not notice",
+   "preferred": "マンガワン",
+   "also_on": [],
+   "is_preferred": true,
+   "feed_date": "2027-01-01",
+   "wid": "w00313",
+   "work_en": {
+    "reading": "カワイイ ドウメイ",
+    "ruby": [
+     [
+      "かわいい",
+      null
+     ],
+     [
+      "同盟",
+      "どうめい"
+     ]
+    ],
+    "romaji": {
+     "macron": "Kawaii Dōmei",
+     "double": "Kawaii Doumei",
+     "plain": "Kawaii Domei"
+    },
+    "en": "The Cute Alliance",
+    "basis": "translated",
+    "en_forms": {
+     "translated": "The Cute Alliance"
+    },
+    "reading_basis": "analyser"
+   },
+   "author_en": {
+    "reading": "ミナミ フミカ",
+    "ruby": [
+     [
+      "南文夏",
+      "みなみふみか"
+     ]
+    ],
+    "romaji": {
+     "macron": "Minami Fumika",
+     "double": "Minami Fumika",
+     "plain": "Minami Fumika"
+    },
+    "basis": "romaji",
+    "reading_basis": "stated",
+    "reading_cite": {
+     "source": "MADB",
+     "url": "https://mediaarts-db.artmuseums.go.jp/id/M1088342",
+     "kind": "national-library",
+     "reviewed": "2026-08-06"
+    },
+    "id": "c00423"
    }
   },
   {
